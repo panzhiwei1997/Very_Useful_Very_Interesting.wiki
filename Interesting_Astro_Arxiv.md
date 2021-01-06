@@ -5,6 +5,9 @@
 ## 1月
 
 ### 6日
+* [Searching for energy-resolved quasi-periodic oscillations in AGN](https://arxiv.org/pdf/2101.01194.pdf)：目前只有1个robust的QPO AGN，这篇文章找了6个候选体。
+
+
 
 ### 5日
 * [The relation between AGN type and host galaxy properties](https://arxiv.org/pdf/2101.00724.pdf): "no significant link between the AGN type and these host galaxy properties."
