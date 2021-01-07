@@ -4,13 +4,16 @@
 
 ## 1月
 
+### 7日
+* [A closer look at white hole remnants](https://arxiv.org/abs/2101.01949.pdf) ([pdf](https://arxiv.org/abs/2101.01949.pdf)): ホワイトホール、白い明日が待ってるぜ!
+
 ### 6日
-* [Searching for energy-resolved quasi-periodic oscillations in AGN](https://arxiv.org/pdf/2101.01194.pdf)：目前只有1个robust的QPO AGN，这篇文章找了6个候选体。
-* [Subaru High-z Exploration of Low-Luminosity Quasars (SHELLQs) XII. Extended [C II] Structure (Merger or Outflow) in a z = 6.72 Red Quasar](https://arxiv.org/pdf/2101.01199.pdf)：ALMA观测这个最远的红类星体，认为AGNfeedback不足以quench star formation。
+* [Searching for energy-resolved quasi-periodic oscillations in AGN](https://arxiv.org/abs/2101.01194) ([pdf](https://arxiv.org/pdf/2101.01194.pdf)): 目前只有1个robust的QPO AGN，这篇文章找了6个候选体。
+* [Subaru High-z Exploration of Low-Luminosity Quasars (SHELLQs) XII. Extended [C II] Structure (Merger or Outflow) in a z = 6.72 Red Quasar](https://arxiv.org/abs/2101.01199) ([pdf](https://arxiv.org/pdf/2101.01199.pdf)): ALMA观测这个最远的红类星体，认为AGNfeedback不足以quench star formation。
 
 
 
 
 ### 5日
-* [The relation between AGN type and host galaxy properties](https://arxiv.org/pdf/2101.00724.pdf): "no significant link between the AGN type and these host galaxy properties."
-* [The Brightness of VisorSat-Design Starlink Satellites](https://arxiv.org/pdf/2101.00374.pdf): 最新的星链卫星的亮度是原始的1/3。
+* [The relation between AGN type and host galaxy properties](https://arxiv.org/abs/2101.00724) ([pdf](https://arxiv.org/pdf/2101.00724.pdf)): "no significant link between the AGN type and these host galaxy properties."
+* [The Brightness of VisorSat-Design Starlink Satellites](https://arxiv.org/abs/2101.00374) ([pdf](https://arxiv.org/pdf/2101.00374.pdf)): 最新的星链卫星的亮度是原始的1/3。
