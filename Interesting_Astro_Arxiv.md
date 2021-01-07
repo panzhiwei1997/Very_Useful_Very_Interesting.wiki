@@ -5,11 +5,11 @@
 ## 1月
 
 ### 7日
-* [A closer look at white hole remnants](https://arxiv.org/abs/2101.01949.pdf) ([pdf](https://arxiv.org/abs/2101.01949.pdf)): ホワイトホール、白い明日が待ってるぜ!
+* [A closer look at white hole remnants](https://arxiv.org/abs/2101.01949) ([pdf](https://arxiv.org/abs/2101.01949.pdf)): ホワイトホール、白い明日が待ってるぜ!
 
-* [VLA Imaging of H i-bearing Ultra-Diffuse Galaxies from the ALFALFA Survey](https://arxiv.org/pdf/2101.01753.pdf) ([pdf](https://arxiv.org/pdf/2101.01753.pdf)): HI-bearing UDGs have normal H I morphology and follow the H I mass-size relation.
+* [VLA Imaging of H i-bearing Ultra-Diffuse Galaxies from the ALFALFA Survey](https://arxiv.org/pdf/2101.01753) ([pdf](https://arxiv.org/pdf/2101.01753.pdf)): HI-bearing UDGs have normal H I morphology and follow the H I mass-size relation.
 
-* [The Connection between Mergers and AGN Activity in Simulated and Observed Massive Galaxies](https://arxiv.org/pdf/2101.01729.pdf) ([pdf](https://arxiv.org/pdf/2101.01729.pdf)): "In the simulated massive galaxies studied here, mergers are not the primary drivers of AGN."
+* [The Connection between Mergers and AGN Activity in Simulated and Observed Massive Galaxies](https://arxiv.org/pdf/2101.01729) ([pdf](https://arxiv.org/pdf/2101.01729.pdf)): "In the simulated massive galaxies studied here, mergers are not the primary drivers of AGN."
 
 
 
