@@ -7,6 +7,8 @@
 ### 7日
 * [A closer look at white hole remnants](https://arxiv.org/abs/2101.01949.pdf) ([pdf](https://arxiv.org/abs/2101.01949.pdf)): ホワイトホール、白い明日が待ってるぜ!
 
+* [VLA Imaging of H i-bearing Ultra-Diffuse Galaxies from the ALFALFA Survey](https://arxiv.org/pdf/2101.01753.pdf) ([pdf](https://arxiv.org/pdf/2101.01753.pdf)): HI-bearing UDGs have normal H I morphology and follow the H I mass-size relation.
+
 ### 6日
 * [Searching for energy-resolved quasi-periodic oscillations in AGN](https://arxiv.org/abs/2101.01194) ([pdf](https://arxiv.org/pdf/2101.01194.pdf)): 目前只有1个robust的QPO AGN，这篇文章找了6个候选体。
 * [Subaru High-z Exploration of Low-Luminosity Quasars (SHELLQs) XII. Extended [C II] Structure (Merger or Outflow) in a z = 6.72 Red Quasar](https://arxiv.org/abs/2101.01199) ([pdf](https://arxiv.org/pdf/2101.01199.pdf)): ALMA观测这个最远的红类星体，认为AGNfeedback不足以quench star formation。
