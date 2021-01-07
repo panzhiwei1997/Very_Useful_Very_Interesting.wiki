@@ -16,8 +16,7 @@
 ### 6日
 * [Searching for energy-resolved quasi-periodic oscillations in AGN](https://arxiv.org/abs/2101.01194) ([pdf](https://arxiv.org/pdf/2101.01194.pdf)): 目前只有1个robust的QPO AGN，这篇文章找了6个候选体。
 * [Subaru High-z Exploration of Low-Luminosity Quasars (SHELLQs) XII. Extended [C II] Structure (Merger or Outflow) in a z = 6.72 Red Quasar](https://arxiv.org/abs/2101.01199) ([pdf](https://arxiv.org/pdf/2101.01199.pdf)): ALMA观测这个最远的红类星体，认为AGNfeedback不足以quench star formation。
-
-
+* [Gravitational tuning forks and hierarchical triple systems](https://arxiv.org/abs/2101.01186) ([pdf](https://arxiv.org/pdf/2101.01186.pdf)): The gravitational wave from stellar-mass binary black hole can "resonantly excite the quasinormal modes of the SMBH, as in the resonant excitation of two tuning forks with matching frequencies"
 
 
 ### 5日
