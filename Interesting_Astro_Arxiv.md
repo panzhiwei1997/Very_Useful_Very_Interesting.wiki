@@ -4,6 +4,10 @@
 
 ## 1月
 
+### 8日
+* [On strong correlation between shifted velocity and line width of broad blue-shifted [OIII] components in quasars](https://arxiv.org/abs/2101.02465) ([pdf](https://arxiv.org/pdf/2101.02465.pdf)): 宽的[OIII]线是来自内部AGN feedback driven的outflow，而与外部的窄线区无关。
+
+
 ### 7日
 * [A closer look at white hole remnants](https://arxiv.org/abs/2101.01949) ([pdf](https://arxiv.org/pdf/2101.01949.pdf)): ホワイトホール、白い明日が待ってるぜ!
 
