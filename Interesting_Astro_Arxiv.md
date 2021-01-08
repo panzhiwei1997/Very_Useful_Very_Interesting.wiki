@@ -1,6 +1,6 @@
 # 大家可以在这里分享当天有趣的arxiv文章，并给出一句话介绍（推荐理由或文章结论等），中英皆可，自己的话与文章原话皆可。
 
-格式为: [文章题目](arxiv链接)([pdf](pdf链接)):文章介绍
+格式为: * [文章题目](arxiv链接)([pdf](pdf链接)):文章介绍
 
 
 # 2021年
@@ -10,6 +10,7 @@
 ### 8日
 * [On strong correlation between shifted velocity and line width of broad blue-shifted [OIII] components in quasars](https://arxiv.org/abs/2101.02465) ([pdf](https://arxiv.org/pdf/2101.02465.pdf)): 宽的[OIII]线是来自内部AGN feedback driven的outflow，而与外部的窄线区无关。
 
+* [Spectroscopic and Photometric Redshift Estimation by Neural Networks For the China Space Station Optical Survey (CSS-OS)](https://arxiv.org/abs/2101.02532)([pdf](https://arxiv.org/pdf/2101.02532.pdf)):模拟CSST观测，机器学习红移测量。测光红移精确达0.01，光谱红移达0.001。个人觉得太理想了。
 
 ### 7日
 * [A closer look at white hole remnants](https://arxiv.org/abs/2101.01949) ([pdf](https://arxiv.org/pdf/2101.01949.pdf)): ホワイトホール、白い明日が待ってるぜ!
