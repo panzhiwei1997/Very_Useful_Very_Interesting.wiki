@@ -12,6 +12,8 @@
 
 * [Spectroscopic and Photometric Redshift Estimation by Neural Networks For the China Space Station Optical Survey (CSS-OS)](https://arxiv.org/abs/2101.02532)([pdf](https://arxiv.org/pdf/2101.02532.pdf)):模拟CSST观测，机器学习红移测量。测光红移精确达0.01，光谱红移达0.001。个人觉得太理想了。
 
+* [A Unicorn in Monoceros: the 3M⊙ dark companion to the bright, nearby red giant V723 Mon is a non-interacting, mass-gap black hole candidate](https://arxiv.org/abs/2101.02212)([pdf](https://arxiv.org/pdf/2101.02212.pdf)): A black hole in lower mass gap.
+
 ### 7日
 * [A closer look at white hole remnants](https://arxiv.org/abs/2101.01949) ([pdf](https://arxiv.org/pdf/2101.01949.pdf)): ホワイトホール、白い明日が待ってるぜ!
 
