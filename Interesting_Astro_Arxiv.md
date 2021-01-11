@@ -7,6 +7,10 @@
 
 ## 1月
 
+### 11日 周一
+* [Seeds Don't Sink: Even Massive Black Hole "Seeds" Cannot Migrate to Galaxy Centers Efficiently](https://arxiv.org/abs/2101.02727)([pdf](https://arxiv.org/pdf/2101.02727.pdf)):模拟表明超大质量黑洞种子可能到不了星系中心，文章讨论了两种可能的解决办法。
+
+
 ### 8日 周五
 * [On strong correlation between shifted velocity and line width of broad blue-shifted [OIII] components in quasars](https://arxiv.org/abs/2101.02465) ([pdf](https://arxiv.org/pdf/2101.02465.pdf)): 宽的[OIII]线是来自内部AGN feedback driven的outflow，而与外部的窄线区无关。
 
