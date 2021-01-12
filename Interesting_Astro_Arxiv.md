@@ -7,6 +7,10 @@
 
 ## 1月
 
+### 12日 周二
+* [A Luminous Quasar at Redshift 7.642](https://arxiv.org/abs/2101.03179)([pdf](https://arxiv.org/pdf/2101.03179.pdf)):目前为止最远的quasar，强outflow，宿主星系是star forming星系
+
+
 ### 11日 周一
 * [Seeds Don't Sink: Even Massive Black Hole "Seeds" Cannot Migrate to Galaxy Centers Efficiently](https://arxiv.org/abs/2101.02727)([pdf](https://arxiv.org/pdf/2101.02727.pdf)):模拟表明超大质量黑洞种子可能到不了星系中心，文章讨论了两种可能的解决办法。
 
