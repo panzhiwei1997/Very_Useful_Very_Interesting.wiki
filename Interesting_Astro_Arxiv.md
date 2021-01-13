@@ -9,6 +9,21 @@
 ### 13日 周三
 * [A parsec-scale faint jet in the nearby changing-look Seyfert galaxy Mrk 590](https://arxiv.org/abs/2101.04629)([pdf](https://arxiv.org/pdf/2101.04629.pdf)): 利用VLBA发现了jet。“To date, such a parsec-scale jet is rarely seen in the known changing-look AGN. The finding of the faint jet provides further strong support for variable accretion as the origin of the type changes in Mrk 590.”
 
+* [X-ray Spectra and Multiwavelength Machine Learning Classification for Likely Counterparts to Fermi 3FGL Unassociated Sources](https://arxiv.org/pdf/2101.04128.pdf): 
+用机器学习算法把X射线, gamma射线光谱自动分类为quasars or pulsars。下一步，加入UV，光谱，radio的光谱或者加入流量变化信息。
+PS： The DT and RF methods used in this paper utilize the sklearn package available in Python. 
+
+* [Shocks in the Stacked Sunyaev-Zel’dovich Profiles of Clusters I: Analysis with the Three Hundred Simulations](https://arxiv.org/pdf/2101.04179.pdf)
+气体在落入星系团引力势阱中时，会受到一次或多次的shock的作用，然后变成ICM。shock对于ICM的热动力学性质有关，因此影响X射线和SZ观测。用模拟发现该shock应该可以被当前和未来的SZ观测发现。其位置与吸积率和slashback radius的位置相关。
+
+* [A HaloSat Analysis of the Cygnus Superbubble](https://arxiv.org/pdf/2101.04278.pdf)
+Cygnus Superbubble (CSB) 在旋臂方向有13度宽的有软X射线的区域，可能来自强星风，超新星，或者hypernova. HaloSat观测了四个不重叠区域，其温度和吸收都相同，认为起源单一。
+
+* [Processing of gas in cosmological filaments around Virgo cluster](https://arxiv.org/pdf/2101.04389.pdf)
+GC中的星系与场星系的性质不同，我们想研究G在落入GC之前，在纤维或者GG中时是否就已经发生了改变，我们比较场星系，纤维中的星系，GC中的星系。发现场星系的SFR减少，quenching态星系的比例提高。且场星系中的HI与M*比值在落入团过程中下降，但比H2与M*比值下降得少。结论为星系在落入团过程中气体消耗先于SF停止。(G: galaxy, GC: galaxy cluster, GG: galaxy group, M*: stellar mass).
+
+* [Buckling bars in nearly face-on galaxies observed with MaNGA](https://arxiv.org/pdf/2101.04157.pdf) 
+盘星系中大约一半有bar, 在模拟中，薄盘会经历一个快速事件，“buckling”, 此时盘的内区会凸出盘面，形成一个侧面看上去是X或者花生形状的轮廓。通过星系中恒速度的N体模拟，我们发现在face-on G中有一个明显的朝向盘外的四级恒星运动速度。我们用MANGA,IFU观测了434个barred 星系，发现5个buckling bar候选体。发现概率与模拟一致。我们的发现使总发现数翻倍，且是唯一通过动力学发现的。
 
 ### 12日 周二
 * [A Luminous Quasar at Redshift 7.642](https://arxiv.org/abs/2101.03179)([pdf](https://arxiv.org/pdf/2101.03179.pdf)):目前为止最远的quasar，强outflow，宿主星系是star forming星系
