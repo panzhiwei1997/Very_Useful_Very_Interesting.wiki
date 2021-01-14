@@ -20,7 +20,7 @@ PS： The DT and RF methods used in this paper utilize the sklearn package avail
 Cygnus Superbubble (CSB) 在旋臂方向有13度宽的有软X射线的区域，可能来自强星风，超新星，或者hypernova. HaloSat观测了四个不重叠区域，其温度和吸收都相同，认为起源单一。
 
 * [Processing of gas in cosmological filaments around Virgo cluster](https://arxiv.org/pdf/2101.04389.pdf)
-GC中的星系与场星系的性质不同，我们想研究G在落入GC之前，在纤维或者GG中时是否就已经发生了改变，我们比较场星系，纤维中的星系，GC中的星系。发现场星系的SFR减少，quenching态星系的比例提高。且场星系中的HI与M*比值在落入团过程中下降，但比H2与M*比值下降得少。结论为星系在落入团过程中气体消耗先于SF停止。(G: galaxy, GC: galaxy cluster, GG: galaxy group, M*: stellar mass).
+GC中的星系与场星系的性质不同，我们想研究G在落入GC之前，在纤维或者GG中时是否就已经发生了改变，我们比较场星系，纤维中的星系，GC中的星系。发现场星系的SFR减少，quenching态星系的比例提高。且场星系中的HI与M_star比值在落入团过程中下降，但比H2与M_star比值下降得少。结论为星系在落入团过程中气体消耗先于SF停止。(G: galaxy, GC: galaxy cluster, GG: galaxy group, M_star: stellar mass).
 
 * [Buckling bars in nearly face-on galaxies observed with MaNGA](https://arxiv.org/pdf/2101.04157.pdf) 
 盘星系中大约一半有bar, 在模拟中，薄盘会经历一个快速事件，“buckling”, 此时盘的内区会凸出盘面，形成一个侧面看上去是X或者花生形状的轮廓。通过星系中恒速度的N体模拟，我们发现在face-on G中有一个明显的朝向盘外的四级恒星运动速度。我们用MANGA,IFU观测了434个barred 星系，发现5个buckling bar候选体。发现概率与模拟一致。我们的发现使总发现数翻倍，且是唯一通过动力学发现的。
