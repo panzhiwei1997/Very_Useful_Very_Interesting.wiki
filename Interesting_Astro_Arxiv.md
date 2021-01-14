@@ -1,6 +1,12 @@
 # 大家可以在这里分享当天有趣的arxiv文章，并给出一句话介绍（推荐理由或文章结论等），中英皆可，自己的话与文章原话皆可。
-
 格式为: * [文章题目](arxiv链接)([pdf](pdf链接)):文章介绍
+
+# 目录
+## 2021年
+### 1月 
+* [5日](#5日-周二)
+
+
 
 
 # 2021年
@@ -8,7 +14,7 @@
 ## 1月
 ### 14日 周四
 * [The Physics of Fast Radio Bursts](https://arxiv.org/abs/2101.04907)([pdf](https://arxiv.org/pdf/2101.04907.pdf)): Review
-
+* [Galaxy mergers up to z < 2.5 II: AGN incidence of merging galaxies at separations of 3-15 kpc](https://arxiv.org/abs/2101.05000)([pdf](https://arxiv.org/pdf/2101.05000.pdf)): 观测样本统计研究：merger与非merger星系里的AGN比例是一样的。SF星系中的AGN比例大于死亡星系。merger与SF有强关联。
 
 ### 13日 周三
 * [A parsec-scale faint jet in the nearby changing-look Seyfert galaxy Mrk 590](https://arxiv.org/abs/2101.04629)([pdf](https://arxiv.org/pdf/2101.04629.pdf)): 利用VLBA发现了jet。“To date, such a parsec-scale jet is rarely seen in the known changing-look AGN. The finding of the faint jet provides further strong support for variable accretion as the origin of the type changes in Mrk 590.”
