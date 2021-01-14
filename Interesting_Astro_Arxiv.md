@@ -19,6 +19,18 @@
 ### 14日 周四
 * [The Physics of Fast Radio Bursts](https://arxiv.org/abs/2101.04907)([pdf](https://arxiv.org/pdf/2101.04907.pdf)): Review
 * [Galaxy mergers up to z < 2.5 II: AGN incidence of merging galaxies at separations of 3-15 kpc](https://arxiv.org/abs/2101.05000)([pdf](https://arxiv.org/pdf/2101.05000.pdf)): 观测样本统计研究：merger与非merger星系里的AGN比例是一样的。SF星系中的AGN比例大于死亡星系。merger与SF有强关联。
+* [DESC DC2 Data Release Note](https://arxiv.org/pdf/2101.04855)
+LSST Data Challenge 2 (DC2), 300平方度的模拟巡天数据释放，下载网站、下载程序公布，欢迎评论。
+* [Fast and Accurate SED Modeling Using Machine Learning](https://arxiv.org/pdf/2101.04687.pdf)
+传统的SED拟合的结果不确定度高（来自不同的SF历史，尘埃消光）且计算时间久。我们用监督机器学习的模型得到了新的算法，可以考虑不同仪器的不同噪声，有限的训练数据，不准确的模型假设的影响。Corresponding plots for SNR=10 and SNR=20, along with our complete code, are available online at https://github.com/ astrogilda/mirkwood 
+* [SPIDERS: An Overview of The Largest Catalogue of Spectroscopically Confirmed X-ray Galaxy Clusters](https://arxiv.org/pdf/2101.04695.pdf)
+2740个X射线选择、光学（SDSS DR16）证认的星系团
+* [Exploring the contamination of the DES-Y1 Cluster Sample with SPT-SZ selected clusters](https://arxiv.org/pdf/2101.04984)
+交叉DES-Y1数据中的redMaPPer星系团与SPT-SZ星系团。用SZ效应估计的星系团质量来校准redMaPPer星系团的丰度-质量关系。SPT-SZ对于低丰度redMaPPer星系团的探测率比预期更低，所以在估计丰度-质量关系时低丰度星系团样本较少，称为low mass contaminants, 这无法在现在的SZ或者X射线巡天中探测到，可以作为SPT-3G, eROSITA的探测目标。
+*[OGLE-2019-BLG-0960Lb: The Smallest Microlensing Planet](https://arxiv.org/pdf/2101.04696)
+目前最小的质量比的微引力透镜行星，低于前人提出的可以探测的下限（Suzuki et al. 2016; Jung et al. 2019）。现在的仪器观测能力足以打破该限制。
+*[Temperature dependent appearance of exotic matter makes nascent neutron stars spin faster](https://arxiv.org/pdf/2101.04782)
+引力波对于双中子星合并的观测可以限制中子星并合之前和之后的态方程。在合并之后，超子(hyperons)在遗迹中形成，改变态方程。我们用finite-entropy态方程发现合并后的遗迹在冷却过程中会自旋加速。加速大小取决于中子星的态方程。强子存在（不存在），自旋加速为~540Hz (~360Hz). 
 
 ### 13日 周三
 * [A parsec-scale faint jet in the nearby changing-look Seyfert galaxy Mrk 590](https://arxiv.org/abs/2101.04629)([pdf](https://arxiv.org/pdf/2101.04629.pdf)): 利用VLBA发现了jet。“To date, such a parsec-scale jet is rarely seen in the known changing-look AGN. The finding of the faint jet provides further strong support for variable accretion as the origin of the type changes in Mrk 590.”
