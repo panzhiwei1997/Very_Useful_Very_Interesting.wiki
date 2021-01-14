@@ -22,7 +22,7 @@
 * [DESC DC2 Data Release Note](https://arxiv.org/pdf/2101.04855)
 LSST Data Challenge 2 (DC2), 300平方度的模拟巡天数据释放，下载网站、下载程序公布，欢迎评论。
 * [Fast and Accurate SED Modeling Using Machine Learning](https://arxiv.org/pdf/2101.04687.pdf)
-传统的SED拟合的结果不确定度高（来自不同的SF历史，尘埃消光）且计算时间久。我们用监督机器学习的模型得到了新的算法，可以考虑不同仪器的不同噪声，有限的训练数据，不准确的模型假设的影响。Corresponding plots for SNR=10 and SNR=20, along with our complete code, are available online at https://github.com/ astrogilda/mirkwood 
+传统的SED拟合的结果不确定度高（来自不同的SF历史，尘埃消光）且计算时间久。我们用监督机器学习的模型得到了新的算法，可以考虑不同仪器的不同噪声，有限的训练数据，不准确的模型假设的影响。Corresponding plots for SNR=10 and SNR=20, along with our complete code, are available online at https://github.com/astrogilda/mirkwood 
 * [SPIDERS: An Overview of The Largest Catalogue of Spectroscopically Confirmed X-ray Galaxy Clusters](https://arxiv.org/pdf/2101.04695.pdf)
 2740个X射线选择、光学（SDSS DR16）证认的星系团
 * [Exploring the contamination of the DES-Y1 Cluster Sample with SPT-SZ selected clusters](https://arxiv.org/pdf/2101.04984)
