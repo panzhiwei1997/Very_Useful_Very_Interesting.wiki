@@ -16,6 +16,11 @@
 
 # 2021年
 ## 1月
+### 15日 周五
+* [Eclipsing the X-ray emitting region in the active galaxy NGC 6814](https://arxiv.org/abs/2101.05433)([pdf](https://arxiv.org/pdf/2101.05433.pdf)):一团气体导致AGN的X射线发生变弱光变，可以用来限制X射线区域scale等诸多性质。
+
+
+
 ### 14日 周四
 * [The Physics of Fast Radio Bursts](https://arxiv.org/abs/2101.04907)([pdf](https://arxiv.org/pdf/2101.04907.pdf)): Review
 * [Galaxy mergers up to z < 2.5 II: AGN incidence of merging galaxies at separations of 3-15 kpc](https://arxiv.org/abs/2101.05000)([pdf](https://arxiv.org/pdf/2101.05000.pdf)): 观测样本统计研究：merger与非merger星系里的AGN比例是一样的。SF星系中的AGN比例大于死亡星系。merger与SF有强关联。
