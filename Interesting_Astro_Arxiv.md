@@ -22,7 +22,7 @@
 * [First constraints on the AGN X-ray luminosity function at z∼6 from an eROSITA-detected quasar](https://arxiv.org/abs/2101.05585)([pdf](https://arxiv.org/pdf/2101.05585.pdf)):对一个红移5.8 的quasar进行了X射线观测，对红移6的X射线光度函数进行限制。个人认为样本太小了。
 * [HUBS: A dedicated hot circumgalactic medium explorer](https://arxiv.org/abs/2101.05587)([pdf](https://arxiv.org/pdf/2101.05587.pdf)):清华大学的HUBS的目标是寻找热重子，解决missing baryon问题。
 * [The Emission Physics of Millisecond Pulsars](https://arxiv.org/abs/2101.05751)([pdf](https://arxiv.org/pdf/2101.05751.pdf)):“a chapter of the book 'Millisecond Pulsars'”
-* [The Dark Energy Survey Data Release 2](https://arxiv.org/pdf/2101.05765.pdf) DES DR2包括DES wide-area survey，覆盖 ∼5000deg2南银冠天区，5个宽波段测光，grizY. 包括∼691million天体，其中星系和恒星个数分别为543 million and 145 million。数据下载链接见5.7小节，下载链接如：https://des.ncsa.illinois. edu/desaccess/， https://des.ncsa.illinois.edu/releases 
+* [The Dark Energy Survey Data Release 2](https://arxiv.org/pdf/2101.05765.pdf) DES DR2包括DES wide-area survey，覆盖 ∼5000deg2南银冠天区，5个宽波段测光，grizY. 包括∼691million天体，其中星系和恒星个数分别为543 million and 145 million。数据下载链接见5.7小节，下载链接如：https://des.ncsa.illinois.edu/desaccess/， https://des.ncsa.illinois.edu/releases 
 * [VLA resolves unexpected radio structures in the Perseus cluster of galaxies](https://arxiv.org/pdf/2101.05305.pdf)
 We isolate for the first time the complete tail of radio emission of the bent-jet radio galaxy NGC 1272, which had been previously mistaken to be part of the radio mini-halo. We suggest interpretations for these structures that involve bulk motions of intracluster gas, the galaxy’s orbit in the cluster including projection effects, and the passage of the galaxy through a sloshing cold front. 
 
