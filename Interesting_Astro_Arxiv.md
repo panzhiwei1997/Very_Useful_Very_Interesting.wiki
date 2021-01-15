@@ -20,7 +20,7 @@
 ### 15日 周五
 * [Eclipsing the X-ray emitting region in the active galaxy NGC 6814](https://arxiv.org/abs/2101.05433)([pdf](https://arxiv.org/pdf/2101.05433.pdf)):一团气体导致AGN的X射线发生变弱光变，可以用来限制X射线区域scale等诸多性质。
 * [First constraints on the AGN X-ray luminosity function at z∼6 from an eROSITA-detected quasar](https://arxiv.org/abs/2101.05585)([pdf](https://arxiv.org/pdf/2101.05585.pdf)):对一个红移5.8 的quasar进行了X射线观测，对红移6的X射线光度函数进行限制。个人认为样本太小了。
-* [HUBS: A dedicated hot circumgalactic medium explorer](https://arxiv.org/abs/2101.05587)([pdf](https://arxiv.org/pdf/2101.05587.pdf)):HUBS的目标是寻找热重子，解决missing baryon问题。
+* [HUBS: A dedicated hot circumgalactic medium explorer](https://arxiv.org/abs/2101.05587)([pdf](https://arxiv.org/pdf/2101.05587.pdf)):清华大学的HUBS的目标是寻找热重子，解决missing baryon问题。
 
 
 ### 14日 周四
