@@ -20,6 +20,10 @@
 ## 1月
 ### 18日 周一
 * [Digital color codes of stars](https://arxiv.org/abs/2101.06254) ([pdf](https://arxiv.org/pdf/2101.06254)): We use pre-computed PHOENIX and TLUSTY stellar model spectra and convolve them with the three standard color matching functions for human color perception between 360nm and 830nm.
+![Beautiful GRB](https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/Astro_Arxiv_image/star_RGB.png)
+
+
+
 ### 15日 周五
 * [Eclipsing the X-ray emitting region in the active galaxy NGC 6814](https://arxiv.org/abs/2101.05433)([pdf](https://arxiv.org/pdf/2101.05433.pdf)): 一团气体导致AGN的X射线发生变弱光变，可以用来限制X射线区域scale等诸多性质。
 * [First constraints on the AGN X-ray luminosity function at z∼6 from an eROSITA-detected quasar](https://arxiv.org/abs/2101.05585)([pdf](https://arxiv.org/pdf/2101.05585.pdf)): 对一个红移5.8 的quasar进行了X射线观测，对红移6的X射线光度函数进行限制。个人认为样本太小了。
