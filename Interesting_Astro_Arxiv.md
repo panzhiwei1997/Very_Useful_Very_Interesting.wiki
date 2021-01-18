@@ -22,6 +22,7 @@
 * [Digital color codes of stars](https://arxiv.org/abs/2101.06254) ([pdf](https://arxiv.org/pdf/2101.06254)): We use pre-computed PHOENIX and TLUSTY stellar model spectra and convolve them with the three standard color matching functions for human color perception between 360nm and 830nm.
 ![Beautiful GRB](https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/Astro_Arxiv_image/star_RGB.png)
 
+* [Towards Cosmological Simulations of Dark Matter on Quantum Computers](https://arxiv.org/abs/2101.05821)([pdf](https://arxiv.org/pdf/2101.05821.pdf)):“Quantum circuits act linearly on quantum states, so nonlinearities (e.g. self-gravity in cosmological simulations) pose a significant challenge. Here we outline one potential approach to overcome this challenge and solve the (nonlinear) Schrodinger-Poisson equations for the evolution of self-gravitating dark matter”
 
 
 ### 15日 周五
