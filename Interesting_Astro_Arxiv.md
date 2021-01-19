@@ -4,6 +4,7 @@
 # 目录
 ## 2021年
 ### 1月 
+* [19日 周二](#19日-周二)
 * [18日 周一](#18日-周一)
 * [15日 周五](#15日-周五)
 * [14日 周四](#14日-周四)
@@ -18,6 +19,10 @@
 
 # 2021年
 ## 1月
+### 19日 周二
+* [An Active Galactic Nucleus Recognition Model based on Deep Neural Network](https://arxiv.org/abs/2101.06683)([pdf](https://arxiv.org/pdf/2101.06683.pdf)): The aim of this paper is not to compare with other machine learning model against NN and show that NN is the most efficient one at the current stage, but rather to confirm that NN can be used in selecting AGN. 
+
+
 ### 18日 周一
 * [Digital color codes of stars](https://arxiv.org/abs/2101.06254) ([pdf](https://arxiv.org/pdf/2101.06254)): We use pre-computed PHOENIX and TLUSTY stellar model spectra and convolve them with the three standard color matching functions for human color perception between 360nm and 830nm.
 ![Beautiful GRB](https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/Astro_Arxiv_image/star_RGB.png)
