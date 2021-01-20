@@ -4,6 +4,7 @@
 # 目录
 ## 2021年
 ### 1月 
+* [20日 周三](#19日-周三)
 * [19日 周二](#19日-周二)
 * [18日 周一](#18日-周一)
 * [15日 周五](#15日-周五)
@@ -19,6 +20,9 @@
 
 # 2021年
 ## 1月
+### 19日 周三
+
+
 ### 19日 周二
 * [An Active Galactic Nucleus Recognition Model based on Deep Neural Network](https://arxiv.org/abs/2101.06683)([pdf](https://arxiv.org/pdf/2101.06683.pdf)): The aim of this paper is not to compare with other machine learning model against NN and show that NN is the most efficient one at the current stage, but rather to confirm that NN can be used in selecting AGN. 
 * [Boyajian's Star B: The co-moving stellar companion to KIC 8462852](https://arxiv.org/abs/2101.06313)([pdf](https://arxiv.org/pdf/2101.06313.pdf)):KIC 8462852是一颗很有名的恒星，有着多次至今难以解释的光变，被外星人爱好者看作最有可能存在外星生命的恒星系统。这篇文章发现了它的伴星，“recommend that attempts to model KIC 8462852 A's light curve should revisit the possibility that the bound stellar companion may play a role in causing the irregular brightness variations, for example through disruption of the orbits of bodies around the primary due to long-term orbital evolution of the binary orbit.”
