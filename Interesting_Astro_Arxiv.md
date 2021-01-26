@@ -21,6 +21,8 @@
 # 2021年
 ## 1月
 ### 26日 周二
+* [文章题目](https://arxiv.org/abs/2101.10204)([pdf](https://arxiv.org/pdf/2101.10204.pdf)):“Here we report the discovery of the protocluster LAGER-z7OD1 at redshift of 6.93”（新纪录）
+
 
 
 ### 19日 周二
