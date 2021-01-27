@@ -4,6 +4,7 @@
 # 目录
 ## 2021年
 ### 1月 
+* [27日 周三](#27日-周三)
 * [26日 周二](#26日-周二)
 * [19日 周二](#19日-周二)
 * [18日 周一](#18日-周一)
@@ -20,14 +21,17 @@
 
 # 2021年
 ## 1月
+### 27日 周三
+
+
 ### 26日 周二
 * [A Lyman-α protocluster at redshift 6.9](https://arxiv.org/abs/2101.10204)([pdf](https://arxiv.org/pdf/2101.10204.pdf)):“Here we report the discovery of the protocluster LAGER-z7OD1 at redshift of 6.93”（新纪录）
-
 
 
 ### 19日 周二
 * [An Active Galactic Nucleus Recognition Model based on Deep Neural Network](https://arxiv.org/abs/2101.06683)([pdf](https://arxiv.org/pdf/2101.06683.pdf)): The aim of this paper is not to compare with other machine learning model against NN and show that NN is the most efficient one at the current stage, but rather to confirm that NN can be used in selecting AGN. 
 * [Boyajian's Star B: The co-moving stellar companion to KIC 8462852](https://arxiv.org/abs/2101.06313)([pdf](https://arxiv.org/pdf/2101.06313.pdf)):KIC 8462852是一颗很有名的恒星，有着多次至今难以解释的光变，被外星人爱好者看作最有可能存在外星生命的恒星系统。这篇文章发现了它的伴星，“recommend that attempts to model KIC 8462852 A's light curve should revisit the possibility that the bound stellar companion may play a role in causing the irregular brightness variations, for example through disruption of the orbits of bodies around the primary due to long-term orbital evolution of the binary orbit.”
+
 
 ### 18日 周一
 * [Digital color codes of stars](https://arxiv.org/abs/2101.06254) ([pdf](https://arxiv.org/pdf/2101.06254)): We use pre-computed PHOENIX and TLUSTY stellar model spectra and convolve them with the three standard color matching functions for human color perception between 360nm and 830nm.
@@ -45,6 +49,7 @@
 * [VLA resolves unexpected radio structures in the Perseus cluster of galaxies](https://arxiv.org/pdf/2101.05305.pdf)
 We isolate for the first time the complete tail of radio emission of the bent-jet radio galaxy NGC 1272, which had been previously mistaken to be part of the radio mini-halo. We suggest interpretations for these structures that involve bulk motions of intracluster gas, the galaxy’s orbit in the cluster including projection effects, and the passage of the galaxy through a sloshing cold front. 
 
+
 ### 14日 周四
 * [The Physics of Fast Radio Bursts](https://arxiv.org/abs/2101.04907)([pdf](https://arxiv.org/pdf/2101.04907.pdf)): Review
 * [Galaxy mergers up to z < 2.5 II: AGN incidence of merging galaxies at separations of 3-15 kpc](https://arxiv.org/abs/2101.05000)([pdf](https://arxiv.org/pdf/2101.05000.pdf)): 观测样本统计研究：merger与非merger星系里的AGN比例是一样的。SF星系中的AGN比例大于死亡星系。merger与SF有强关联。
@@ -61,24 +66,21 @@ LSST Data Challenge 2 (DC2), 300平方度的模拟巡天数据释放，下载网
 * [Temperature dependent appearance of exotic matter makes nascent neutron stars spin faster](https://arxiv.org/pdf/2101.04782)
 引力波对于双中子星合并的观测可以限制中子星并合之前和之后的态方程。在合并之后，超子(hyperons)在遗迹中形成，改变态方程。我们用finite-entropy态方程发现合并后的遗迹在冷却过程中会自旋加速。加速大小取决于中子星的态方程。强子存在（不存在），自旋加速为~540Hz (~360Hz). 
 
+
 ### 13日 周三
 * [A parsec-scale faint jet in the nearby changing-look Seyfert galaxy Mrk 590](https://arxiv.org/abs/2101.04629)([pdf](https://arxiv.org/pdf/2101.04629.pdf)): 利用VLBA发现了jet。“To date, such a parsec-scale jet is rarely seen in the known changing-look AGN. The finding of the faint jet provides further strong support for variable accretion as the origin of the type changes in Mrk 590.”
-
 * [X-ray Spectra and Multiwavelength Machine Learning Classification for Likely Counterparts to Fermi 3FGL Unassociated Sources](https://arxiv.org/pdf/2101.04128.pdf): 
 用机器学习算法把X射线, gamma射线光谱自动分类为quasars or pulsars。下一步，加入UV，光谱，radio的光谱或者加入流量变化信息。
 PS： The DT and RF methods used in this paper utilize the sklearn package available in Python. 
-
 * [Shocks in the Stacked Sunyaev-Zel’dovich Profiles of Clusters I: Analysis with the Three Hundred Simulations](https://arxiv.org/pdf/2101.04179.pdf)
 气体在落入星系团引力势阱中时，会受到一次或多次的shock的作用，然后变成ICM。shock对于ICM的热动力学性质有关，因此影响X射线和SZ观测。用模拟发现该shock应该可以被当前和未来的SZ观测发现。其位置与吸积率和slashback radius的位置相关。
-
 * [A HaloSat Analysis of the Cygnus Superbubble](https://arxiv.org/pdf/2101.04278.pdf)
 Cygnus Superbubble (CSB) 在旋臂方向有13度宽的有软X射线的区域，可能来自强星风，超新星，或者hypernova. HaloSat观测了四个不重叠区域，其温度和吸收都相同，认为起源单一。
-
 * [Processing of gas in cosmological filaments around Virgo cluster](https://arxiv.org/pdf/2101.04389.pdf)
 GC中的星系与场星系的性质不同，我们想研究G在落入GC之前，在纤维或者GG中时是否就已经发生了改变，我们比较场星系，纤维中的星系，GC中的星系。发现场星系的SFR减少，quenching态星系的比例提高。且场星系中的HI与M_star比值在落入团过程中下降，但比H2与M_star比值下降得少。结论为星系在落入团过程中气体消耗先于SF停止。(G: galaxy, GC: galaxy cluster, GG: galaxy group, M_star: stellar mass).
-
 * [Buckling bars in nearly face-on galaxies observed with MaNGA](https://arxiv.org/pdf/2101.04157.pdf) 
 盘星系中大约一半有bar, 在模拟中，薄盘会经历一个快速事件，“buckling”, 此时盘的内区会凸出盘面，形成一个侧面看上去是X或者花生形状的轮廓。通过星系中恒速度的N体模拟，我们发现在face-on G中有一个明显的朝向盘外的四级恒星运动速度。我们用MANGA,IFU观测了434个barred 星系，发现5个buckling bar候选体。发现概率与模拟一致。我们的发现使总发现数翻倍，且是唯一通过动力学发现的。
+
 
 ### 12日 周二
 * [A Luminous Quasar at Redshift 7.642](https://arxiv.org/abs/2101.03179)([pdf](https://arxiv.org/pdf/2101.03179.pdf)):目前为止最远的quasar，强outflow，宿主星系是star forming星系
@@ -86,23 +88,19 @@ GC中的星系与场星系的性质不同，我们想研究G在落入GC之前，
 
 ### 11日 周一
 * [Seeds Don't Sink: Even Massive Black Hole "Seeds" Cannot Migrate to Galaxy Centers Efficiently](https://arxiv.org/abs/2101.02727)([pdf](https://arxiv.org/pdf/2101.02727.pdf)):模拟表明超大质量黑洞种子可能到不了星系中心，文章讨论了两种可能的解决办法。
-
 * [The string theory swampland in the Euclid, SKA and Vera Rubin observatory era](https://arxiv.org/abs/2101.02942)([pdf](https://arxiv.org/pdf/2101.02942.pdf)): In this work, we focus on future observatories and investigate their capability to put string theory, which is sometimes said to be unfalsifiable, under serious pressure. 
+
 
 ### 8日 周五
 * [On strong correlation between shifted velocity and line width of broad blue-shifted [OIII] components in quasars](https://arxiv.org/abs/2101.02465) ([pdf](https://arxiv.org/pdf/2101.02465.pdf)): 宽的[OIII]线是来自内部AGN feedback driven的outflow，而与外部的窄线区无关。
-
 * [Spectroscopic and Photometric Redshift Estimation by Neural Networks For the China Space Station Optical Survey (CSS-OS)](https://arxiv.org/abs/2101.02532)([pdf](https://arxiv.org/pdf/2101.02532.pdf)):模拟CSST观测，机器学习红移测量。测光红移精确达0.01，光谱红移达0.001。个人觉得太理想了。
-
 * [A Unicorn in Monoceros: the 3M⊙ dark companion to the bright, nearby red giant V723 Mon is a non-interacting, mass-gap black hole candidate](https://arxiv.org/abs/2101.02212)([pdf](https://arxiv.org/pdf/2101.02212.pdf)): A black hole in lower mass gap.
+
 
 ### 7日 周四
 * [A closer look at white hole remnants](https://arxiv.org/abs/2101.01949) ([pdf](https://arxiv.org/pdf/2101.01949.pdf)): ホワイトホール、白い明日が待ってるぜ!
-
 * [VLA Imaging of H i-bearing Ultra-Diffuse Galaxies from the ALFALFA Survey](https://arxiv.org/abs/2101.01753) ([pdf](https://arxiv.org/pdf/2101.01753.pdf)): HI-bearing UDGs have normal H I morphology and follow the H I mass-size relation.
-
 * [The Connection between Mergers and AGN Activity in Simulated and Observed Massive Galaxies](https://arxiv.org/abs/2101.01729) ([pdf](https://arxiv.org/pdf/2101.01729.pdf)): "In the simulated massive galaxies studied here, mergers are not the primary drivers of AGN."
-
 
 
 ### 6日 周三
