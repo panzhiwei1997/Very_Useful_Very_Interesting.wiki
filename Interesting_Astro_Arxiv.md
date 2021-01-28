@@ -4,6 +4,7 @@
 # 目录
 ## 2021年
 ### 1月 
+* [28日 周四](#28日-周四)
 * [27日 周三](#27日-周三)
 * [26日 周二](#26日-周二)
 * [19日 周二](#19日-周二)
@@ -21,6 +22,9 @@
 
 # 2021年
 ## 1月
+###28日 周四
+
+
 ### 27日 周三
 * [Science and survival: insights from Astronomy](https://arxiv.org/abs/2101.10346)([pdf](https://arxiv.org/pdf/2101.10346.pdf)):This paper presents a brief overview of how astronomy can help society in COVID-19 times, and the lessons that come from studying our place in the Universe and the global coordination of scientific and outreach activities. 给人科普天文的时候可以参考这篇。
 
