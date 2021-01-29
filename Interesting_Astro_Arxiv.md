@@ -5,56 +5,54 @@
 ## 2021年
 
 ### 2月 
-* [1日 周一](#1日-周一）
-
+* [1日 周一](#2021/2/1-周一）
 ### 1月 
-* [29日 周五](#29日-周五)
-* [27日 周三](#27日-周三)
-* [26日 周二](#26日-周二)
-* [19日 周二](#19日-周二)
-* [18日 周一](#18日-周一)
-* [15日 周五](#15日-周五)
-* [14日 周四](#14日-周四)
-* [13日 周三](#13日-周三)
-* [12日 周二](#12日-周二)
-* [11日 周一](#11日-周一)
-* [8日 周五](#8日-周五)
-* [7日 周四](#7日-周四)
-* [6日 周三](#6日-周三)
-* [5日 周二](#5日-周二)
+* [29日 周五](#2021/1/29-周五)
+* [27日 周三](#2021/1/27-周三)
+* [26日 周二](#2021/1/26-周二)
+* [19日 周二](#2021/1/19-周二)
+* [18日 周一](#2021/1/18-周一)
+* [15日 周五](#2021/1/15-周五)
+* [14日 周四](#2021/1/14-周四)
+* [13日 周三](#2021/1/13-周三)
+* [12日 周二](#2021/1/12-周二)
+* [11日 周一](#2021/1/11-周一)
+* [8日 周五](#2021/1/8-周五)
+* [7日 周四](#2021/1/7-周四)
+* [6日 周三](#2021/1/6-周三)
+* [5日 周二](#2021/1/5-周二)
 
 
 # 2021年
-## 2月
-### 1日 周一
+##二月
+### 2021/2/1 周一
 
-
-## 1月
-### 29日 周五
+##一月
+### 2021/1/29 周五
 * [Wave Dark Matter](https://arxiv.org/abs/2101.11735)([pdf](https://arxiv.org/pdf/2101.11735.pdf)):一篇Annual Review。我第一次听说波暗物质的概念。
 
 
-### 27日 周三
+### 2021/1/27 周三
 * [Science and survival: insights from Astronomy](https://arxiv.org/abs/2101.10346)([pdf](https://arxiv.org/pdf/2101.10346.pdf)):This paper presents a brief overview of how astronomy can help society in COVID-19 times, and the lessons that come from studying our place in the Universe and the global coordination of scientific and outreach activities. 给人科普天文的时候可以参考这篇。
 
 
-### 26日 周二
+### 2021/1/26 周二
 * [A Lyman-α protocluster at redshift 6.9](https://arxiv.org/abs/2101.10204)([pdf](https://arxiv.org/pdf/2101.10204.pdf)):“Here we report the discovery of the protocluster LAGER-z7OD1 at redshift of 6.93”（新纪录）
 
 
-### 19日 周二
+### 2021/1/19 周二
 * [An Active Galactic Nucleus Recognition Model based on Deep Neural Network](https://arxiv.org/abs/2101.06683)([pdf](https://arxiv.org/pdf/2101.06683.pdf)): The aim of this paper is not to compare with other machine learning model against NN and show that NN is the most efficient one at the current stage, but rather to confirm that NN can be used in selecting AGN. 
 * [Boyajian's Star B: The co-moving stellar companion to KIC 8462852](https://arxiv.org/abs/2101.06313)([pdf](https://arxiv.org/pdf/2101.06313.pdf)):KIC 8462852是一颗很有名的恒星，有着多次至今难以解释的光变，被外星人爱好者看作最有可能存在外星生命的恒星系统。这篇文章发现了它的伴星，“recommend that attempts to model KIC 8462852 A's light curve should revisit the possibility that the bound stellar companion may play a role in causing the irregular brightness variations, for example through disruption of the orbits of bodies around the primary due to long-term orbital evolution of the binary orbit.”
 
 
-### 18日 周一
+### 2021/1/18 周一
 * [Digital color codes of stars](https://arxiv.org/abs/2101.06254) ([pdf](https://arxiv.org/pdf/2101.06254)): We use pre-computed PHOENIX and TLUSTY stellar model spectra and convolve them with the three standard color matching functions for human color perception between 360nm and 830nm.
 ![Beautiful GRB](https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/Astro_Arxiv_image/star_RGB.png)
 
 * [Towards Cosmological Simulations of Dark Matter on Quantum Computers](https://arxiv.org/abs/2101.05821)([pdf](https://arxiv.org/pdf/2101.05821.pdf)):“Quantum circuits act linearly on quantum states, so nonlinearities (e.g. self-gravity in cosmological simulations) pose a significant challenge. Here we outline one potential approach to overcome this challenge and solve the (nonlinear) Schrodinger-Poisson equations for the evolution of self-gravitating dark matter”
 
 
-### 15日 周五
+### 2021/1/15 周五
 * [Eclipsing the X-ray emitting region in the active galaxy NGC 6814](https://arxiv.org/abs/2101.05433)([pdf](https://arxiv.org/pdf/2101.05433.pdf)): 一团气体导致AGN的X射线发生变弱光变，可以用来限制X射线区域scale等诸多性质。
 * [First constraints on the AGN X-ray luminosity function at z∼6 from an eROSITA-detected quasar](https://arxiv.org/abs/2101.05585)([pdf](https://arxiv.org/pdf/2101.05585.pdf)): 对一个红移5.8 的quasar进行了X射线观测，对红移6的X射线光度函数进行限制。个人认为样本太小了。
 * [HUBS: A dedicated hot circumgalactic medium explorer](https://arxiv.org/abs/2101.05587)([pdf](https://arxiv.org/pdf/2101.05587.pdf)): 清华大学的HUBS的目标是寻找热重子，解决missing baryon问题。
@@ -64,7 +62,7 @@
 We isolate for the first time the complete tail of radio emission of the bent-jet radio galaxy NGC 1272, which had been previously mistaken to be part of the radio mini-halo. We suggest interpretations for these structures that involve bulk motions of intracluster gas, the galaxy’s orbit in the cluster including projection effects, and the passage of the galaxy through a sloshing cold front. 
 
 
-### 14日 周四
+### 2021/1/14 周四
 * [The Physics of Fast Radio Bursts](https://arxiv.org/abs/2101.04907)([pdf](https://arxiv.org/pdf/2101.04907.pdf)): Review
 * [Galaxy mergers up to z < 2.5 II: AGN incidence of merging galaxies at separations of 3-15 kpc](https://arxiv.org/abs/2101.05000)([pdf](https://arxiv.org/pdf/2101.05000.pdf)): 观测样本统计研究：merger与非merger星系里的AGN比例是一样的。SF星系中的AGN比例大于死亡星系。merger与SF有强关联。
 * [DESC DC2 Data Release Note](https://arxiv.org/pdf/2101.04855)
@@ -81,7 +79,7 @@ LSST Data Challenge 2 (DC2), 300平方度的模拟巡天数据释放，下载网
 引力波对于双中子星合并的观测可以限制中子星并合之前和之后的态方程。在合并之后，超子(hyperons)在遗迹中形成，改变态方程。我们用finite-entropy态方程发现合并后的遗迹在冷却过程中会自旋加速。加速大小取决于中子星的态方程。强子存在（不存在），自旋加速为~540Hz (~360Hz). 
 
 
-### 13日 周三
+### 2021/1/13 周三
 * [A parsec-scale faint jet in the nearby changing-look Seyfert galaxy Mrk 590](https://arxiv.org/abs/2101.04629)([pdf](https://arxiv.org/pdf/2101.04629.pdf)): 利用VLBA发现了jet。“To date, such a parsec-scale jet is rarely seen in the known changing-look AGN. The finding of the faint jet provides further strong support for variable accretion as the origin of the type changes in Mrk 590.”
 * [X-ray Spectra and Multiwavelength Machine Learning Classification for Likely Counterparts to Fermi 3FGL Unassociated Sources](https://arxiv.org/pdf/2101.04128.pdf): 
 用机器学习算法把X射线, gamma射线光谱自动分类为quasars or pulsars。下一步，加入UV，光谱，radio的光谱或者加入流量变化信息。
@@ -96,33 +94,33 @@ GC中的星系与场星系的性质不同，我们想研究G在落入GC之前，
 盘星系中大约一半有bar, 在模拟中，薄盘会经历一个快速事件，“buckling”, 此时盘的内区会凸出盘面，形成一个侧面看上去是X或者花生形状的轮廓。通过星系中恒速度的N体模拟，我们发现在face-on G中有一个明显的朝向盘外的四级恒星运动速度。我们用MANGA,IFU观测了434个barred 星系，发现5个buckling bar候选体。发现概率与模拟一致。我们的发现使总发现数翻倍，且是唯一通过动力学发现的。
 
 
-### 12日 周二
+### 2021/1/12 周二
 * [A Luminous Quasar at Redshift 7.642](https://arxiv.org/abs/2101.03179)([pdf](https://arxiv.org/pdf/2101.03179.pdf)):目前为止最远的quasar，强outflow，宿主星系是star forming星系
 
 
-### 11日 周一
+### 2021/1/11 周一
 * [Seeds Don't Sink: Even Massive Black Hole "Seeds" Cannot Migrate to Galaxy Centers Efficiently](https://arxiv.org/abs/2101.02727)([pdf](https://arxiv.org/pdf/2101.02727.pdf)):模拟表明超大质量黑洞种子可能到不了星系中心，文章讨论了两种可能的解决办法。
 * [The string theory swampland in the Euclid, SKA and Vera Rubin observatory era](https://arxiv.org/abs/2101.02942)([pdf](https://arxiv.org/pdf/2101.02942.pdf)): In this work, we focus on future observatories and investigate their capability to put string theory, which is sometimes said to be unfalsifiable, under serious pressure. 
 
 
-### 8日 周五
+### 2021/1/8 周五
 * [On strong correlation between shifted velocity and line width of broad blue-shifted [OIII] components in quasars](https://arxiv.org/abs/2101.02465) ([pdf](https://arxiv.org/pdf/2101.02465.pdf)): 宽的[OIII]线是来自内部AGN feedback driven的outflow，而与外部的窄线区无关。
 * [Spectroscopic and Photometric Redshift Estimation by Neural Networks For the China Space Station Optical Survey (CSS-OS)](https://arxiv.org/abs/2101.02532)([pdf](https://arxiv.org/pdf/2101.02532.pdf)):模拟CSST观测，机器学习红移测量。测光红移精确达0.01，光谱红移达0.001。个人觉得太理想了。
 * [A Unicorn in Monoceros: the 3M⊙ dark companion to the bright, nearby red giant V723 Mon is a non-interacting, mass-gap black hole candidate](https://arxiv.org/abs/2101.02212)([pdf](https://arxiv.org/pdf/2101.02212.pdf)): A black hole in lower mass gap.
 
 
-### 7日 周四
+### 2021/1/7 周四
 * [A closer look at white hole remnants](https://arxiv.org/abs/2101.01949) ([pdf](https://arxiv.org/pdf/2101.01949.pdf)): ホワイトホール、白い明日が待ってるぜ!
 * [VLA Imaging of H i-bearing Ultra-Diffuse Galaxies from the ALFALFA Survey](https://arxiv.org/abs/2101.01753) ([pdf](https://arxiv.org/pdf/2101.01753.pdf)): HI-bearing UDGs have normal H I morphology and follow the H I mass-size relation.
 * [The Connection between Mergers and AGN Activity in Simulated and Observed Massive Galaxies](https://arxiv.org/abs/2101.01729) ([pdf](https://arxiv.org/pdf/2101.01729.pdf)): "In the simulated massive galaxies studied here, mergers are not the primary drivers of AGN."
 
 
-### 6日 周三
+### 2021/1/6 周三
 * [Searching for energy-resolved quasi-periodic oscillations in AGN](https://arxiv.org/abs/2101.01194) ([pdf](https://arxiv.org/pdf/2101.01194.pdf)): 目前只有1个robust的QPO AGN，这篇文章找了6个候选体。
 * [Subaru High-z Exploration of Low-Luminosity Quasars (SHELLQs) XII. Extended [C II] Structure (Merger or Outflow) in a z = 6.72 Red Quasar](https://arxiv.org/abs/2101.01199) ([pdf](https://arxiv.org/pdf/2101.01199.pdf)): ALMA观测这个最远的红类星体，认为AGNfeedback不足以quench star formation。
 * [Gravitational tuning forks and hierarchical triple systems](https://arxiv.org/abs/2101.01186) ([pdf](https://arxiv.org/pdf/2101.01186.pdf)): The gravitational wave from stellar-mass binary black hole can "resonantly excite the quasinormal modes of the SMBH, as in the resonant excitation of two tuning forks with matching frequencies"
 
 
-### 5日 周二
+### 2021/1/5 周二
 * [The relation between AGN type and host galaxy properties](https://arxiv.org/abs/2101.00724) ([pdf](https://arxiv.org/pdf/2101.00724.pdf)): "no significant link between the AGN type and these host galaxy properties."
 * [The Brightness of VisorSat-Design Starlink Satellites](https://arxiv.org/abs/2101.00374) ([pdf](https://arxiv.org/pdf/2101.00374.pdf)): 最新的星链卫星的亮度是原始的1/3。
