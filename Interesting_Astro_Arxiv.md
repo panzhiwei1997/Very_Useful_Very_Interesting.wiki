@@ -8,8 +8,8 @@
 # 目录
 - [2021年](#2021年)
   - [2月](#2月)
+    - [4日 周四](#4日-周四)
     - [3日 周三](#3日-周三)
-    - [2日 周二](#2日-周二)
     - [1日 周一](#1日-周一)
   - [1月](#1月)
     - [29日 周五](#29日-周五)
@@ -33,9 +33,9 @@
 
 # 2021年
 ## 2月
-### 3日 周三
+### 4日 周四
 
-### 2日 周二
+### 3日 周三
 
 ### 1日 周一
 * [GLEAM: Galaxy Line Emission & Absorption Modeling](https://arxiv.org/abs/2101.12231) ([pdf](https://arxiv.org/pdf/2101.12231.pdf)):“a Python tool for fitting Gaussian models to emission and absorption lines in large samples of 1D extragalactic spectra...With GLEAM, users can uniformly process a variety of spectra, including galaxies and active galactic nuclei, in a wide range of instrument setups and signal-to-noise regimes.”
