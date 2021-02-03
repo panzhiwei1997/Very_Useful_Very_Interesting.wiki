@@ -36,6 +36,7 @@
 ### 4日 周四
 
 ### 3日 周三
+* ["A more probable explanation" is still impossible to explain GN-z11-flash: in response to Steinhardt et al. ](https://arxiv.org/abs/2102.01239) ([pdf](https://arxiv.org/pdf/2102.01239.pdf)):刚正面了，吃瓜看戏。
 
 ### 1日 周一
 * [GLEAM: Galaxy Line Emission & Absorption Modeling](https://arxiv.org/abs/2101.12231) ([pdf](https://arxiv.org/pdf/2101.12231.pdf)):“a Python tool for fitting Gaussian models to emission and absorption lines in large samples of 1D extragalactic spectra...With GLEAM, users can uniformly process a variety of spectra, including galaxies and active galactic nuclei, in a wide range of instrument setups and signal-to-noise regimes.”
