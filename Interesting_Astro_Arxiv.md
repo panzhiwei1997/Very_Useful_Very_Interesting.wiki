@@ -35,7 +35,7 @@
 ## 2月
 ### 5日 周五
 * [Binary-driven stellar rotation evolution at the main-sequence turn-off in star clusters](https://arxiv.org/abs/2102.02352) ([pdf](https://arxiv.org/pdf/2102.02352.pdf)):Weijia师兄的文章. “we find a tight correlation between the number ratio of slow rotators and the clusters' binary fractions. ”
-
+![fb_rot](https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/Astro_Arxiv_image/fb_rot.png)
 
 
 ### 3日 周三
