@@ -8,7 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [2月](#2月)
-    - [4日 周四](#4日-周四)
+    - [5日 周五](#5日-周五)
     - [3日 周三](#3日-周三)
     - [1日 周一](#1日-周一)
   - [1月](#1月)
@@ -33,7 +33,7 @@
 
 # 2021年
 ## 2月
-### 4日 周四
+### 5日 周五
 
 ### 3日 周三
 * ["A more probable explanation" is still impossible to explain GN-z11-flash: in response to Steinhardt et al. ](https://arxiv.org/abs/2102.01239) ([pdf](https://arxiv.org/pdf/2102.01239.pdf)):刚正面了，吃瓜看戏。
