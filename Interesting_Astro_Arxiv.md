@@ -34,9 +34,8 @@
 # 2021年
 ## 2月
 ### 5日 周五
-* [Binary-driven stellar rotation evolution at the main-sequence turn-off in star clusters](https://arxiv.org/abs/2102.02352) ([pdf](https://arxiv.org/pdf/2102.02352.pdf)):Weijia师兄的文章. “we find a tight correlation between the number ratio of slow rotators and the clusters' binary fractions. ”
-![fb_rot](https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/Astro_Arxiv_image/fb_rot.png)
-
+* [Binary-driven stellar rotation evolution at the main-sequence turn-off in star clusters](https://arxiv.org/abs/2102.02352) ([pdf](https://arxiv.org/pdf/2102.02352.pdf)):Weijia师兄的文章. “we find a tight correlation between the number ratio of slow rotators and the clusters' binary fractions. ” 或许样本量还得再大一点。
+<img width="300" height="250" src="https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/Astro_Arxiv_image/fb_rot.png"/>
 
 ### 3日 周三
 * ["A more probable explanation" is still impossible to explain GN-z11-flash: in response to Steinhardt et al. ](https://arxiv.org/abs/2102.01239) ([pdf](https://arxiv.org/pdf/2102.01239.pdf)):刚正面了，吃瓜看戏。
