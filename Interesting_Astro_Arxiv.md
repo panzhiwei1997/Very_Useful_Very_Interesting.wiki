@@ -36,6 +36,7 @@
 ## 2月
 ### 10日 周三
 * [The GN-z11-Flash Event Can be a Satellite Glint](https://arxiv.org/abs/2102.04466) ([pdf](https://arxiv.org/pdf/2102.04466.pdf)): 另一批人也认为找个信号来自卫星反光。争论仍在继续。
+* [PyAutoFit: A Classy Probabilistic Programming Language for Model Composition and Fitting](https://arxiv.org/abs/2102.04472) ([pdf](https://arxiv.org/pdf/2102.04472.pdf)): [github](https://github.com/Jammy2211/autofit_workspace)
 
 
 ### 5日 周五
