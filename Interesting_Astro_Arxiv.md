@@ -8,7 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [2月](#2月)
-    - [8日 周一](#8日-周一)
+    - [10日 周三](#10日-周三)
     - [5日 周五](#5日-周五)
     - [3日 周三](#3日-周三)
     - [1日 周一](#1日-周一)
@@ -34,7 +34,9 @@
 
 # 2021年
 ## 2月
-### 8日 周一
+### 10日 周三
+* [The GN-z11-Flash Event Can be a Satellite Glint](https://arxiv.org/abs/2102.04466) ([pdf](https://arxiv.org/pdf/2102.04466.pdf)): 另一批人也认为找个信号来自卫星反光。争论仍在继续。
+
 
 ### 5日 周五
 * [Binary-driven stellar rotation evolution at the main-sequence turn-off in star clusters](https://arxiv.org/abs/2102.02352) ([pdf](https://arxiv.org/pdf/2102.02352.pdf)): k所的文章. “we find a tight correlation between the number ratio of slow rotators and the clusters' binary fractions. ” 或许样本量还得再大一点。
