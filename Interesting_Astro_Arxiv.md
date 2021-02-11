@@ -37,7 +37,7 @@
 ### 10日 周三
 * [The GN-z11-Flash Event Can be a Satellite Glint](https://arxiv.org/abs/2102.04466) ([pdf](https://arxiv.org/pdf/2102.04466.pdf)): 另一批人也认为找个信号来自卫星反光。争论仍在继续。
 * [PyAutoFit: A Classy Probabilistic Programming Language for Model Composition and Fitting](https://arxiv.org/abs/2102.04472) ([pdf](https://arxiv.org/pdf/2102.04472.pdf)): [github](https://github.com/Jammy2211/autofit_workspace)
-
+* [The first measurement of the quasar lifetime distribution](https://arxiv.org/abs/2102.04477) ([pdf](https://arxiv.org/pdf/2102.04477.pdf)):  “the extent of the He II Lyα proximity zones in the absorption spectra of zqso∼3−4 quasars constitutes a unique probe”：mean=⟨log10(tQ/Myr)⟩=0.22，
 
 ### 5日 周五
 * [Binary-driven stellar rotation evolution at the main-sequence turn-off in star clusters](https://arxiv.org/abs/2102.02352) ([pdf](https://arxiv.org/pdf/2102.02352.pdf)): k所的文章. “we find a tight correlation between the number ratio of slow rotators and the clusters' binary fractions. ” 或许样本量还得再大一点。
