@@ -36,6 +36,7 @@
 # 2021年
 ## 2月
 ### 16日 周二
+* [A Systematic Survey for z < 0.04 Changing-Look AGNs](https://arxiv.org/abs/2102.07351) ([pdf](https://arxiv.org/pdf/2102.07351.pdf)): “e. We use SkyMapper, Pan-STARRS and the Véron-Cetty & Véron (2010) catalogue to search the entire sky ...we identify two new changing look AGNs”
 
 ### 10日 周三
 * [The GN-z11-Flash Event Can be a Satellite Glint](https://arxiv.org/abs/2102.04466) ([pdf](https://arxiv.org/pdf/2102.04466.pdf)): 另一批人也认为找个信号来自卫星反光。争论仍在继续。
