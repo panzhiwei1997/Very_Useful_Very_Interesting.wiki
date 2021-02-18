@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [2月](#2月)
+    - [18日 周四](#18日-周四)
     - [17日 周三](#17日-周三)
     - [16日 周二](#16日-周二)
     - [10日 周三](#10日-周三)
@@ -36,6 +37,8 @@
 
 # 2021年
 ## 2月
+### 18日 周四
+
 ### 17日 周三
 * [The X-SHOOTER Lyman-α survey at z=2 (XLS-z2) I: the panchromatic spectrum of typical Lyman-α emitters](https://arxiv.org/abs/2102.07779) ([pdf](https://arxiv.org/pdf/2102.07779.pdf)): “XLS-𝑧2 is a deep spectroscopic survey of 35 Lyman-𝛼 emitters (LAEs) utilising ≈ 90 hours
 of exposure time with VLT/X-SHOOTER and covers rest-frame Ly𝛼 to H𝛼 emission with
