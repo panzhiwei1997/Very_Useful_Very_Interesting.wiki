@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [2月](#2月)
+    - [19日 周五](#19日-周五)
     - [18日 周四](#18日-周四)
     - [17日 周三](#17日-周三)
     - [16日 周二](#16日-周二)
@@ -37,7 +38,11 @@
 
 # 2021年
 ## 2月
+### 19日 周五
+* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
 ### 18日 周四
+* [The THESEUS space mission: updated design, profile and expected performances](https://arxiv.org/abs/2102.08702) ([pdf](https://arxiv.org/pdf/2102.08702)): “THESEUS is a space mission concept, currently under Phase A study by ESA as candidate M5 mission, aiming at exploiting Gamma-Ray Bursts for investigating the early Universe”
 
 ### 17日 周三
 * [The X-SHOOTER Lyman-α survey at z=2 (XLS-z2) I: the panchromatic spectrum of typical Lyman-α emitters](https://arxiv.org/abs/2102.07779) ([pdf](https://arxiv.org/pdf/2102.07779.pdf)): “XLS-𝑧2 is a deep spectroscopic survey of 35 Lyman-𝛼 emitters (LAEs) utilising ≈ 90 hours
