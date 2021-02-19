@@ -39,7 +39,13 @@
 # 2021年
 ## 2月
 ### 19日 周五
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+* [Cygnus X-1 contains a 21-solar mass black hole -- implications for massive star winds](https://arxiv.org/abs/2102.09091) ([pdf](https://arxiv.org/pdf/2102.09091)): “The evolution of massive stars is influenced by the mass lost to stellar winds over their lifetimes. These winds limit the masses of the stellar remnants (such as black holes)...this implies a black hole mass of 21.2±2.2 solar masses, higher than previous measurements.”
+
+* [QSO photometric redshifts using machine learning and neural networks](https://arxiv.org/abs/2102.09177) ([pdf](https://arxiv.org/pdf/2102.09177.pdf)): deep learning比knn和决策树效果更好。
+
+* [The Diverse Morphology, Stellar Population, and Black Hole Scaling Relations of the Host Galaxies of Nearby Quasars](https://arxiv.org/abs/2102.09190) ([pdf](https://arxiv.org/pdf/2102.09190.pdf)): 文章介绍
+
+
 
 ### 18日 周四
 * [The THESEUS space mission: updated design, profile and expected performances](https://arxiv.org/abs/2102.08702) ([pdf](https://arxiv.org/pdf/2102.08702)): “THESEUS is a space mission concept, currently under Phase A study by ESA as candidate M5 mission, aiming at exploiting Gamma-Ray Bursts for investigating the early Universe”
