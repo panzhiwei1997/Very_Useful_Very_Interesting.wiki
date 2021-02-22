@@ -44,6 +44,7 @@
 
 ### 22日 周一
 * [Finding Quasars behind the Galactic Plane. I. Candidate Selections with Transfer Learning](https://arxiv.org/abs/2102.09770) ([pdf](https://arxiv.org/pdf/2102.09770.pdf)): “We obtain a reliable GPQ candidate catalog with 160, 946 sources located at |b| ≤ 20◦in PS1-AllWISE footprint...in a wide redshift range (0<z≲5)”
+* [Accretion onto a small black hole at the center of a neutron star](https://arxiv.org/abs/2102.09574) ([pdf](https://arxiv.org/pdf/2102.09574.pdf)): We revisit the system consisting of a neutron star that harbors a small, possibly primordial, black hole at its center, focusing on a nonspinning black hole embedded in a nonrotating neutron star.
 
 ### 19日 周五
 * [Cygnus X-1 contains a 21-solar mass black hole -- implications for massive star winds](https://arxiv.org/abs/2102.09091) ([pdf](https://arxiv.org/pdf/2102.09091)): “The evolution of massive stars is influenced by the mass lost to stellar winds over their lifetimes. These winds limit the masses of the stellar remnants (such as black holes)...this implies a black hole mass of 21.2±2.2 solar masses, higher than previous measurements.”
