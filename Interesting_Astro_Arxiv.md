@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [2月](#2月)
+    - [24日 周三](#24日-周三)
     - [23日 周二](#23日-周二)
     - [22日 周一](#22日-周一)
     - [19日 周五](#19日-周五)
@@ -40,7 +41,11 @@
 
 # 2021年
 ## 2月
+### 24日 周三
+* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
 ### 23日 周二
+* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
 ### 22日 周一
 * [Finding Quasars behind the Galactic Plane. I. Candidate Selections with Transfer Learning](https://arxiv.org/abs/2102.09770) ([pdf](https://arxiv.org/pdf/2102.09770.pdf)): “We obtain a reliable GPQ candidate catalog with 160, 946 sources located at |b| ≤ 20◦in PS1-AllWISE footprint...in a wide redshift range (0<z≲5)”
