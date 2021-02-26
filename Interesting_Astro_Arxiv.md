@@ -46,7 +46,7 @@
 
 ## 2月
 ### 26日 周五
-* [Discovery of Candidate X-ray Jets in High-Redshift Quasars]((https://arxiv.org/abs/2102.12609) ([pdf](https://arxiv.org/pdf/2102.12609.pdf))
+* [Discovery of Candidate X-ray Jets in High-Redshift Quasars](https://arxiv.org/abs/2102.12609) ([pdf](https://arxiv.org/pdf/2102.12609.pdf))
 * [A Forty Year Journey](https://arxiv.org/abs/2102.13000) ([pdf](https://arxiv.org/ftp/arxiv/papers/2102/2102.13000.pdf)): “I try to describe the stepwise progress in proving that massive black holes do exist in the Universe.”     —— Reinhard Genzel
 
 ### 24日 周三
