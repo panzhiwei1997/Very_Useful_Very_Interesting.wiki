@@ -9,7 +9,6 @@
 - [2021年](#2021年)
   - [2月](#2月)
     - [26日 周五](#26日-周五)
-    - [25日 周四](#25日-周四)
     - [24日 周三](#24日-周三)
     - [22日 周一](#22日-周一)
     - [19日 周五](#19日-周五)
@@ -41,12 +40,14 @@
 
 
 # 2021年
+## 3月
+### 1日 周一
+ * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
 ## 2月
 ### 26日 周五
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
-
-### 25日 周四
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+* [Discovery of Candidate X-ray Jets in High-Redshift Quasars]((https://arxiv.org/abs/2102.12609) ([pdf](https://arxiv.org/pdf/2102.12609.pdf))
+* [A Forty Year Journey](https://arxiv.org/abs/2102.13000) ([pdf](https://arxiv.org/ftp/arxiv/papers/2102/2102.13000.pdf)): “I try to describe the stepwise progress in proving that massive black holes do exist in the Universe.”     —— Reinhard Genzel
 
 ### 24日 周三
 * [Delayed Radio Flares from a Tidal Disruption Event](https://arxiv.org/abs/2102.11290) ([pdf](https://arxiv.org/pdf/2102.11290.pdf)): "Radio emission has been detected in only a handful of TDEs...the detection of a flare six months later, followed by a second and brighter flare...the standard scenario is unable to explain the combined temporal and spectral properties of the delayed flare."
@@ -61,8 +62,6 @@
 * [QSO photometric redshifts using machine learning and neural networks](https://arxiv.org/abs/2102.09177) ([pdf](https://arxiv.org/pdf/2102.09177.pdf)): deep learning比knn和决策树效果更好。
 
 * [The Diverse Morphology, Stellar Population, and Black Hole Scaling Relations of the Host Galaxies of Nearby Quasars](https://arxiv.org/abs/2102.09190) ([pdf](https://arxiv.org/pdf/2102.09190.pdf)): 文章介绍
-
-
 
 ### 18日 周四
 * [The THESEUS space mission: updated design, profile and expected performances](https://arxiv.org/abs/2102.08702) ([pdf](https://arxiv.org/pdf/2102.08702)): “THESEUS is a space mission concept, currently under Phase A study by ESA as candidate M5 mission, aiming at exploiting Gamma-Ray Bursts for investigating the early Universe”
@@ -93,6 +92,9 @@ R≈ 4000”
 * [GLEAM: Galaxy Line Emission & Absorption Modeling](https://arxiv.org/abs/2101.12231) ([pdf](https://arxiv.org/pdf/2101.12231.pdf)): “a Python tool for fitting Gaussian models to emission and absorption lines in large samples of 1D extragalactic spectra...With GLEAM, users can uniformly process a variety of spectra, including galaxies and active galactic nuclei, in a wide range of instrument setups and signal-to-noise regimes.”
 * [A more probable explanation for a continuum flash in the direction of a redshift ≈ 11 galaxy](https://arxiv.org/abs/2101.12738) ([pdf](https://arxiv.org/pdf/2101.12738.pdf)): 认为江老师发现的红移11的暂现源不一定是GRB，更大概率是太阳系内的信号。
   
+
+
+
 ## 1月
 ### 29日 周五
 * [Wave Dark Matter](https://arxiv.org/abs/2101.11735)([pdf](https://arxiv.org/pdf/2101.11735.pdf)): 一篇Annual Review。我第一次听说波暗物质的概念。
@@ -110,7 +112,6 @@ R≈ 4000”
 ### 18日 周一
 * [Digital color codes of stars](https://arxiv.org/abs/2101.06254) ([pdf](https://arxiv.org/pdf/2101.06254)): We use pre-computed PHOENIX and TLUSTY stellar model spectra and convolve them with the three standard color matching functions for human color perception between 360nm and 830nm.
 ![Beautiful GRB](https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/Astro_Arxiv_image/star_RGB.png)
-
 * [Towards Cosmological Simulations of Dark Matter on Quantum Computers](https://arxiv.org/abs/2101.05821)([pdf](https://arxiv.org/pdf/2101.05821.pdf)): “Quantum circuits act linearly on quantum states, so nonlinearities (e.g. self-gravity in cosmological simulations) pose a significant challenge. Here we outline one potential approach to overcome this challenge and solve the (nonlinear) Schrodinger-Poisson equations for the evolution of self-gravitating dark matter”
 
 ### 15日 周五
@@ -152,7 +153,6 @@ R≈ 4000”
 * [On strong correlation between shifted velocity and line width of broad blue-shifted [OIII] components in quasars](https://arxiv.org/abs/2101.02465) ([pdf](https://arxiv.org/pdf/2101.02465.pdf)): 宽的[OIII]线是来自内部AGN feedback driven的outflow，而与外部的窄线区无关。
 * [Spectroscopic and Photometric Redshift Estimation by Neural Networks For the China Space Station Optical Survey (CSS-OS)](https://arxiv.org/abs/2101.02532)([pdf](https://arxiv.org/pdf/2101.02532.pdf)): 模拟CSST观测，机器学习红移测量。测光红移精确达0.01，光谱红移达0.001。个人觉得太理想了。
 * [A Unicorn in Monoceros: the 3M⊙ dark companion to the bright, nearby red giant V723 Mon is a non-interacting, mass-gap black hole candidate](https://arxiv.org/abs/2101.02212)([pdf](https://arxiv.org/pdf/2101.02212.pdf)): A black hole in lower mass gap.
-
 
 ### 7日 周四
 * [A closer look at white hole remnants](https://arxiv.org/abs/2101.01949) ([pdf](https://arxiv.org/pdf/2101.01949.pdf)): ホワイトホール、白い明日が待ってるぜ!
