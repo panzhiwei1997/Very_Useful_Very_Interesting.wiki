@@ -66,7 +66,7 @@
 
 * [QSO photometric redshifts using machine learning and neural networks](https://arxiv.org/abs/2102.09177) ([pdf](https://arxiv.org/pdf/2102.09177.pdf)): deep learning比knn和决策树效果更好。
 
-* [The Diverse Morphology, Stellar Population, and Black Hole Scaling Relations of the Host Galaxies of Nearby Quasars](https://arxiv.org/abs/2102.09190) ([pdf](https://arxiv.org/pdf/2102.09190.pdf)): 文章介绍
+* [The Diverse Morphology, Stellar Population, and Black Hole Scaling Relations of the Host Galaxies of Nearby Quasars](https://arxiv.org/abs/2102.09190) ([pdf](https://arxiv.org/pdf/2102.09190.pdf)): "Hosts with black holes more massive than 10^8 Msun behave similarly to classical bulges and early-type galaxies, while those with less massive black holes, particular the narrow-line Seyfert 1s, are consistent with pseudo bulges in late-type galaxies. We argue that pseudo bulges experience recent or ongoing nuclear star formation."
 
 ### 18日 周四
 * [The THESEUS space mission: updated design, profile and expected performances](https://arxiv.org/abs/2102.08702) ([pdf](https://arxiv.org/pdf/2102.08702)): “THESEUS is a space mission concept, currently under Phase A study by ESA as candidate M5 mission, aiming at exploiting Gamma-Ray Bursts for investigating the early Universe”
