@@ -44,9 +44,14 @@
 
 # 2021年
 ## 3月
+### 3日 周三
+* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
 ### 2日 周二
  * [2MASX J00423991+3017515: An offset active galactic nucleus in an interacting system](https://arxiv.org/abs/2103.00012) ([pdf](https://arxiv.org/pdf/2103.00012.pdf)): “Two unique properties are revealed: the peaks of the broad Balmer emission
-lines (associated with gas orbiting very near the supermassive black hole) are blue shifted from the corresponding narrow line emission and host galaxy absorption by 1540 km s−1, and the AGN is spatially displaced from the apparent center of its host...propose that 2MASX J00423991+3017515 may be an AGN with an unusually strong wind residing in a uniquely configured major merger, or that it is an AGN recoiling from either a gravitational “slingshot” in a three-body interaction or from a kick due to the asymmetric emission of gravitational waves following the coalescence of two progenitor supermassive black holes.
+lines (associated with gas orbiting very near the supermassive black hole) are blue shifted from the corresponding narrow line emission and host galaxy absorption by 1540 km s−1, and the AGN is spatially displaced from the apparent center of its host...propose that 2MASX J00423991+3017515 may be an AGN with an unusually strong wind residing in a uniquely configured major merger, or that it is an AGN recoiling from either a gravitational “slingshot” in a three-body interaction or from a kick due to the asymmetric emission of gravitational waves following the coalescence of two progenitor supermassive black holes."
+ * [The Quasar Feedback Survey: Discovering hidden Radio-AGN and their connection to the host galaxy ionised gas](https://arxiv.org/abs/2103.00014) ([pdf](https://arxiv.org/pdf/2103.00014.pdf)): "These observations add to the growing evidence of a connection between the radio emission and ionised gas ([O III])in quasar host galaxies."
+* [Geometric Distances of Quasars Measured by Spectroastrometry and Reverberation Mapping:Monte Carlo Simulations](https://arxiv.org/abs/2103.00138) ([pdf](https://arxiv.org/pdf/2103.00138.pdf)): “A new method of measuring parallax distances has been successfully applied to the quasar through joint analysis of spectroastrometry (SA) and reverberation mapping (RM) observation of its broad line region (BLR)...We show that SARM analyses of observations generally generate reliable quasar distances, even for relatively poor SA measurements with error bars of 40% at peaks of phases...the SARM campaign can constrain H0 to an uncertainty of 2% by observing 60 targets.”
 
 ### 1日 周一
  * [GN-z11-flash was a signal from a man-made satellite not a gamma-ray burst at redshift 11](https://arxiv.org/abs/2102.13164) ([pdf](https://arxiv.org/pdf/2102.13164.pdf)): 叕一篇argue。
