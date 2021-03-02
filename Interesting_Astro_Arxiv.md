@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [3月](#3月)
+    - [2日 周二](#2日-周二)
     - [1日 周一](#1日-周一)
   - [2月](#2月)
     - [26日 周五](#26日-周五)
@@ -44,7 +45,8 @@
 # 2021年
 ## 3月
 ### 2日 周二
- * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+ * [2MASX J00423991+3017515: An offset active galactic nucleus in an interacting system](https://arxiv.org/abs/2103.00012) ([pdf](https://arxiv.org/pdf/2103.00012.pdf)): “Two unique properties are revealed: the peaks of the broad Balmer emission
+lines (associated with gas orbiting very near the supermassive black hole) are blue shifted from the corresponding narrow line emission and host galaxy absorption by 1540 km s−1, and the AGN is spatially displaced from the apparent center of its host...propose that 2MASX J00423991+3017515 may be an AGN with an unusually strong wind residing in a uniquely configured major merger, or that it is an AGN recoiling from either a gravitational “slingshot” in a three-body interaction or from a kick due to the asymmetric emission of gravitational waves following the coalescence of two progenitor supermassive black holes.
 
 ### 1日 周一
  * [GN-z11-flash was a signal from a man-made satellite not a gamma-ray burst at redshift 11](https://arxiv.org/abs/2102.13164) ([pdf](https://arxiv.org/pdf/2102.13164.pdf)): 叕一篇argue。
