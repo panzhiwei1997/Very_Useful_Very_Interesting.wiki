@@ -8,6 +8,8 @@
 # 目录
 - [2021年](#2021年)
   - [3月](#3月)
+    - [4日 周四](#4日-周四)
+    - [3日 周三](#3日-周三)
     - [2日 周二](#2日-周二)
     - [1日 周一](#1日-周一)
   - [2月](#2月)
@@ -20,7 +22,7 @@
     - [16日 周二](#16日-周二)
     - [10日 周三](#10日-周三)
     - [5日 周五](#5日-周五)
-    - [3日 周三](#3日-周三)
+    - [3日 周三](#3日-周三-1)
     - [1日 周一](#1日-周一-1)
   - [1月](#1月)
     - [29日 周五](#29日-周五)
@@ -44,8 +46,11 @@
 
 # 2021年
 ## 3月
-### 3日 周三
+### 4日 周四
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 3日 周三
+* [he Future Of The Arecibo Observatory: The Next Generation Arecibo Telescope](https://arxiv.org/abs/2103.01367) ([pdf](https://arxiv.org/pdf/2103.01367.pdf)): “This whitepaper presents a sample of the wide variety of the science that can be achieved with the NGAT, the details of the telescope design concept and the need for the new telescope to be located at the AO site. ”
 
 ### 2日 周二
  * [2MASX J00423991+3017515: An offset active galactic nucleus in an interacting system](https://arxiv.org/abs/2103.00012) ([pdf](https://arxiv.org/pdf/2103.00012.pdf)): “Two unique properties are revealed: the peaks of the broad Balmer emission
