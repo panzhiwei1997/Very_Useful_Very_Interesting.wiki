@@ -50,7 +50,8 @@
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
 ### 3日 周三
-* [he Future Of The Arecibo Observatory: The Next Generation Arecibo Telescope](https://arxiv.org/abs/2103.01367) ([pdf](https://arxiv.org/pdf/2103.01367.pdf)): “This whitepaper presents a sample of the wide variety of the science that can be achieved with the NGAT, the details of the telescope design concept and the need for the new telescope to be located at the AO site. ”
+* [The Future Of The Arecibo Observatory: The Next Generation Arecibo Telescope](https://arxiv.org/abs/2103.01367) ([pdf](https://arxiv.org/pdf/2103.01367.pdf)): “This whitepaper presents a sample of the wide variety of the science that can be achieved with the NGAT, the details of the telescope design concept and the need for the new telescope to be located at the AO site. ”
+* [More variable quasars have stronger emission lines](https://arxiv.org/abs/2103.01424) ([pdf](https://arxiv.org/pdf/2103.01424.pdf)): “ This, for the first time, indicates a causal link between disc turbulence and emission line production. We propose two potential underlying mechanisms both of which may be involved: 1) quasars with stronger disc turbulence have on average bluer/harder broadband SED, an expected effect of the disc thermal fluctuation model; 2) stronger disc turbulence could lead to launch of emission line regions with larger covering factors.”
 
 ### 2日 周二
  * [2MASX J00423991+3017515: An offset active galactic nucleus in an interacting system](https://arxiv.org/abs/2103.00012) ([pdf](https://arxiv.org/pdf/2103.00012.pdf)): “Two unique properties are revealed: the peaks of the broad Balmer emission
