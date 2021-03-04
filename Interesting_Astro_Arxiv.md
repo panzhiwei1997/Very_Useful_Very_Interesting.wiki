@@ -47,7 +47,7 @@
 # 2021年
 ## 3月
 ### 4日 周四
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+* [Mirror Neutron Stars](https://arxiv.org/abs/2103.01965) ([pdf](https://arxiv.org/pdf/2103.01965.pdf)): "The fundamental nature of dark matter is entirely unknown. A compelling candidate is Twin Higgs mirror matter, invisible hidden-sector cousins of the Standard Model particles and forces. This generically predicts mirror neutron stars, degenerate objects made entirely of mirror nuclear matter."
 
 ### 3日 周三
 * [The Future Of The Arecibo Observatory: The Next Generation Arecibo Telescope](https://arxiv.org/abs/2103.01367) ([pdf](https://arxiv.org/pdf/2103.01367.pdf)): “This whitepaper presents a sample of the wide variety of the science that can be achieved with the NGAT, the details of the telescope design concept and the need for the new telescope to be located at the AO site. ”
