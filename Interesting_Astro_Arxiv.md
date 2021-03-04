@@ -49,6 +49,8 @@
 ### 4日 周四
 * [Mirror Neutron Stars](https://arxiv.org/abs/2103.01965) ([pdf](https://arxiv.org/pdf/2103.01965.pdf)): "The fundamental nature of dark matter is entirely unknown. A compelling candidate is Twin Higgs mirror matter, invisible hidden-sector cousins of the Standard Model particles and forces. This generically predicts mirror neutron stars, degenerate objects made entirely of mirror nuclear matter."
 * [Exoplanet Statistics and Theoretical Implications](https://arxiv.org/abs/2103.02127) ([pdf](https://arxiv.org/pdf/2103.02127.pdf)): Review from Wei Zhu, Subo Dong.
+* [Furthering Asteroid Resource Utilization in the Next Decade through Technology Leadership](https://arxiv.org/abs/2103.02435) ([pdf](https://arxiv.org/ftp/arxiv/papers/2103/2103.02435.pdf)):  "We provide an overview of the state of the art in asteroid resource utilization, and highlight where we can accelerate the closing of knowledge gaps, leading to the utilization of asteroid resources for growing economic productivity in space."
+
 
 ### 3日 周三
 * [The Future Of The Arecibo Observatory: The Next Generation Arecibo Telescope](https://arxiv.org/abs/2103.01367) ([pdf](https://arxiv.org/pdf/2103.01367.pdf)): “This whitepaper presents a sample of the wide variety of the science that can be achieved with the NGAT, the details of the telescope design concept and the need for the new telescope to be located at the AO site. ”
