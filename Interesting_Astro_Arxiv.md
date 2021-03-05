@@ -8,6 +8,8 @@
 # 目录
 - [2021年](#2021年)
   - [3月](#3月)
+    - [8日 周一](#8日-周一)
+    - [5日 周五](#5日-周五)
     - [4日 周四](#4日-周四)
     - [3日 周三](#3日-周三)
     - [2日 周二](#2日-周二)
@@ -21,7 +23,7 @@
     - [17日 周三](#17日-周三)
     - [16日 周二](#16日-周二)
     - [10日 周三](#10日-周三)
-    - [5日 周五](#5日-周五)
+    - [5日 周五](#5日-周五-1)
     - [3日 周三](#3日-周三-1)
     - [1日 周一](#1日-周一-1)
   - [1月](#1月)
@@ -46,6 +48,13 @@
 
 # 2021年
 ## 3月
+### 8日 周一
+* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 5日 周五
+* [The multiwavelength properties of red QSOs -- Evidence for dusty winds as the origin of QSO reddening](https://arxiv.org/abs/2103.02610) ([pdf](https://arxiv.org/pdf/2103.02610.pdf)): "We propose that dusty winds at nuclear scales are potentially the physical ingredient responsible for the colours in red QSOs."
+* [Infrared lags in the light curves of AGN measured using a deep survey](https://arxiv.org/abs/2103.02622) ([pdf](https://arxiv.org/pdf/2103.02610.pdf)): "Information on the structure around active galactic nuclei (AGN) has long been derived from measuring lags in their varying light output at different wavelengths. In principle, infrared data would reach to larger radii, potentially even probing reprocessed radiation in any surrounding dusty torus. ...For 94 sources identified as strongly-varying AGN within its square-degree field, we find that the K-band light curves systematically lag the J-band light curves by an average of around a month."
+
 ### 4日 周四
 * [Mirror Neutron Stars](https://arxiv.org/abs/2103.01965) ([pdf](https://arxiv.org/pdf/2103.01965.pdf)): "The fundamental nature of dark matter is entirely unknown. A compelling candidate is Twin Higgs mirror matter, invisible hidden-sector cousins of the Standard Model particles and forces. This generically predicts mirror neutron stars, degenerate objects made entirely of mirror nuclear matter."
 * [Exoplanet Statistics and Theoretical Implications](https://arxiv.org/abs/2103.02127) ([pdf](https://arxiv.org/pdf/2103.02127.pdf)): Review from Wei Zhu, Subo Dong.
