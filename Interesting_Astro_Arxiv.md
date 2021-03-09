@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [3月](#3月)
+    - [9日 周二](#9日-周二)
     - [8日 周一](#8日-周一)
     - [5日 周五](#5日-周五)
     - [4日 周四](#4日-周四)
@@ -48,8 +49,12 @@
 
 # 2021年
 ## 3月
-### 8日 周一
+### 9日 周二
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 8日 周一
+* [The discovery of a highly accreting, radio-loud quasar at z=6.82](https://arxiv.org/abs/2103.03295) ([pdf](https://arxiv.org/pdf/2103.03295.pdf)): “...but previously only three radio-loud (R2500>10) sources had been reported at z>6, with the most distant being a quasar at z=6.18. Here we present the discovery and characterization of P172+18, a radio-loud quasar at z=6.823.”
+* [Velocity-resolved Reverberation Mapping of Changing-look AGN NGC 2617](https://arxiv.org/abs/2103.03508) ([pdf](https://arxiv.org/pdf/2103.03508.pdf)): "we present the high cadence (∼ 2 days) reverberation mapping campaign of NGC 2617 from 2019 October to 2020 May undertaken at Lijiang 2.4 m telescope. For the first time, the velocity-resolved reverberation signature of the object was successfully detected."
 
 ### 5日 周五
 * [The multiwavelength properties of red QSOs -- Evidence for dusty winds as the origin of QSO reddening](https://arxiv.org/abs/2103.02610) ([pdf](https://arxiv.org/pdf/2103.02610.pdf)): "We propose that dusty winds at nuclear scales are potentially the physical ingredient responsible for the colours in red QSOs."
