@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [3月](#3月)
+    - [10日 周三](#10日-周三)
     - [9日 周二](#9日-周二)
     - [8日 周一](#8日-周一)
     - [5日 周五](#5日-周五)
@@ -49,8 +50,11 @@
 
 # 2021年
 ## 3月
-### 9日 周二
+### 10日 周三
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 9日 周二
+* [Enhanced X-ray Emission from the Most Radio-Powerful Quasar in the Universe's First Billion Years](https://arxiv.org/abs/2103.03879) ([pdf](https://arxiv.org/pdf/2103.03879.pdf)): “These observations therefore potentially represent the most distant quasar jet yet seen in X-rays.”
 
 ### 8日 周一
 * [The discovery of a highly accreting, radio-loud quasar at z=6.82](https://arxiv.org/abs/2103.03295) ([pdf](https://arxiv.org/pdf/2103.03295.pdf)): “...but previously only three radio-loud (R2500>10) sources had been reported at z>6, with the most distant being a quasar at z=6.18. Here we present the discovery and characterization of P172+18, a radio-loud quasar at z=6.823.”
