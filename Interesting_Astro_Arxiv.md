@@ -52,7 +52,7 @@
 # 2021年
 ## 3月
 ### 11日 周四
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+* [Pure Density Evolution of the Ultraviolet Quasar Luminosity Function at 2≲z≲6](https://arxiv.org/abs/2103.06265) ([pdf](https://arxiv.org/abs/2103.06265)): “By parameterizing these up-to-date observed UV QLFs that are the most extensive in both luminosity and survey area coverage at a given redshift, we show that the UV QLF has a universal shape, and their evolution can be approximated by a pure density evolution (PDE).”
 
 ### 10日 周三
 * [Combining information from multiple cosmological surveys: inference and modeling challenges](https://arxiv.org/abs/2103.05320) ([pdf](https://arxiv.org/pdf/2103.05320.pdf)): “While every experiment builds their own analysis and inference framework and creates their own set of simulations, cross-survey work that homogenizes these efforts, exchanges information from numerical simulations, and coordinates details in the modeling of astrophysical and observational systematics of the corresponding datasets is crucial.”
