@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [3月](#3月)
+    - [11日 周四](#11日-周四)
     - [10日 周三](#10日-周三)
     - [9日 周二](#9日-周二)
     - [8日 周一](#8日-周一)
@@ -50,8 +51,12 @@
 
 # 2021年
 ## 3月
-### 10日 周三
+### 11日 周四
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 10日 周三
+* [Combining information from multiple cosmological surveys: inference and modeling challenges](https://arxiv.org/abs/2103.05320) ([pdf](https://arxiv.org/pdf/2103.05320.pdf)): “While every experiment builds their own analysis and inference framework and creates their own set of simulations, cross-survey work that homogenizes these efforts, exchanges information from numerical simulations, and coordinates details in the modeling of astrophysical and observational systematics of the corresponding datasets is crucial.”
+* [Report of the ESO Workshop: Ground-based Thermal Infrared Astronomy -- Past, Present and Future](https://arxiv.org/abs/2103.05506) ([pdf](https://arxiv.org/pdf/2103.05506.pdf)):
 
 ### 9日 周二
 * [Enhanced X-ray Emission from the Most Radio-Powerful Quasar in the Universe's First Billion Years](https://arxiv.org/abs/2103.03879) ([pdf](https://arxiv.org/pdf/2103.03879.pdf)): “These observations therefore potentially represent the most distant quasar jet yet seen in X-rays.”
