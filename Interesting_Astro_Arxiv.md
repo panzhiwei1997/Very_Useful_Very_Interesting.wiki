@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [3月](#3月)
+    - [12日 周五](#12日-周五)
     - [11日 周四](#11日-周四)
     - [10日 周三](#10日-周三)
     - [9日 周二](#9日-周二)
@@ -51,6 +52,9 @@
 
 # 2021年
 ## 3月
+### 12日 周五
+* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
 ### 11日 周四
 * [Pure Density Evolution of the Ultraviolet Quasar Luminosity Function at 2≲z≲6](https://arxiv.org/abs/2103.06265) ([pdf](https://arxiv.org/abs/2103.06265)): “By parameterizing these up-to-date observed UV QLFs that are the most extensive in both luminosity and survey area coverage at a given redshift, we show that the UV QLF has a universal shape, and their evolution can be approximated by a pure density evolution (PDE).”
 
