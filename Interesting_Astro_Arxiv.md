@@ -8,7 +8,8 @@
 # 目录
 - [2021年](#2021年)
   - [3月](#3月)
-    - [12日 周五](#12日-周五)
+    - [16日 周二](#16日-周二)
+    - [15日 周一](#15日-周一)
     - [11日 周四](#11日-周四)
     - [10日 周三](#10日-周三)
     - [9日 周二](#9日-周二)
@@ -25,7 +26,7 @@
     - [19日 周五](#19日-周五)
     - [18日 周四](#18日-周四)
     - [17日 周三](#17日-周三)
-    - [16日 周二](#16日-周二)
+    - [16日 周二](#16日-周二-1)
     - [10日 周三](#10日-周三-1)
     - [5日 周五](#5日-周五-1)
     - [3日 周三](#3日-周三-1)
@@ -52,8 +53,11 @@
 
 # 2021年
 ## 3月
-### 12日 周五
+### 16日 周二
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 15日 周一
+* [Chandra and Magellan/FIRE follow-up observations of PSO167-13: an X-ray weak QSO at z=6.515](https://arxiv.org/abs/2103.06901) ([pdf](https://arxiv.org/pdf/2103.06901.pdf)): “The PSO167-13 system has been recently proposed to host the first heavily obscured X-ray source at high redshift.” 
 
 ### 11日 周四
 * [Pure Density Evolution of the Ultraviolet Quasar Luminosity Function at 2≲z≲6](https://arxiv.org/abs/2103.06265) ([pdf](https://arxiv.org/abs/2103.06265)): “By parameterizing these up-to-date observed UV QLFs that are the most extensive in both luminosity and survey area coverage at a given redshift, we show that the UV QLF has a universal shape, and their evolution can be approximated by a pure density evolution (PDE).”
