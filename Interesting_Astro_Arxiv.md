@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [3月](#3月)
+    - [17日 周三](#17日-周三)
     - [16日 周二](#16日-周二)
     - [15日 周一](#15日-周一)
     - [11日 周四](#11日-周四)
@@ -25,7 +26,7 @@
     - [22日 周一](#22日-周一)
     - [19日 周五](#19日-周五)
     - [18日 周四](#18日-周四)
-    - [17日 周三](#17日-周三)
+    - [17日 周三](#17日-周三-1)
     - [16日 周二](#16日-周二-1)
     - [10日 周三](#10日-周三-1)
     - [5日 周五](#5日-周五-1)
@@ -53,8 +54,11 @@
 
 # 2021年
 ## 3月
-### 17日 周三
+### 18日 周四
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 17日 周三
+* [Improved time-delay lens modelling and H0 inference with transient sources](https://arxiv.org/abs/2103.08609) ([pdf](https://arxiv.org/pdf/2103.08609.pdf)): “Strongly lensed explosive transients such as supernovae, gamma-ray bursts, fast radio bursts, and gravitational waves are very promising tools to determine the Hubble constant (H0) in the near future in addition to strongly lensed quasars. In this work, we show that the transient nature of the point source provides an advantage over quasars: the lensed host galaxy can be observed before or after the transient's appearance.”
 
 ### 16日 周二
 * [Nowhere to Hide: Radio-faint AGN in the GOODS-N field. II. Multi-wavelength AGN selection techniques and host galaxy properties](https://arxiv.org/abs/2103.08575) ([pdf](https://arxiv.org/pdf/2103.08575.pdf)): “This paper reviews the various multi-wavelength data and AGN classification techniques in the context of a VLBI-detected sample and use these to investigate the nature of the AGN as well as their host galaxies.”
