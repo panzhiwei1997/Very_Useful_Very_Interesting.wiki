@@ -8,6 +8,8 @@
 # 目录
 - [2021年](#2021年)
   - [3月](#3月)
+    - [19日 周五](#19日-周五)
+    - [18日 周四](#18日-周四)
     - [17日 周三](#17日-周三)
     - [16日 周二](#16日-周二)
     - [15日 周一](#15日-周一)
@@ -25,7 +27,7 @@
     - [24日 周三](#24日-周三)
     - [22日 周一](#22日-周一)
     - [19日 周五](#19日-周五)
-    - [18日 周四](#18日-周四)
+    - [18日 周四](#18日-周四-1)
     - [17日 周三](#17日-周三-1)
     - [16日 周二](#16日-周二-1)
     - [10日 周三](#10日-周三-1)
@@ -54,8 +56,11 @@
 
 # 2021年
 ## 3月
-### 18日 周四
+### 19日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 18日 周四
+* [VEXAS: VISTA EXtension to Auxiliary Surveys -- Data Release 2: Machine-learning based classification of sources in the Southern Hemisphere](https://arxiv.org/abs/2103.09257) ([pdf](https://arxiv.org/pdf/2103.09257.pdf)): "We present the second public data release (DR) of the VISTA EXtension to Auxiliary Surveys (VEXAS), where we classify objects into stars, galaxies and quasars based on an ensemble of machine learning algorithms. The aim of VEXAS is to build the widest multi-wavelength catalogue, providing reference magnitudes, colours and morphological information for a large number of scientific uses. We apply an ensemble of 32 different machine learning models, based on three different algorithms and on different magnitude sets, training samples and classification problems on the three VEXAS DR1 optical+infrared (IR) tables. "
 
 ### 17日 周三
 * [Improved time-delay lens modelling and H0 inference with transient sources](https://arxiv.org/abs/2103.08609) ([pdf](https://arxiv.org/pdf/2103.08609.pdf)): “Strongly lensed explosive transients such as supernovae, gamma-ray bursts, fast radio bursts, and gravitational waves are very promising tools to determine the Hubble constant (H0) in the near future in addition to strongly lensed quasars. In this work, we show that the transient nature of the point source provides an advantage over quasars: the lensed host galaxy can be observed before or after the transient's appearance.”
