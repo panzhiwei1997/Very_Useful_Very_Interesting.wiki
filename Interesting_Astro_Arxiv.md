@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [3月](#3月)
+    - [22日 周一](#22日-周一)
     - [19日 周五](#19日-周五)
     - [18日 周四](#18日-周四)
     - [17日 周三](#17日-周三)
@@ -25,8 +26,8 @@
   - [2月](#2月)
     - [26日 周五](#26日-周五)
     - [24日 周三](#24日-周三)
-    - [22日 周一](#22日-周一)
-    - [19日 周五](#19日-周五)
+    - [22日 周一](#22日-周一-1)
+    - [19日 周五](#19日-周五-1)
     - [18日 周四](#18日-周四-1)
     - [17日 周三](#17日-周三-1)
     - [16日 周二](#16日-周二-1)
@@ -56,8 +57,11 @@
 
 # 2021年
 ## 3月
-### 19日 周五
+### 22日 周一
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 19日 周五
+* [Joint Survey Processing I: Compact oddballs in the COSMOS field -- low-luminosity Quasars at z > 6?](https://arxiv.org/abs/2103.09836) ([pdf](https://arxiv.org/pdf/2103.09836.pdf)): “红移6的类星体光度函数的暗端限制的还很不好，这篇文章找到了新的12个暗的类星体做统计，结论是高红移类星体还是不足以提供宇宙再电离的光子”
 
 ### 18日 周四
 * [VEXAS: VISTA EXtension to Auxiliary Surveys -- Data Release 2: Machine-learning based classification of sources in the Southern Hemisphere](https://arxiv.org/abs/2103.09257) ([pdf](https://arxiv.org/pdf/2103.09257.pdf)): "We present the second public data release (DR) of the VISTA EXtension to Auxiliary Surveys (VEXAS), where we classify objects into stars, galaxies and quasars based on an ensemble of machine learning algorithms. The aim of VEXAS is to build the widest multi-wavelength catalogue, providing reference magnitudes, colours and morphological information for a large number of scientific uses. We apply an ensemble of 32 different machine learning models, based on three different algorithms and on different magnitude sets, training samples and classification problems on the three VEXAS DR1 optical+infrared (IR) tables. "
