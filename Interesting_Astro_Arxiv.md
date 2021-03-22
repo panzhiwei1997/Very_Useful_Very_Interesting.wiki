@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [3月](#3月)
+    - [23日 周二](#23日-周二)
     - [22日 周一](#22日-周一)
     - [19日 周五](#19日-周五)
     - [18日 周四](#18日-周四)
@@ -57,8 +58,11 @@
 
 # 2021年
 ## 3月
-### 22日 周一
+### 23日 周二
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 22日 周一
+* [The Luminosity Function of bright QSOs at z~4 and implications for the cosmic ionizing background](https://arxiv.org/abs/2103.10446) ([pdf](https://arxiv.org/pdf/2103.10446.pdf)): “...for the first time, to extend the sampled absolute magnitude range up to M1450=−29.5.”认为红移4左右的电离光子几乎都是由AGN提供的。
 
 ### 19日 周五
 * [Joint Survey Processing I: Compact oddballs in the COSMOS field -- low-luminosity Quasars at z > 6?](https://arxiv.org/abs/2103.09836) ([pdf](https://arxiv.org/pdf/2103.09836.pdf)): “红移6的类星体光度函数的暗端限制的还很不好，这篇文章找到了新的12个暗的类星体做统计，结论是高红移类星体还是不足以提供宇宙再电离的光子”
