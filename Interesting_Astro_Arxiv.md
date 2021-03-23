@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [3月](#3月)
+    - [24日 周三](#24日-周三)
     - [23日 周二](#23日-周二)
     - [22日 周一](#22日-周一)
     - [19日 周五](#19日-周五)
@@ -26,7 +27,7 @@
     - [1日 周一](#1日-周一)
   - [2月](#2月)
     - [26日 周五](#26日-周五)
-    - [24日 周三](#24日-周三)
+    - [24日 周三](#24日-周三-1)
     - [22日 周一](#22日-周一-1)
     - [19日 周五](#19日-周五-1)
     - [18日 周四](#18日-周四-1)
@@ -58,8 +59,12 @@
 
 # 2021年
 ## 3月
-### 23日 周二
+### 24日 周三
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 23日 周二
+* [Light Elements in the Universe](https://arxiv.org/abs/2103.11000) ([pdf](https://arxiv.org/ftp/arxiv/papers/2103/2103.11000.pdf)): Review
+* [Human Mars Exploration and Expedition Challenges](https://arxiv.org/list/astro-ph/new) ([pdf](https://arxiv.org/ftp/arxiv/papers/2103/2103.11213.pdf)): 
 
 ### 22日 周一
 * [The Luminosity Function of bright QSOs at z~4 and implications for the cosmic ionizing background](https://arxiv.org/abs/2103.10446) ([pdf](https://arxiv.org/pdf/2103.10446.pdf)): “...for the first time, to extend the sampled absolute magnitude range up to M1450=−29.5.”认为红移4左右的电离光子几乎都是由AGN提供的。
