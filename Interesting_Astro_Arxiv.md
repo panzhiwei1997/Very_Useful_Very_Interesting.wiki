@@ -8,7 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [3月](#3月)
-    - [25日 周四](#25日-周四)
+    - [26日 周五](#26日-周五)
     - [24日 周三](#24日-周三)
     - [23日 周二](#23日-周二)
     - [22日 周一](#22日-周一)
@@ -27,7 +27,7 @@
     - [2日 周二](#2日-周二)
     - [1日 周一](#1日-周一)
   - [2月](#2月)
-    - [26日 周五](#26日-周五)
+    - [26日 周五](#26日-周五-1)
     - [24日 周三](#24日-周三-1)
     - [22日 周一](#22日-周一-1)
     - [19日 周五](#19日-周五-1)
@@ -60,8 +60,8 @@
 
 # 2021年
 ## 3月
-### 25日 周四
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+### 26日 周五
+* [QuasarNet: A new research platform for the data-driven investigation of black holes](https://arxiv.org/abs/2103.13932) ([pdf](https://arxiv.org/pdf/2103.13932.pdf)): “we describe the design, implementation, and operation of the publicly queryable Quasarnet database and provide examples of query types and visualizations that can be used to explore the data.”
 
 ### 24日 周三
 * [A brief review on primordial black holes as dark matter](https://arxiv.org/abs/2103.12087) ([pdf](https://arxiv.org/pdf/2103.12087.pdf)): “ The most relevant probes capable of constraining their masses and population are discussed.”
