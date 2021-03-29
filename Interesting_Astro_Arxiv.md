@@ -8,6 +8,8 @@
 # 目录
 - [2021年](#2021年)
   - [3月](#3月)
+    - [30日 周二](#30日-周二)
+    - [29日 周一](#29日-周一)
     - [26日 周五](#26日-周五)
     - [24日 周三](#24日-周三)
     - [23日 周二](#23日-周二)
@@ -60,6 +62,12 @@
 
 # 2021年
 ## 3月
+### 30日 周二
+* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 29日 周一
+* [Classifying Stars, Galaxies and AGN in CLAUDS+HSC-SSP Using Gradient Boosted Decision Trees](https://arxiv.org/abs/2103.14199) ([pdf](https://arxiv.org/pdf/2103.14199.pdf)): “Our results demonstrate that GBTs provide a flexible, robust and efficient method for performing classification of catalog objects in large astronomical imaging surveys.”
+
 ### 26日 周五
 * [QuasarNet: A new research platform for the data-driven investigation of black holes](https://arxiv.org/abs/2103.13932) ([pdf](https://arxiv.org/pdf/2103.13932.pdf)): “we describe the design, implementation, and operation of the publicly queryable Quasarnet database and provide examples of query types and visualizations that can be used to explore the data.”
 
