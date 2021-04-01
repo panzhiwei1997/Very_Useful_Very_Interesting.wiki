@@ -7,8 +7,10 @@
 
 # 目录
 - [2021年](#2021年)
+  - [4月](#4月)
+    - [1日 周四](#1日-周四)
+
   - [3月](#3月)
-    - [31日 周三](#31日-周三)
     - [29日 周一](#29日-周一)
     - [26日 周五](#26日-周五)
     - [24日 周三](#24日-周三)
@@ -61,10 +63,11 @@
 
 
 # 2021年
-## 3月
-### 31日 周三
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+## 4月
+### 1日 周四
+* [Using Artificial Intelligence to Shed Light on the Star of Biscuits: The Jaffa Cake](https://arxiv.org/abs/2103.16575) ([pdf](https://arxiv.org/pdf/2103.16575.pdf)): “Finally we feed two Jaffa Cake recipes to the algorithms and find that Jaffa Cakes are, without a doubt, cakes. ”而不是饼干。    愚人节快乐！
 
+## 3月
 ### 29日 周一
 * [Classifying Stars, Galaxies and AGN in CLAUDS+HSC-SSP Using Gradient Boosted Decision Trees](https://arxiv.org/abs/2103.14199) ([pdf](https://arxiv.org/pdf/2103.14199.pdf)): “Our results demonstrate that GBTs provide a flexible, robust and efficient method for performing classification of catalog objects in large astronomical imaging surveys.”
 
