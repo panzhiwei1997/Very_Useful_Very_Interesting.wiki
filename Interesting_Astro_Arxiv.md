@@ -8,6 +8,8 @@
 # 目录
 - [2021年](#2021年)
   - [4月](#4月)
+    - [5日 周一](#5日-周一)
+    - [2日 周五](#2日-周五)
     - [1日 周四](#1日-周四)
 
   - [3月](#3月)
@@ -64,6 +66,12 @@
 
 # 2021年
 ## 4月
+### 5日 周一
+* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 2日 周五
+* [Great Observatories: The Past and Future of Panchromatic Astrophysics](https://arxiv.org/abs/2104.00023) ([pdf](https://arxiv.org/pdf/2104.00023.pdf)): Review了Hubble等望远镜的贡献，以及未来多波段信息能做什么科学。
+
 ### 1日 周四
 * [Using Artificial Intelligence to Shed Light on the Star of Biscuits: The Jaffa Cake](https://arxiv.org/abs/2103.16575) ([pdf](https://arxiv.org/pdf/2103.16575.pdf)): “Finally we feed two Jaffa Cake recipes to the algorithms and find that Jaffa Cakes are, without a doubt, cakes. ”而不是饼干。    愚人节快乐！
 
