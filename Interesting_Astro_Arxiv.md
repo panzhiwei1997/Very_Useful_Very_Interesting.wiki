@@ -8,7 +8,8 @@
 # 目录
 - [2021年](#2021年)
   - [4月](#4月)
-    - [5日 周一](#5日-周一)
+    - [7日 周三](#7日-周三)
+    - [6日 周二](#6日-周二)
     - [2日 周五](#2日-周五)
     - [1日 周四](#1日-周四)
 
@@ -66,8 +67,11 @@
 
 # 2021年
 ## 4月
-### 5日 周一
+### 7日 周三
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 6日 周二
+* [Benchmarking and Scalability of Machine Learning Methods for Photometric Redshift Estimation](https://arxiv.org/abs/2104.01875) ([pdf](https://arxiv.org/pdf/2104.01875.pdf)): “From the algorithms tested we found that the Random Forest performed best in terms of error with a mean squared error, MSE = 0.0042; however, as other algorithms such as Boosted Decision Trees and k-Nearest Neighbours performed incredibly similarly, we used our benchmarks to demonstrate how different algorithms could be superior in different scenarios.”
 
 ### 2日 周五
 * [Great Observatories: The Past and Future of Panchromatic Astrophysics](https://arxiv.org/abs/2104.00023) ([pdf](https://arxiv.org/pdf/2104.00023.pdf)): Review了Hubble等望远镜的贡献，以及未来多波段信息能做什么科学。
