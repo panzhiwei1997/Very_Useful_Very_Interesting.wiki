@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [4月](#4月)
+    - [8日 周四](#8日-周四)
     - [7日 周三](#7日-周三)
     - [6日 周二](#6日-周二)
     - [2日 周五](#2日-周五)
@@ -67,8 +68,13 @@
 
 # 2021年
 ## 4月
-### 7日 周三
+### 8日 周四
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 7日 周三
+* [SILVERRUSH X: Machine Learning-Aided Selection of 9318 LAEs at z=2.2, 3.3, 4.9, 5.7, 6.6, and 7.0 from the HSC SSP and CHORUS Survey Data](https://arxiv.org/abs/2104.02177) ([pdf](https://arxiv.org/pdf/2104.02177.pdf)): "We present a new catalog of 9318 Lyα emitter (LAE) candidates at z=2.2, 3.3, 4.9, 5.7, 6.6, and 7.0 that are photometrically selected by the SILVERRUSH program with a machine learning technique from large area (up to 25.0 deg2) imaging data with six narrowband filters taken by the Subaru Strategic Program."
+* [The Dawes Review 9: The role of cold gas stripping on the star formation quenching of satellite galaxies](https://arxiv.org/abs/2104.02193) ([pdf](https://arxiv.org/pdf/2104.02193.pdf)): "We review the current status of environmental studies of cold gas in star-forming satellites in the local Universe from an observational perspective, focusing on the evidence for a physical link between cold gas stripping and quenching of the star formation."
+<img width="800" height="700" src="https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/Astro_Arxiv_image/quenching.png"/>
 
 ### 6日 周二
 * [Benchmarking and Scalability of Machine Learning Methods for Photometric Redshift Estimation](https://arxiv.org/abs/2104.01875) ([pdf](https://arxiv.org/pdf/2104.01875.pdf)): “From the algorithms tested we found that the Random Forest performed best in terms of error with a mean squared error, MSE = 0.0042; however, as other algorithms such as Boosted Decision Trees and k-Nearest Neighbours performed incredibly similarly, we used our benchmarks to demonstrate how different algorithms could be superior in different scenarios.”
