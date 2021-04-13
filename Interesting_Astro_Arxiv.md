@@ -8,8 +8,8 @@
 # 目录
 - [2021年](#2021年)
   - [4月](#4月)
+    - [14日 周三](#14日-周三)
     - [13日 周二](#13日-周二)
-    - [12日 周一](#12日-周一)
     - [7日 周三](#7日-周三)
     - [6日 周二](#6日-周二)
     - [2日 周五](#2日-周五)
@@ -69,11 +69,12 @@
 
 # 2021年
 ## 4月
-### 13日 周二
+### 14日 周三
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
-### 12日 周一
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+### 13日 周二
+* [Taxonomy of Dark Energy Models](https://arxiv.org/abs/2104.04642) ([pdf](https://arxiv.org/pdf/2104.04642.pdf)): Review.
+* [Ariel: Enabling planetary science across light-years](https://arxiv.org/abs/2104.04824) ([pdf](https://arxiv.org/pdf/2104.04824.pdf)): "Ariel, the Atmospheric Remote-sensing Infrared Exoplanet Large-survey, was adopted as the fourth medium-class mission in ESA's Cosmic Vision programme to be launched in 2029. During its 4-year mission, Ariel will study what exoplanets are made of, how they formed and how they evolve, by surveying a diverse sample of about 1000 extrasolar planets, simultaneously in visible and infrared wavelengths."
 
 ### 7日 周三
 * [SILVERRUSH X: Machine Learning-Aided Selection of 9318 LAEs at z=2.2, 3.3, 4.9, 5.7, 6.6, and 7.0 from the HSC SSP and CHORUS Survey Data](https://arxiv.org/abs/2104.02177) ([pdf](https://arxiv.org/pdf/2104.02177.pdf)): "We present a new catalog of 9318 Lyα emitter (LAE) candidates at z=2.2, 3.3, 4.9, 5.7, 6.6, and 7.0 that are photometrically selected by the SILVERRUSH program with a machine learning technique from large area (up to 25.0 deg2) imaging data with six narrowband filters taken by the Subaru Strategic Program."
