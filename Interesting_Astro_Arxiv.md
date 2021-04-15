@@ -8,7 +8,8 @@
 # 目录
 - [2021年](#2021年)
   - [4月](#4月)
-    - [14日 周三](#14日-周三)
+    - [16日 周五](#16日-周五)
+    - [15日 周四](#15日-周四)
     - [13日 周二](#13日-周二)
     - [7日 周三](#7日-周三)
     - [6日 周二](#6日-周二)
@@ -69,8 +70,12 @@
 
 # 2021年
 ## 4月
-### 14日 周三
+### 16日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 15日 周四
+* [Searching for interstellar quantum communications](https://arxiv.org/abs/2104.06446) ([pdf](https://arxiv.org/pdf/2104.06446.pdf)): “ I argue that future searches should also target quantum communications...I show that quantum coherence is feasible over interstellar distances, and explain for the first time how astronomers can search for quantum transmissions sent by ETI to Earth, using commercially available telescopes and receiver equipment.”
+* [Photometric redshifts with machine learning, lights and shadows on a complex data science use case](https://arxiv.org/abs/2104.06774) ([pdf](https://arxiv.org/pdf/2104.06774.pdf)): Review.
 
 ### 13日 周二
 * [Taxonomy of Dark Energy Models](https://arxiv.org/abs/2104.04642) ([pdf](https://arxiv.org/pdf/2104.04642.pdf)): Review.
