@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [4月](#4月)
+    - [19日 周一](#19日-周一)
     - [16日 周五](#16日-周五)
     - [15日 周四](#15日-周四)
     - [13日 周二](#13日-周二)
@@ -70,8 +71,12 @@
 
 # 2021年
 ## 4月
-### 16日 周五
+### 19日 周一
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 16日 周五
+* [Mass and Environment as Drivers of Galaxy Evolution. IV. On the Quenching of Massive Central Disk Galaxies in The Local Universe](https://arxiv.org/abs/2104.07045) ([pdf](https://arxiv.org/pdf/2104.07045.pdf)): 研究了mass quenching与various structure parameters, bar frequency, and active galactic nucleus (AGN) activity的关系。 （KIAA）
+<img width="600" height="400" src="https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/Astro_Arxiv_image/quenching_zhang.png"/>
 
 ### 15日 周四
 * [Searching for interstellar quantum communications](https://arxiv.org/abs/2104.06446) ([pdf](https://arxiv.org/pdf/2104.06446.pdf)): “ I argue that future searches should also target quantum communications...I show that quantum coherence is feasible over interstellar distances, and explain for the first time how astronomers can search for quantum transmissions sent by ETI to Earth, using commercially available telescopes and receiver equipment.”
