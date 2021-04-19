@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [4月](#4月)
+    - [20日 周二](#20日-周二)
     - [19日 周一](#19日-周一)
     - [16日 周五](#16日-周五)
     - [15日 周四](#15日-周四)
@@ -71,8 +72,11 @@
 
 # 2021年
 ## 4月
-### 19日 周一
+### 20日 周二
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 19日 周一
+* [The last migration trap of compact objects in AGN accretion disc](https://arxiv.org/abs/2104.07685) ([pdf](https://arxiv.org/pdf/2104.07685.pdf)): "Many black holes (BHs) detected by the Laser Interferometer Gravitational-wave Observatory (LIGO) and the Virgo detectors are multiple times more massive than those in X-ray binaries. One possibility is that some BBHs merge within a few Schwarzschild radii of a supermassive black hole (SMBH), such that the gravitational waves (GWs) are highly redshifted, causing the mass inferred from GW signals to appear higher than the real mass...We pinpoint the parameter space which could induce such a trap and we estimate that the last migration trap contributes a few per cent of the LIGO/Virgo events. " (KIAA)
 
 ### 16日 周五
 * [Mass and Environment as Drivers of Galaxy Evolution. IV. On the Quenching of Massive Central Disk Galaxies in The Local Universe](https://arxiv.org/abs/2104.07045) ([pdf](https://arxiv.org/pdf/2104.07045.pdf)): 研究了mass quenching与various structure parameters, bar frequency, and active galactic nucleus (AGN) activity的关系。 （KIAA）
