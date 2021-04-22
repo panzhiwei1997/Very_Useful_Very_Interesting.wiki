@@ -80,6 +80,10 @@
 ### 22日 周四
 * [Catch Me if You Can: Biased Distribution of Lyα-emitting Galaxies according to the Viewing Direction](https://arxiv.org/abs/2104.10580) ([pdf](pdf链接)): “LAE的探测难度与观测角度相关，星系靠近我们的部分，中性氢的平均数密度比远端小2.1倍，因为此处的LAE更容易被观测到。If the same region is viewed from a different direction, a different set of LAEs will be selected as if galaxies are playing hide-and-seek using HI gas. Care is needed when using LAEs to search for overdensities.”
 
+
+[7]  arXiv:2104.10189 [pdf, other]
+* [Search for Galaxy Cluster Candidates in the Cosmic Microwave Background Maps of the Planck Space Mission Using a Convolutional Neural Network Based on the Method of Tracing the Sunyaev-Zeldovich Effect](https://arxiv.org/abs/2104.10189)([pdf](https://arxiv.org/pdf/2104.10189.pdf)): "The proposed method can be used to find the most likely galaxy cluster candidates at large redshifts."
+
 ### 21日 周三
 * [Multi-Messenger Astrophysics with THESEUS in the 2030s](https://arxiv.org/abs/2104.09534) ([pdf](https://arxiv.org/pdf/2104.09534.pdf)): “THESEUS is a medium size space mission of the European Space Agency, currently under evaluation for a possible launch in 2032. Its main objectives are to investigate the early Universe through the observation of gamma-ray bursts and to study the gravitational waves electromagnetic counterparts and neutrino events...Here, we review the most important target signals from multi-messenger sources...”
 
