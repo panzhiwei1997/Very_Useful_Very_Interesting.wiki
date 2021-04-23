@@ -77,6 +77,8 @@
 ### 23日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
+* [Breaks in the X-ray spectra of high redshift blazars and the intervening medium](https://arxiv.org/abs/2104.11094): 平谱射电类星体(FSRQs)，是blazar的亚类，特点是存在存在明显的光学发射线和视线方向的喷流。FSRQ中的X射线光谱（多存在于高红移）的原因可能是来自视线方向的物质的吸收或者是喷流内在的辐射过程。我们研究了16个FSRQs,其中十个无法区分，4个认为是外因，2个认为是混合作用的结果。需要细致的观测来区分ICM,IGM的贡献，文中对于最后两个源讨论了这个方法。
+
 * [Recovering 21-cm signal from simulated FAST intensity maps](https://arxiv.org/abs/2104.10937): "The 21-cm intensity mapping (IM) of neutral hydrogen (HI) is a promising tool to probe the large-scale structures. We first simulate the observational sky and then employ the Principal Component Analysis (PCA) foreground separation technique. By subtracting the PCA cleaned foreground+noise map from the total map, we show that PCA method can recover HI power spectra for FAST with high accuracy."
 
 * [Chandra Observations of Excess Fe Kα Line Emission in Galaxies with High Star Formation Rates: X-ray Reflection on Galaxy Scales?](https://arxiv.org/abs/2104.10702)([pdf](https://arxiv.org/pdf/2104.10702.pdf)): Fe Kalpha线的等值宽度在高恒星形成率的星系中会高出三倍，且该线等值宽度与星系的恒星质量或X射线波段光度无关。
