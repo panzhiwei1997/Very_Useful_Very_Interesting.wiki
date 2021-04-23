@@ -77,6 +77,10 @@
 ### 23日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
+
+[32]  arXiv:2104.11163 [pdf, other]
+* [Quasi-periodic dipping in the ultraluminous X-ray source, NGC 247 ULX-1](https://arxiv.org/abs/2104.11163): 很多极亮X射线源（ULX）都认为是吸积率超过艾丁顿极限的恒星级黑洞或者中子星。为了确定它的物理本质，我们用XMM-Newton对 NGC 247 ULX-1进行了800ks的观测。其光度曲线显示了深的、频繁的坑(dip)。且坑的深度随能量增加而增加，发生频率在~5ks和10ks。该频率说明该物理过程发生在距离ULX 10^4 R_g的地方。我们认为该坑来自光学厚的结构对中心的遮挡，比如吸积盘的翘曲，或来自吸积盘的风的吸收，或者两者均有。这个行为证明了超软ULX是侧向观测吸积盘方向。
+
 * [Multi-Wavelength Monitoring and Reverberation Mapping of a Changing Look Event in the Seyfert Galaxy NGC 3516](https://arxiv.org/abs/2104.11097): 我们对于变脸AGN NGC 3516进行了2018到2020的X射线到光学的观测，认为它的变脸可能是来自康普顿厚的云块经过视线方向而造成的部分遮挡。
 
 * [Breaks in the X-ray spectra of high redshift blazars and the intervening medium](https://arxiv.org/abs/2104.11094): 平谱射电类星体(FSRQs)，是blazar的亚类，特点是存在存在明显的光学发射线和视线方向的喷流。FSRQ中的X射线光谱（多存在于高红移）的原因可能是来自视线方向的物质的吸收或者是喷流内在的辐射过程。我们研究了16个FSRQs,其中十个无法区分，4个认为是外因，2个认为是混合作用的结果。需要细致的观测来区分ICM,IGM的贡献，文中对于最后两个源讨论了这个方法。
