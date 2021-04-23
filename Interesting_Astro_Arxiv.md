@@ -77,7 +77,9 @@
 ### 23日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
-* [Chandra Observations of Excess Fe Kα Line Emission in Galaxies with High Star Formation Rates: X-ray Reflection on Galaxy Scales?](https://arxiv.org/abs/2104.10702)([pdf](https://arxiv.org/pdf/2104.10702.pdf)): "We find that the equivalent width of the iron line EW(Fe) is a factor of three higher with 3σ significance for high infrared luminosity measured from Herschel observations, indicating a connection between iron line emission and star-forming material on galaxy scales. We show that there is no significant dependence in EW(Fe) on M∗ or X-ray luminosity, suggesting the reflection of AGN X-ray emission over large scales in their host galaxies may be widespread."
+* [Recovering 21-cm signal from simulated FAST intensity maps](https://arxiv.org/abs/2104.10937): "The 21-cm intensity mapping (IM) of neutral hydrogen (HI) is a promising tool to probe the large-scale structures. We first simulate the observational sky and then employ the Principal Component Analysis (PCA) foreground separation technique. By subtracting the PCA cleaned foreground+noise map from the total map, we show that PCA method can recover HI power spectra for FAST with high accuracy."
+
+* [Chandra Observations of Excess Fe Kα Line Emission in Galaxies with High Star Formation Rates: X-ray Reflection on Galaxy Scales?](https://arxiv.org/abs/2104.10702)([pdf](https://arxiv.org/pdf/2104.10702.pdf)): Fe Kalpha线的等值宽度在高恒星形成率的星系中会高出三倍，且该线等值宽度与星系的恒星质量或X射线波段光度无关。
 
 ### 22日 周四
 * [Catch Me if You Can: Biased Distribution of Lyα-emitting Galaxies according to the Viewing Direction](https://arxiv.org/abs/2104.10580) ([pdf](pdf链接)): “LAE的探测难度与观测角度相关，星系靠近我们的部分，中性氢的平均数密度比远端小2.1倍，因为此处的LAE更容易被观测到。If the same region is viewed from a different direction, a different set of LAEs will be selected as if galaxies are playing hide-and-seek using HI gas. Care is needed when using LAEs to search for overdensities.”
