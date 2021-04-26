@@ -8,6 +8,8 @@
 # 目录
 - [2021年](#2021年)
   - [4月](#4月)
+    - [27日 周二](#27日-周二)
+    - [26日 周一](#26日-周一)
     - [23日 周五](#23日-周五)
     - [22日 周四](#22日-周四)
     - [21日 周三](#21日-周三)
@@ -74,20 +76,19 @@
 
 # 2021年
 ## 4月
-### 23日 周五
+### 27日 周二
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
-* [On the weak lensing masses of a new sample of galaxy groups](https://arxiv.org/abs/2104.10690): "We present here a study of halo masses for a sample of galaxy groups identified according to a spectroscopic catalogue, spanning a wide mass range. Presented results validate the use of mass estimates based on abundance matching techniques which provide good proxies to the halo host mass in a wide mass range."
+### 26日 周一
+* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
-* [Quasi-periodic dipping in the ultraluminous X-ray source, NGC 247 ULX-1](https://arxiv.org/abs/2104.11163): 很多极亮X射线源（ULX）都认为是吸积率超过艾丁顿极限的恒星级黑洞或者中子星。为了确定它的物理本质，我们用XMM-Newton对 NGC 247 ULX-1进行了800ks的观测。其光度曲线显示了深的、频繁的坑(dip)。且坑的深度随能量增加而增加，发生频率在~5ks和10ks。该频率说明该物理过程发生在距离ULX 10^4 R_g的地方。我们认为该坑来自光学厚的结构对中心的遮挡，比如吸积盘的翘曲，或来自吸积盘的风的吸收，或者两者均有。这个行为证明了超软ULX是侧向观测吸积盘方向。ALSO REFER TO THE COMPANION PAPER: [XMM-Newton campaign on the ultraluminous X-ray source NGC 247 ULX-1: outflows]((https://arxiv.org/abs/2104.11164)
-
-* [Multi-Wavelength Monitoring and Reverberation Mapping of a Changing Look Event in the Seyfert Galaxy NGC 3516](https://arxiv.org/abs/2104.11097): 我们对于变脸AGN NGC 3516进行了2018到2020的X射线到光学的观测，认为它的变脸可能是来自康普顿厚的云块经过视线方向而造成的部分遮挡。
-
-* [Breaks in the X-ray spectra of high redshift blazars and the intervening medium](https://arxiv.org/abs/2104.11094): 平谱射电类星体(FSRQs)，是blazar的亚类，特点是存在存在明显的光学发射线和视线方向的喷流。FSRQ中的X射线光谱（多存在于高红移）的原因可能是来自视线方向的物质的吸收或者是喷流内在的辐射过程。我们研究了16个FSRQs,其中十个无法区分，4个认为是外因，2个认为是混合作用的结果。需要细致的观测来区分ICM,IGM的贡献，文中对于最后两个源讨论了这个方法。
-
-* [Recovering 21-cm signal from simulated FAST intensity maps](https://arxiv.org/abs/2104.10937): "The 21-cm intensity mapping (IM) of neutral hydrogen (HI) is a promising tool to probe the large-scale structures. We first simulate the observational sky and then employ the Principal Component Analysis (PCA) foreground separation technique. By subtracting the PCA cleaned foreground+noise map from the total map, we show that PCA method can recover HI power spectra for FAST with high accuracy."
-
-* [Chandra Observations of Excess Fe Kα Line Emission in Galaxies with High Star Formation Rates: X-ray Reflection on Galaxy Scales?](https://arxiv.org/abs/2104.10702)([pdf](https://arxiv.org/pdf/2104.10702.pdf)): Fe Kalpha线的等值宽度在高恒星形成率的星系中会高出三倍，且该线等值宽度与星系的恒星质量或X射线波段光度无关。
+### 23日 周五
+* [On the weak lensing masses of a new sample of galaxy groups](https://arxiv.org/abs/2104.10690) ([pdf](https://arxiv.org/pdf/2104.10690.pdf)): "We present here a study of halo masses for a sample of galaxy groups identified according to a spectroscopic catalogue, spanning a wide mass range. Presented results validate the use of mass estimates based on abundance matching techniques which provide good proxies to the halo host mass in a wide mass range."
+* [Quasi-periodic dipping in the ultraluminous X-ray source, NGC 247 ULX-1](https://arxiv.org/abs/2104.11163) ([pdf](https://arxiv.org/pdf/2104.11163.pdf)): 很多极亮X射线源（ULX）都认为是吸积率超过艾丁顿极限的恒星级黑洞或者中子星。为了确定它的物理本质，我们用XMM-Newton对 NGC 247 ULX-1进行了800ks的观测。其光度曲线显示了深的、频繁的坑(dip)。且坑的深度随能量增加而增加，发生频率在~5ks和10ks。该频率说明该物理过程发生在距离ULX 10^4 R_g的地方。我们认为该坑来自光学厚的结构对中心的遮挡，比如吸积盘的翘曲，或来自吸积盘的风的吸收，或者两者均有。这个行为证明了超软ULX是侧向观测吸积盘方向。ALSO REFER TO THE COMPANION PAPER: [XMM-Newton campaign on the ultraluminous X-ray source NGC 247 ULX-1: outflows]((https://arxiv.org/abs/2104.11164)
+* [Multi-Wavelength Monitoring and Reverberation Mapping of a Changing Look Event in the Seyfert Galaxy NGC 3516](https://arxiv.org/abs/2104.11097) ([pdf](https://arxiv.org/abs/2104.11097)): 我们对于变脸AGN NGC 3516进行了2018到2020的X射线到光学的观测，认为它的变脸可能是来自康普顿厚的云块经过视线方向而造成的部分遮挡。
+* [Breaks in the X-ray spectra of high redshift blazars and the intervening medium](https://arxiv.org/abs/2104.11094) ([pdf](https://arxiv.org/pdf/2104.11094.pdf)): 平谱射电类星体(FSRQs)，是blazar的亚类，特点是存在存在明显的光学发射线和视线方向的喷流。FSRQ中的X射线光谱（多存在于高红移）的原因可能是来自视线方向的物质的吸收或者是喷流内在的辐射过程。我们研究了16个FSRQs,其中十个无法区分，4个认为是外因，2个认为是混合作用的结果。需要细致的观测来区分ICM,IGM的贡献，文中对于最后两个源讨论了这个方法。
+* [Recovering 21-cm signal from simulated FAST intensity maps](https://arxiv.org/abs/2104.10937) ([pdf](https://arxiv.org/pdf/2104.10937.pdf)): "The 21-cm intensity mapping (IM) of neutral hydrogen (HI) is a promising tool to probe the large-scale structures. We first simulate the observational sky and then employ the Principal Component Analysis (PCA) foreground separation technique. By subtracting the PCA cleaned foreground+noise map from the total map, we show that PCA method can recover HI power spectra for FAST with high accuracy."
+* [Chandra Observations of Excess Fe Kα Line Emission in Galaxies with High Star Formation Rates: X-ray Reflection on Galaxy Scales?](https://arxiv.org/abs/2104.10702) ([pdf](https://arxiv.org/pdf/2104.10702.pdf)): Fe Kalpha线的等值宽度在高恒星形成率的星系中会高出三倍，且该线等值宽度与星系的恒星质量或X射线波段光度无关。
 
 ### 22日 周四
 * [Catch Me if You Can: Biased Distribution of Lyα-emitting Galaxies according to the Viewing Direction](https://arxiv.org/abs/2104.10580) ([pdf](pdf链接)): “LAE的探测难度与观测角度相关，星系靠近我们的部分，中性氢的平均数密度比远端小2.1倍，因为此处的LAE更容易被观测到。If the same region is viewed from a different direction, a different set of LAEs will be selected as if galaxies are playing hide-and-seek using HI gas. Care is needed when using LAEs to search for overdensities.”
