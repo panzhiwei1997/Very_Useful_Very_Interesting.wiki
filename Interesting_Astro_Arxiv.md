@@ -82,6 +82,8 @@
 ### 26日 周一
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
+* [Hermeian dark matter haloes of the Local Group](https://arxiv.org/abs/2104.11242): 我们在local group中搜寻那些曾经在早期穿越过银河系和M31矮暗物质晕，它们应该比孤立的场暗物质晕要致密两倍。相比有primary halo,它们更倾向于距离local group的barycenter更远，且与银河系和M31在投影方向上距离很近。这些暗物质晕是很有前景的用来搜寻暗物质的天体。它们在未来的宽场成像巡天项目中有可能被观测到。
+
 * [Z-Sequence: Photometric redshift predictions for galaxy clusters with sequential random k-nearest neighbours](https://arxiv.org/abs/2104.11335): "We introduce Z-Sequence, a novel empirical model that utilises photometric measurements of observed galaxies within a specified search radius to estimate the photometric redshift of galaxy clusters."
 
 * [The Deviation of the Broad-line Region Size Between Reverberation Mapping and Spectroastrometry](https://arxiv.org/abs/2104.11417): " there may be a systematic deviation between the response-weighted radius (RM measurement) and luminosity-weighted radius (SA measurement). These theoretical estimations of the SA/RM radius pave the way for the future SARM measurements to further constrain the standard cosmological model."
