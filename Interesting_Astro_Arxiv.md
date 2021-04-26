@@ -80,7 +80,8 @@
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
 ### 26日 周一
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+* [The dust-gas AGN torus as constrained from X-ray and mid-infrared observations](https://arxiv.org/abs/2104.11263): 我们用NuSTAR和Spitzer的archive中的光谱来分析了36个nearby AGN的样本。通过光谱拟合，我们推测核区尘埃和气体的性质。在模型中，我们假设了该结构为smooth或者clumpy的。结果显示~80%的源倾向于smooth的气体和clumpy的尘埃分布的模型。但是当考虑每个源的其他信息，比如吸收率的变化，~50%源的最佳拟合模型为clumpy的气体和clumpy的尘埃分布，其他50%则依然倾向于smooth的气体分布和clumpy的尘埃分布。这说明AGN中的气体和尘埃分布很复杂。
 
 * [Hermeian dark matter haloes of the Local Group](https://arxiv.org/abs/2104.11242): 我们在local group中搜寻那些曾经在早期穿越过银河系和M31矮暗物质晕，它们应该比孤立的场暗物质晕要致密两倍。相比有primary halo,它们更倾向于距离local group的barycenter更远，且与银河系和M31在投影方向上距离很近。这些暗物质晕是很有前景的用来搜寻暗物质的天体。它们在未来的宽场成像巡天项目中有可能被观测到。
 
