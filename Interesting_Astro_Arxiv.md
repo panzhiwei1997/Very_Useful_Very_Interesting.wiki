@@ -82,8 +82,10 @@
 ### 26日 周一
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
- arXiv: [pdf, other]
 * [Z-Sequence: Photometric redshift predictions for galaxy clusters with sequential random k-nearest neighbours](https://arxiv.org/abs/2104.11335): "We introduce Z-Sequence, a novel empirical model that utilises photometric measurements of observed galaxies within a specified search radius to estimate the photometric redshift of galaxy clusters."
+
+* [The Deviation of the Broad-line Region Size Between Reverberation Mapping and Spectroastrometry](https://arxiv.org/abs/2104.11417): " there may be a systematic deviation between the response-weighted radius (RM measurement) and luminosity-weighted radius (SA measurement). These theoretical estimations of the SA/RM radius pave the way for the future SARM measurements to further constrain the standard cosmological model."
+
 
 ### 23日 周五
 * [On the weak lensing masses of a new sample of galaxy groups](https://arxiv.org/abs/2104.10690) ([pdf](https://arxiv.org/pdf/2104.10690.pdf)): "We present here a study of halo masses for a sample of galaxy groups identified according to a spectroscopic catalogue, spanning a wide mass range. Presented results validate the use of mass estimates based on abundance matching techniques which provide good proxies to the halo host mass in a wide mass range."
