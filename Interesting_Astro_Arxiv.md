@@ -81,7 +81,7 @@
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
 ### 27日 周二
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+* [Faint AGNs Favor Unexpectedly Long Inter-band Time Lags](https://arxiv.org/abs/2104.12327) ([pdf](https://arxiv.org/pdf/2104.12327.pdf)): “Here we show that sources with larger-than-expected time lags tend to be less-luminous AGNs. Such a dependence is unexpected... Alternatively, we argue that the observed dependence might be a result of coherent disk thermal fluctuations as the relevant thermal timescale, τTH∝L0.5”
 
 ### 26日 周一
 * [The dust-gas AGN torus as constrained from X-ray and mid-infrared observations](https://arxiv.org/abs/2104.11263) ([pdf](https://arxiv.org/pdf/2104.11263.pdf)): 我们用NuSTAR和Spitzer的archive中的光谱来分析了36个nearby AGN的样本。通过光谱拟合，我们推测核区尘埃和气体的性质。在模型中，我们假设了该结构为smooth或者clumpy的。结果显示~80%的源倾向于smooth的气体和clumpy的尘埃分布的模型。但是当考虑每个源的其他信息，比如吸收率的变化，~50%源的最佳拟合模型为clumpy的气体和clumpy的尘埃分布，其他50%则依然倾向于smooth的气体分布和clumpy的尘埃分布。这说明AGN中的气体和尘埃分布很复杂。
