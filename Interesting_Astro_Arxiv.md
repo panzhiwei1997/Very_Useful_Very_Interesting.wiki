@@ -88,8 +88,9 @@
 ### 7日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
-* [Anomaly detection in Hyper Suprime-Cam galaxy images with generative adversarial networks](https://arxiv.org/abs/2105.02434)([pdf](https://arxiv.org/pdf/2105.02434.pdf)): We present the results of an unsupervised anomaly detection method using a Wasserstein generative adversarial network (WGAN) on nearly one million optical galaxy images in the HSC survey. We have released a catalog with the WGAN anomaly scores; the code and catalog are available at [this https URL](https://github.com/kstoreyf/anomalies-GAN-HSC), and our interactive visualization tool for exploring the clustered data is at [this https URL](https://weirdgalaxi.es/).
+* [Anomaly detection in Hyper Suprime-Cam galaxy images with generative adversarial networks](https://arxiv.org/abs/2105.02434)([pdf](https://arxiv.org/pdf/2105.02434.pdf)): "We present the results of an unsupervised anomaly detection method using a Wasserstein generative adversarial network (WGAN) on nearly one million optical galaxy images in the HSC survey. We have released a catalog with the WGAN anomaly scores; the code and catalog are available at [this https URL](https://github.com/kstoreyf/anomalies-GAN-HSC), and our interactive visualization tool for exploring the clustered data is at [this https URL](https://weirdgalaxi.es/)."
 
+* [Spectroscopic Confirmation of two Extremely Massive Protoclusters BOSS1244 and BOSS1542 at z = 2.24](https://arxiv.org/abs/2105.02248)([pdf](https://arxiv.org/pdf/2105.02248.pdf)): "We present spectroscopic confirmation of two new massive galaxy protoclusters at z = 2.24 ± 0.02, BOSS1244 and BOSS1542, traced by groups of Coherently Strong Lyα Absorption (CoSLA) systems. They are the most overdense galaxy protoclusters (δg > 20) discov- ered to date at z > 2. Our results suggest that the dense substructures of BOSS1244 and BOSS1542 will even- tually evolve into the Coma-type galaxy clusters or even larger. "
 
 ### 3日 周一
 * [Tidal Disruption Events](https://arxiv.org/abs/2104.14580) ([pdf](https://arxiv.org/pdf/2104.14580.pdf)): Annual Review.
