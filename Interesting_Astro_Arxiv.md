@@ -88,6 +88,7 @@
 
 ### 10日 周一
 * [Building robust AGN mock catalogs to unveil black hole evolution and for survey planning](https://arxiv.org/abs/2105.02883) ([pdf](https://arxiv.org/pdf/2105.02883.pdf)): “We here delineate a robust methodology to create mock AGN catalogs built on top of large N-body dark matter simulations via state-of-the-art semi-empirical models.”
+* [What is the Standard Cosmological Model?](https://arxiv.org/abs/2105.02903) ([pdf](https://arxiv.org/pdf/2105.02903.pdf)): Review. "We explore what we might actually mean by the standard cosmological model, how tensions - or their apparent resolutions - might arise from too narrow a view, and why looking at the big picture is so essential. " 
 
 ### 7日 周五
 * [Anomaly detection in Hyper Suprime-Cam galaxy images with generative adversarial networks](https://arxiv.org/abs/2105.02434)([pdf](https://arxiv.org/pdf/2105.02434.pdf)): "We present the results of an unsupervised anomaly detection method using a Wasserstein generative adversarial network (WGAN) on nearly one million optical galaxy images in the HSC survey. We have released a catalog with the WGAN anomaly scores; the code and catalog are available at [this https URL](https://github.com/kstoreyf/anomalies-GAN-HSC), and our interactive visualization tool for exploring the clustered data is at [this https URL](https://weirdgalaxi.es/)."
