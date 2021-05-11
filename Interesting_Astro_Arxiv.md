@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [5月](#5月)
+    - [12日 周三](#12日-周三)
     - [11日 周二](#11日-周二)
     - [10日 周一](#10日-周一)
     - [7日 周五](#7日-周五)
@@ -83,8 +84,12 @@
 
 # 2021年
 ## 5月
-### 11日 周二
+### 12日 周三
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 11日 周二
+* [Hierarchical mergers of stellar-mass black holes and their gravitational-wave signatures](https://arxiv.org/abs/2105.03439) ([pdf](https://arxiv.org/pdf/2105.03439.pdf)): "We review theoretical findings, astrophysical modeling, and current gravitational-wave evidence of hierarchical stellar-mass black-hole mergers." (Nature Astronomy)
+* [zeus: A Python implementation of Ensemble Slice Sampling for efficient Bayesian parameter inference](https://arxiv.org/abs/2105.03468) ([pdf](https://arxiv.org/pdf/2105.03468.pdf)): "ESS is a novel Markov chain Monte Carlo (MCMC) algorithm specifically designed to tackle the computational challenges posed by modern astronomical and cosmological analyses. "
 
 ### 10日 周一
 * [Building robust AGN mock catalogs to unveil black hole evolution and for survey planning](https://arxiv.org/abs/2105.02883) ([pdf](https://arxiv.org/pdf/2105.02883.pdf)): “We here delineate a robust methodology to create mock AGN catalogs built on top of large N-body dark matter simulations via state-of-the-art semi-empirical models.”
