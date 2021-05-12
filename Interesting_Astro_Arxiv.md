@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [5月](#5月)
+    - [13日 周四](#13日-周四)
     - [12日 周三](#12日-周三)
     - [11日 周二](#11日-周二)
     - [10日 周一](#10日-周一)
@@ -84,8 +85,13 @@
 
 # 2021年
 ## 5月
-### 12日 周三
+### 13日 周四
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 12日 周三
+* [SPLUSJ210428.01-004934.2: An Ultra Metal-Poor Star Identified from Narrowband Photometry](https://arxiv.org/abs/2105.04573) ([pdf](https://arxiv.org/pdf/2105.04573.pdf)): “At [Fe/H]=-4.03, SPLUS J2104-0049 has the lowest detected carbon abundance, A(C)=+4.34.”第二代恒星
+* [Discovery and confirmation of the shortest gamma ray burst from a collapsar](https://arxiv.org/abs/2105.05067) ([pdf](https://arxiv.org/pdf/2105.05067.pdf)): “Despite the GRB duration being short (rest-frame T90 of 0.65 s), our panchromatic follow-up data confirms a collapsar origin.” 一般单星塌缩形成的长爆时间大于2秒，双星并合形成的短爆才小于2秒。  （Nature Astronomy）
+* [Challenges for ΛCDM: An update](https://arxiv.org/abs/2105.05208) ([pdf](https://arxiv.org/pdf/2105.05208.pdf)): “In this review we discuss in a unified manner many existing signals in cosmological and astrophysical data that appear to be in some tension (2σ or larger) with the standard ΛCDM model as defined by the Planck18 parameter values” Review了包括Hubble tension, the growth tension, the Lithium problem等诸多问题。
 
 ### 11日 周二
 * [Hierarchical mergers of stellar-mass black holes and their gravitational-wave signatures](https://arxiv.org/abs/2105.03439) ([pdf](https://arxiv.org/pdf/2105.03439.pdf)): "We review theoretical findings, astrophysical modeling, and current gravitational-wave evidence of hierarchical stellar-mass black-hole mergers." (Nature Astronomy)
