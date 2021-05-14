@@ -90,7 +90,8 @@
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
 ### 14日 周五
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+*[The mass and galaxy distribution around SZ-selected clusters](https://arxiv.org/abs/2105.05914)([pdf](https://arxiv.org/pdf/2105.05914.pdf)): "We present measurements of the radial profiles of the mass and galaxy number density around Sunyaev-Zel’dovich (SZ)-selected clusters using both weak lensing and galaxy counts. Our main findings are: 1. The splashback feature is detected, and consistent with CDM N-body simulations. 2. The full mass profile is consistent with the simulations. 3. The shapes of the galaxy and lensing profiles are remarkably similar for our sample over the entire range of scales, from well inside the cluster halo to the quasilinear regime."
 
 *[Jets and spectral states with three-components of accretion flow around a black hole](https://arxiv.org/pdf/2105.06172.pdf)([pdf](https://arxiv.org/pdf/2105.06172.pdf)): The model of ADAF (advection- dominated accretion flow)+corona(powerlaw) model cannot explain the whole hardness-intensity diagram of the spectral states and their transitions, and associated jets of a X−ray binary. We conclude that there should be a third component of hot accretion flow with the radial coupling model, which can successfully explain all the spectral states and transitions.
 
