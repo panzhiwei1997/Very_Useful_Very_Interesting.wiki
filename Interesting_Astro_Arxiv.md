@@ -92,7 +92,9 @@
 ### 14日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
-* [Multi-scale Radio and X-ray Structure of the High-redshift Quasar PMN J0909+0354](https://arxiv.org/abs/2105.06307)([pdf](https://arxiv.org/pdf/2105.06307.pdf)): The conducted new observations at 5 GHz using the European VLBI Network (EVN) in 2019 for the high-redshift quasar PMN J0909+0354 (z = 3.288). Combined with the previous radio and X-rays observations in VLA and Chandra space telescope, they suggest the northeastern feature might be background or foreground objects, while the infrared data suggests the physical interaction between it to the core.  
+*[Jets and spectral states with three-components of accretion flow around a black hole](https://arxiv.org/pdf/2105.06172.pdf)([pdf](https://arxiv.org/pdf/2105.06172.pdf)): The model of ADAF (advection- dominated accretion flow)+corona(powerlaw) model cannot explain the whole hardness-intensity diagram of the spectral states and their transitions, and associated jets of a X−ray binary. We conclude that there should be a third component of hot accretion flow with the radial coupling model, which can successfully explain all the spectral states and transitions.
+
+* [Multi-scale Radio and X-ray Structure of the High-redshift Quasar PMN J0909+0354](https://arxiv.org/abs/2105.06307)([pdf](https://arxiv.org/pdf/2105.06307.pdf)): We conducted new observations at 5 GHz using the European VLBI Network (EVN) in 2019 for the high-redshift quasar PMN J0909+0354 (z = 3.288). Combined with the previous radio and X-rays observations in VLA and Chandra space telescope, we suggest the northeastern feature might be background or foreground objects, while the infrared data suggests the physical interaction between it to the core.  
 
 ### 12日 周三
 * [SPLUSJ210428.01-004934.2: An Ultra Metal-Poor Star Identified from Narrowband Photometry](https://arxiv.org/abs/2105.04573) ([pdf](https://arxiv.org/pdf/2105.04573.pdf)): “At [Fe/H]=-4.03, SPLUS J2104-0049 has the lowest detected carbon abundance, A(C)=+4.34.”第二代恒星
