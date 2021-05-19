@@ -8,7 +8,8 @@
 # 目录
 - [2021年](#2021年)
   - [5月](#5月)
-    - [18日 周二](#18日-周二)
+    - [20日 周四](#20日-周四)
+    - [19日 周三](#19日-周三)
     - [17日 周一](#17日-周一)
     - [14日 周五](#14日-周五)
     - [12日 周三](#12日-周三)
@@ -87,9 +88,11 @@
 
 # 2021年
 ## 5月
-### 18日 周二
+### 20日 周四
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
+### 19日 周三
+* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
 ### 17日 周一
 * [Reverberation mapping of Active Galactic Nuclei: from X-ray corona to dusty torus](https://arxiv.org/abs/2105.06926) ([pdf](https://arxiv.org/pdf/2105.06926.pdf)): Review.
