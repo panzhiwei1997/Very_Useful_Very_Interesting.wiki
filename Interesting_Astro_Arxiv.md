@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [5月](#5月)
+    - [21日 周五](#21日-周五)
     - [20日 周四](#20日-周四)
     - [19日 周三](#19日-周三)
     - [17日 周一](#17日-周一)
@@ -88,11 +89,12 @@
 
 # 2021年
 ## 5月
-### 20日 周四
+### 21日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
-### 19日 周三
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+### 20日 周四
+* [A complementary consistency test of the Copernican principle via Noether's Theorem and machine learning forecasts](https://arxiv.org/abs/2105.09049) ([pdf](https://arxiv.org/pdf/2105.09049.pdf)): “In this letter we present a new test of the CP relating the distance and the expansion rate, derived via Noether's theorem, which is complementary to other tests found in the literature. ”
+* [Random Forests as a viable method to select and discover high redshift quasars](https://arxiv.org/abs/2105.09171) ([pdf](https://arxiv.org/pdf/2105.09171.pdf)): “We present a method of selecting quasars up to redshift ≈ 6 with random forests, a supervised machine learning method, applied to Pan-STARRS1 and WISE data...The final catalog of 515 candidates includes 225 known quasars. We predict the candidate catalog to contain an additional 148+41−33 new quasars below redshift 5.6 and 45+5−8 above and make the catalog publicly available. Spectroscopic follow-up observations of 37 candidates lead us to discover 20 new high redshift quasars...”
 
 ### 17日 周一
 * [Reverberation mapping of Active Galactic Nuclei: from X-ray corona to dusty torus](https://arxiv.org/abs/2105.06926) ([pdf](https://arxiv.org/pdf/2105.06926.pdf)): Review.
