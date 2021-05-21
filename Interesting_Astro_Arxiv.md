@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [5月](#5月)
+    - [24日 周一](#24日-周一)
     - [21日 周五](#21日-周五)
     - [20日 周四](#20日-周四)
     - [19日 周三](#19日-周三)
@@ -89,15 +90,15 @@
 
 # 2021年
 ## 5月
-### 21日 周五
+### 24日 周一
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
+### 21日 周五
 * [The nuclear environment of NGC 2442: a Compton-thick low-luminosity AGN](https://arxiv.org/abs/2105.09420)([pdf](https://arxiv.org/pdf/2105.09420.pdf)): They present the analysis of an optical data cube of the central region of the galaxy NGC 2442, obtained with the IFU of GMOS, and performed a multiwavelength analysis, with Chandra data, XMM--Newton and NuSTAR spectra, and HST images. The analysis revealed that the nuclear emission is consistent with a LINER associated with a Compton-thick AGN, and an outflow emission.
-*[Formation of massive disk galaxies in the IllustrisTNG simulation](https://arxiv.org/abs/2105.09722)[(pdf)(https://arxiv.org/pdf/2105.09722.pdf)]: "We investigate the formation history of massive disk galaxies in hydro-dynamical simulation--the IllustrisTNG, to study why massive disk galaxies survive through cosmic time. We find a strong dependence of remnant morphology on the orbit type of major mergers. Specifically, major mergers with a spiral-in falling orbit mostly lead to disk-dominant remnants, and major mergers of head-on galaxy-galaxy collision mostly form ellipticals. "
-
-*[Cosmic Velocity Field Reconstruction Using AI](https://arxiv.org/abs/2105.09450)([pdf](https://arxiv.org/pdf/2105.09450.pdf)): "We develop a deep learning technique to infer the non-linear velocity field from the dark matter density field, which consists of 15 convolution layers and 2 deconvolution layers. It can predict the the non-linearity, complexity and vorticity of the velocity and momentum fields, as well as the power spectra of their value, divergence and vorticity. It may have an overwhelming advantage over perturbation theory in the reconstruction of velocity or momentum fields."
-*[Strong-lensing source reconstruction with variationally optimised Gaussian processes](https://arxiv.org/abs/2105.09465)([pdf](https://arxiv.org/pdf/2105.09465.pdf)):"in this work we leverage a range of recent developments in machine learning to develop a new Bayesian strong-lensing image analysis pipeline. Besides efficient and accurate parameter estimation and lens model uncertainty quantification, the main aim of the pipeline is the generation of training data for targeted simulation-based inference of dark matter substructure, which we will exploit in a companion paper."
-*[A Data-driven Approach to X-ray Spectral Fitting: Quasi-Deconvolution](https://arxiv.org/abs/2105.09470)([pdf](https://arxiv.org/pdf/2105.09470.pdf)): "In this note, we explore numerical methods for inverting the matrix equation describing X-ray spectral convolution from the instrumental response."
+* [Formation of massive disk galaxies in the IllustrisTNG simulation](https://arxiv.org/abs/2105.09722)[(pdf)(https://arxiv.org/pdf/2105.09722.pdf)]: "We investigate the formation history of massive disk galaxies in hydro-dynamical simulation--the IllustrisTNG, to study why massive disk galaxies survive through cosmic time. We find a strong dependence of remnant morphology on the orbit type of major mergers. Specifically, major mergers with a spiral-in falling orbit mostly lead to disk-dominant remnants, and major mergers of head-on galaxy-galaxy collision mostly form ellipticals. "
+* [Cosmic Velocity Field Reconstruction Using AI](https://arxiv.org/abs/2105.09450)([pdf](https://arxiv.org/pdf/2105.09450.pdf)): "We develop a deep learning technique to infer the non-linear velocity field from the dark matter density field, which consists of 15 convolution layers and 2 deconvolution layers. It can predict the the non-linearity, complexity and vorticity of the velocity and momentum fields, as well as the power spectra of their value, divergence and vorticity. It may have an overwhelming advantage over perturbation theory in the reconstruction of velocity or momentum fields."
+* [Strong-lensing source reconstruction with variationally optimised Gaussian processes](https://arxiv.org/abs/2105.09465)([pdf](https://arxiv.org/pdf/2105.09465.pdf)):"in this work we leverage a range of recent developments in machine learning to develop a new Bayesian strong-lensing image analysis pipeline. Besides efficient and accurate parameter estimation and lens model uncertainty quantification, the main aim of the pipeline is the generation of training data for targeted simulation-based inference of dark matter substructure, which we will exploit in a companion paper."
+* [A Data-driven Approach to X-ray Spectral Fitting: Quasi-Deconvolution](https://arxiv.org/abs/2105.09470)([pdf](https://arxiv.org/pdf/2105.09470.pdf)): "In this note, we explore numerical methods for inverting the matrix equation describing X-ray spectral convolution from the instrumental response."
 
 ### 20日 周四
 * [A complementary consistency test of the Copernican principle via Noether's Theorem and machine learning forecasts](https://arxiv.org/abs/2105.09049) ([pdf](https://arxiv.org/pdf/2105.09049.pdf)): “In this letter we present a new test of the CP relating the distance and the expansion rate, derived via Noether's theorem, which is complementary to other tests found in the literature. ”
