@@ -92,6 +92,8 @@
 ### 21日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
+* [The nuclear environment of NGC 2442: a Compton-thick low-luminosity AGN](https://arxiv.org/abs/2105.09420)([pdf](https://arxiv.org/pdf/2105.09420.pdf)): They present the analysis of an optical data cube of the central region of the galaxy NGC 2442, obtained with the IFU of GMOS, and performed a multiwavelength analysis, with Chandra data, XMM--Newton and NuSTAR spectra, and HST images. The analysis revealed that the nuclear emission is consistent with a LINER associated with a Compton-thick AGN, and an outflow emission.
+
 ### 20日 周四
 * [A complementary consistency test of the Copernican principle via Noether's Theorem and machine learning forecasts](https://arxiv.org/abs/2105.09049) ([pdf](https://arxiv.org/pdf/2105.09049.pdf)): “In this letter we present a new test of the CP relating the distance and the expansion rate, derived via Noether's theorem, which is complementary to other tests found in the literature. ”
 * [Random Forests as a viable method to select and discover high redshift quasars](https://arxiv.org/abs/2105.09171) ([pdf](https://arxiv.org/pdf/2105.09171.pdf)): “We present a method of selecting quasars up to redshift ≈ 6 with random forests, a supervised machine learning method, applied to Pan-STARRS1 and WISE data...The final catalog of 515 candidates includes 225 known quasars. We predict the candidate catalog to contain an additional 148+41−33 new quasars below redshift 5.6 and 45+5−8 above and make the catalog publicly available. Spectroscopic follow-up observations of 37 candidates lead us to discover 20 new high redshift quasars...”
