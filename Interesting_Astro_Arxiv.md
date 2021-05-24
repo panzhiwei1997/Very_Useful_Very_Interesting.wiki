@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [5月](#5月)
+    - [25日 周二](#25日-周二)
     - [24日 周一](#24日-周一)
     - [21日 周五](#21日-周五)
     - [20日 周四](#20日-周四)
@@ -90,8 +91,11 @@
 
 # 2021年
 ## 5月
-### 24日 周一
+### 25日 周二
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 24日 周一
+* [Optical Spectroscopy of Dual Quasar Candidates from the Subaru HSC-SSP program](https://arxiv.org/abs/2105.10163) ([pdf](https://arxiv.org/pdf/2105.10163.pdf)): “Using Subaru/FOCAS and Gemini-N/GMOS, we identify three new physically associated quasar pairs...This study suggests that dual luminous quasars are triggered prior to the final coalescence of the two SMBHs, resulting in early mass growth of the black holes relative to their host galaxies.”
 
 ### 21日 周五
 * [The nuclear environment of NGC 2442: a Compton-thick low-luminosity AGN](https://arxiv.org/abs/2105.09420)([pdf](https://arxiv.org/pdf/2105.09420.pdf)): They present the analysis of an optical data cube of the central region of the galaxy NGC 2442, obtained with the IFU of GMOS, and performed a multiwavelength analysis, with Chandra data, XMM--Newton and NuSTAR spectra, and HST images. The analysis revealed that the nuclear emission is consistent with a LINER associated with a Compton-thick AGN, and an outflow emission.
