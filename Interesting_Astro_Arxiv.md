@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [5月](#5月)
+    - [26日 周三](#26日-周三)
     - [25日 周二](#25日-周二)
     - [24日 周一](#24日-周一)
     - [21日 周五](#21日-周五)
@@ -91,8 +92,11 @@
 
 # 2021年
 ## 5月
-### 25日 周二
+### 26日 周三
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 25日 周二
+* [Subaru Telescope -- History, Active/Adaptive Optics, Instruments, and Scientific Achievements](https://arxiv.org/abs/2105.10610) ([pdf](https://arxiv.org/pdf/2105.10610.pdf)): “The Subaru Telescope is an 8.2 m optical/infrared telescope constructed during 1991--1999 and has been operational since 2000 on the summit area of Maunakea, Hawaii, by the National Astronomical Observatory of Japan (NAOJ). This paper reviews the history, key engineering issues, and selected scientific achievements of the Subaru Telescope.”
 
 ### 24日 周一
 * [Optical Spectroscopy of Dual Quasar Candidates from the Subaru HSC-SSP program](https://arxiv.org/abs/2105.10163) ([pdf](https://arxiv.org/pdf/2105.10163.pdf)): “Using Subaru/FOCAS and Gemini-N/GMOS, we identify three new physically associated quasar pairs...This study suggests that dual luminous quasars are triggered prior to the final coalescence of the two SMBHs, resulting in early mass growth of the black holes relative to their host galaxies.”
