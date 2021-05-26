@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [5月](#5月)
+    - [27日 周四](#27日-周四)
     - [26日 周三](#26日-周三)
     - [25日 周二](#25日-周二)
     - [24日 周一](#24日-周一)
@@ -92,8 +93,11 @@
 
 # 2021年
 ## 5月
-### 26日 周三
+### 27日 周四
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 26日 周三
+* [First HETDEX Spectroscopic Determinations of Lyα and UV Luminosity Functions at z=2−3: Bridging a Gap Between Faint AGN and Bright Galaxies](https://arxiv.org/abs/2105.11497) ([pdf](https://arxiv.org/pdf/2105.11497.pdf)): “We present Lyα and ultraviolet-continuum (UV) luminosity functions (LFs) of galaxies and active galactic nuclei (AGN) at z=2.0−3.5. Our results reveal the bright-end hump of the Lyα LF is composed of type 1 AGN.”
 
 ### 25日 周二
 * [Subaru Telescope -- History, Active/Adaptive Optics, Instruments, and Scientific Achievements](https://arxiv.org/abs/2105.10610) ([pdf](https://arxiv.org/pdf/2105.10610.pdf)): “The Subaru Telescope is an 8.2 m optical/infrared telescope constructed during 1991--1999 and has been operational since 2000 on the summit area of Maunakea, Hawaii, by the National Astronomical Observatory of Japan (NAOJ). This paper reviews the history, key engineering issues, and selected scientific achievements of the Subaru Telescope.”
