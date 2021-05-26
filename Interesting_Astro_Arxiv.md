@@ -102,6 +102,8 @@
 
 * [Clumpiness of Observed and Simulated Cold Circumgalactic Gas](https://arxiv.org/abs/2105.11480)([pdf](https://arxiv.org/pdf/2105.11480.pdf)): "We present new adaptive-optics-assisted VLT/MUSE observations of a quadruply lensed quasar, targeting the CGM of 2 foreground 𝑧 ∼1 galaxies observed in absorption. We additionally use zoom-in FOGGIE simulations for the physical properties of cold gas traced by Mg II absorbers. Based on this combined analysis, we determine that one absorber is consistent with being an inflowing filament, and other is likely related to an outflowing clump."
 
+* [Molecular gas in a gravitationally lensed galaxy group at z = 2.9](https://arxiv.org/abs/2105.11572)([pdf](https://arxiv.org/pdf/2105.11572.pdf)): "We present ALMA 12CO(J=3→2) observations of four member galaxies of a sub-millimeter selected galaxy group at z = 2.9. We find the depletion times decrease with increasing redshift, and the depletion time evolution is steeper for galax- ies in overdense environments than for those in the field."
+
 ### 25日 周二
 * [Subaru Telescope -- History, Active/Adaptive Optics, Instruments, and Scientific Achievements](https://arxiv.org/abs/2105.10610) ([pdf](https://arxiv.org/pdf/2105.10610.pdf)): “The Subaru Telescope is an 8.2 m optical/infrared telescope constructed during 1991--1999 and has been operational since 2000 on the summit area of Maunakea, Hawaii, by the National Astronomical Observatory of Japan (NAOJ). This paper reviews the history, key engineering issues, and selected scientific achievements of the Subaru Telescope.”
 
