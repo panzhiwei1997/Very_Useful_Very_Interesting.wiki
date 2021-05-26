@@ -104,6 +104,8 @@
 
 * [Molecular gas in a gravitationally lensed galaxy group at z = 2.9](https://arxiv.org/abs/2105.11572)([pdf](https://arxiv.org/pdf/2105.11572.pdf)): "We present ALMA 12CO(J=3→2) observations of four member galaxies of a sub-millimeter selected galaxy group at z = 2.9. We find the depletion times decrease with increasing redshift, and the depletion time evolution is steeper for galax- ies in overdense environments than for those in the field."
 
+* [Stacked CMB lensing and ISW signals around superstructures in the DESI Legacy Survey](https://arxiv.org/abs/2105.11936)([pdf](https://arxiv.org/pdf/2105.11936.pdf)): "we use four tomographic redshift bins with 0 < 𝑧 < 0.8 from the DESI Legacy Survey to find cluster and void superstructures, and measure the stacked CMB lensing and Integrated Sachs-Wolfe (ISW) signals around these objects. The stacked ISW signal is in general consistent with the mock prediction, but are strongly inconsistent with previous claims of ISW signals at many times the level of the ΛCDM prediction. We investigate possible explanations for this discrepancy."
+
 ### 25日 周二
 * [Subaru Telescope -- History, Active/Adaptive Optics, Instruments, and Scientific Achievements](https://arxiv.org/abs/2105.10610) ([pdf](https://arxiv.org/pdf/2105.10610.pdf)): “The Subaru Telescope is an 8.2 m optical/infrared telescope constructed during 1991--1999 and has been operational since 2000 on the summit area of Maunakea, Hawaii, by the National Astronomical Observatory of Japan (NAOJ). This paper reviews the history, key engineering issues, and selected scientific achievements of the Subaru Telescope.”
 
