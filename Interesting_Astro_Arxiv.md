@@ -98,6 +98,7 @@
 
 ### 26日 周三
 * [First HETDEX Spectroscopic Determinations of Lyα and UV Luminosity Functions at z=2−3: Bridging a Gap Between Faint AGN and Bright Galaxies](https://arxiv.org/abs/2105.11497) ([pdf](https://arxiv.org/pdf/2105.11497.pdf)): “We present Lyα and ultraviolet-continuum (UV) luminosity functions (LFs) of galaxies and active galactic nuclei (AGN) at z=2.0−3.5. Our results reveal the bright-end hump of the Lyα LF is composed of type 1 AGN.”
+* [A Chandra Survey of z≥4.5 Quasars](https://arxiv.org/abs/2105.11619) ([pdf](https://arxiv.org/pdf/2105.11619.pdf)): “we present a uniform \emph{Chandra} X-ray data analysis of a sample of 152 z≥4.5 quasars. We firmly detect 46 quasars of this sample in 0.5-2~keV above 3~σ and calculate the upper limits of the X-ray flux of the remaining.”
 
 ### 25日 周二
 * [Subaru Telescope -- History, Active/Adaptive Optics, Instruments, and Scientific Achievements](https://arxiv.org/abs/2105.10610) ([pdf](https://arxiv.org/pdf/2105.10610.pdf)): “The Subaru Telescope is an 8.2 m optical/infrared telescope constructed during 1991--1999 and has been operational since 2000 on the summit area of Maunakea, Hawaii, by the National Astronomical Observatory of Japan (NAOJ). This paper reviews the history, key engineering issues, and selected scientific achievements of the Subaru Telescope.”
