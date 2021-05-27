@@ -100,6 +100,8 @@
 ### 27日 周四
 * [Machine-Learned Dark Matter Subhalo Candidates in the 4FGL-DR2: Search for the Perturber of the GD-1 Stream](https://arxiv.org/abs/2105.12131) ([pdf](https://arxiv.org/pdf/2105.12131.pdf)): “we select 73 dark matter subhalo candidates.” 需要假设暗物质是wimp，并且wimp湮灭产生gamma光子。
 * [Ultra-luminous high-redshift quasars from SkyMapper -- II. New quasars and the bright end of the luminosity function](https://arxiv.org/abs/2105.12215) ([pdf](https://arxiv.org/pdf/2105.12215.pdf)): “We search for ultra-luminous QSOs at high redshift using photometry from the SkyMapper Southern Survey DR3, in combination with 2MASS, VHS DR6, VIKING DR5, AllWISE, and CatWISE2020, as well as parallaxes and proper motions from Gaia DR2 and eDR3. We report 119 newly discovered Southern QSOs, of which 97 with -29 < M_145 < -27 and 4 < z < 5.5 are found an effective search area of 14,120 deg^2.”
+* [Binary black hole mergers: formation and populations](https://arxiv.org/abs/2105.12455) ([pdf](https://arxiv.org/pdf/2105.12455.pdf)): Mini review.
+<img width="600" height="400" src="https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/Astro_Arxiv_image/BBH.png"/>
 
 ### 26日 周三
 * [First HETDEX Spectroscopic Determinations of Lyα and UV Luminosity Functions at z=2−3: Bridging a Gap Between Faint AGN and Bright Galaxies](https://arxiv.org/abs/2105.11497) ([pdf](https://arxiv.org/pdf/2105.11497.pdf)): “We present Lyα and ultraviolet-continuum (UV) luminosity functions (LFs) of galaxies and active galactic nuclei (AGN) at z=2.0−3.5. Our results reveal the bright-end hump of the Lyα LF is composed of type 1 AGN.”
