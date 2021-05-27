@@ -103,6 +103,9 @@
 * [Binary black hole mergers: formation and populations](https://arxiv.org/abs/2105.12455) ([pdf](https://arxiv.org/pdf/2105.12455.pdf)): Mini review.
 <img width="600" height="400" src="https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/Astro_Arxiv_image/BBH.png"/>
 
+* [LAGER Lyα Luminosity Function at z ∼ 7, Implications for Reionization](https://arxiv.org/abs/2105.12191)([pdf](https://arxiv.org/pdf/2105.12191.pdf)): 我们使用了LARGER项目的四个区域的数据（COSMOS,CDFS, WIDE12, GAMA15A）得到了在红移6.9处的Lyα光度函数的新测量，该测量与红移5.7的光度函数之间的演化，与星系际介质在红移~7处完全或高度电离的情形符合。
+
+
 * [Evolution of high-redshift quasar hosts and promotion of massive black hole seed formation](https://arxiv.org/abs/2105.12637)([pdf](https://arxiv.org/pdf/2105.12637.pdf)): 用merger tree来研究quasar host progenitors中是如何通过气体坍缩来形成SMBH种子的。为了对抗来自H2线的冷却而保持气体高温的方法有三个：通过Lyman-Werner(LW)辐射来使得H2光致电离，重子相对于暗物质做supersonic streaming运动，快速的晕并合。本文提出了一个新的方法，merger trees,来追踪在宇宙的highly-biased, overdense区域中halo的增长，以及SMBH种子的形成。
 
 * [H0 tension without CMB: beyond ΛCDM](https://arxiv.org/abs/2105.12312)([pdf](https://arxiv.org/pdf/2105.12312.pdf)):我们用来自重子声波振荡（BAO),big bang nucleosyn- thesis, Ia型超新星作为间接测量H0的方法，与直接观测相比，这些间接测量会得到一个总体偏低的值，且这个趋势与使用的数据和模型无关。这说明用多种方法测定的H0不一致的问题（H0 tension）存在于比ΛCDM更广泛的框架中，即使不使用CMB数据这个问题依然存在。
