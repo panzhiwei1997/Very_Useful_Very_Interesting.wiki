@@ -103,6 +103,9 @@
 * [Binary black hole mergers: formation and populations](https://arxiv.org/abs/2105.12455) ([pdf](https://arxiv.org/pdf/2105.12455.pdf)): Mini review.
 <img width="600" height="400" src="https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/Astro_Arxiv_image/BBH.png"/>
 
+* [Evolution of high-redshift quasar hosts and promotion of massive black hole seed formation](https://arxiv.org/abs/2105.12637)([pdf](https://arxiv.org/pdf/2105.12637.pdf)): 用merger tree来研究quasar host progenitors中是如何通过气体坍缩来形成SMBH种子的。为了对抗来自H2线的冷却而保持气体高温的方法有三个：通过Lyman-Werner(LW)辐射来使得H2光致电离，重子相对于暗物质做supersonic streaming运动，快速的晕并合。本文提出了一个新的方法，merger trees,来追踪在宇宙的highly-biased, overdense区域中halo的增长，以及SMBH种子的形成。
+
+
 ### 26日 周三
 * [First HETDEX Spectroscopic Determinations of Lyα and UV Luminosity Functions at z=2−3: Bridging a Gap Between Faint AGN and Bright Galaxies](https://arxiv.org/abs/2105.11497) ([pdf](https://arxiv.org/pdf/2105.11497.pdf)): “We present Lyα and ultraviolet-continuum (UV) luminosity functions (LFs) of galaxies and active galactic nuclei (AGN) at z=2.0−3.5. Our results reveal the bright-end hump of the Lyα LF is composed of type 1 AGN.”
 * [A Chandra Survey of z≥4.5 Quasars](https://arxiv.org/abs/2105.11619) ([pdf](https://arxiv.org/pdf/2105.11619.pdf)): “we present a uniform \emph{Chandra} X-ray data analysis of a sample of 152 z≥4.5 quasars. We firmly detect 46 quasars of this sample in 0.5-2~keV above 3~σ and calculate the upper limits of the X-ray flux of the remaining.”
