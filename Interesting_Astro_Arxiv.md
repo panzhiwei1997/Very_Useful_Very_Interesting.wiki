@@ -101,6 +101,9 @@
 ### 28日 周五
 * [he Million Quasars (Milliquas) v7.2 Catalogue, now with VLASS associations. The inclusion of SDSS-DR16Q quasars is detailed](https://arxiv.org/abs/2105.12985) ([pdf](https://arxiv.org/pdf/2105.12985.pdf)): “The totals are 829666 classified type-I QSOs/AGN, 703348 quasar candidates of 60%-100% pQSO, plus type-II objects and blazars which bring the total count to 1573824.”
 
+* [Photometric redshift estimation of galaxies in the Pan-STARRS 3π survey- I. Methodology](https://arxiv.org/abs/2105.13223)([pdf](https://arxiv.org/pdf/2105.13223.pdf)): "We present a photometric redshift (photo-z) estimation technique for galaxies in the Pan-STARRS1 (PS1) 3π survey. Specifically, we train and test a regression and a classification Random-Forest (RF) models using photometric features (magnitudes, colors and moments of the radiation intensity) from the optical PS1 data release 2 (PS1-DR2) and from the AllWISE/unWISE infrared source catalogs."
+
+
 ### 27日 周四
 * [Machine-Learned Dark Matter Subhalo Candidates in the 4FGL-DR2: Search for the Perturber of the GD-1 Stream](https://arxiv.org/abs/2105.12131) ([pdf](https://arxiv.org/pdf/2105.12131.pdf)): “we select 73 dark matter subhalo candidates.” 需要假设暗物质是wimp，并且wimp湮灭产生gamma光子。
 * [Ultra-luminous high-redshift quasars from SkyMapper -- II. New quasars and the bright end of the luminosity function](https://arxiv.org/abs/2105.12215) ([pdf](https://arxiv.org/pdf/2105.12215.pdf)): “We search for ultra-luminous QSOs at high redshift using photometry from the SkyMapper Southern Survey DR3, in combination with 2MASS, VHS DR6, VIKING DR5, AllWISE, and CatWISE2020, as well as parallaxes and proper motions from Gaia DR2 and eDR3. We report 119 newly discovered Southern QSOs, of which 97 with -29 < M_145 < -27 and 4 < z < 5.5 are found an effective search area of 14,120 deg^2.”
