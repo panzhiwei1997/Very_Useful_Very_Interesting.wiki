@@ -98,6 +98,26 @@
 ### 31日 周一
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
+* [The Cosmic Large-Scale Structure in X-rays (CLASSIX) Cluster Survey II: Unveiling a pancake structure with a 100 Mpc radius in the local Universe](https://arxiv.org/abs/2105.13999)([pdf](https://arxiv.org/pdf/2105.13999.pdf)): "We are using our large and highly complete CLASSIX survey of X-ray luminous galaxy 70 clusters detected in the ROSAT All Sky Survey, and find a significant overdensity of clusters in a flattened structure along the Supergalactic plane with a thickness of about 50 Mpc and an extent of about 100 Mpc radius. The Local Supercluster is oriented almost perpendicular to the Galactic plane."
+
+* [Interaction of the massive cluster system Abell 3016/3017 embedded in a cosmic filament](https://arxiv.org/abs/2105.14000)([pdf](https://arxiv.org/pdf/2105.14000.pdf)): With a Chandra observation, we detect the X-ray emission of not only clusters A3016 and A3017, but also the filament connecting the two clusters and a galaxy group therein. We favor the scenario of the origin of the X-ray filament as a significant contribution coming from the galaxy group located inside and the entire structure is on its first collapse. 
+
+* [Twelve-year update of the MST catalogue of γ-ray source candidates above 10 GeV and at Galactic latitudes higher than 20◦](https://arxiv.org/abs/2105.13679)([pdf](https://arxiv.org/pdf/2105.13679.pdf)): We present an updated version catalogue of γ-ray source candidates, 12Y-MST, selected using the minimum spanning tree (MST) algorithm on the 12-year Fermi-LAT sky (Pass 8) at energies higher than 10 GeV. It include in total 1664 photon clusters, or candidate sources.
+
+Below is the series of the DES Y3 results: 
+* [Dark Energy Survey Year 3 results: curved-sky weak lensing mass map reconstruction](https://arxiv.org/abs/2105.13539)([pdf](https://arxiv.org/pdf/2105.13539.pdf))
+* [Dark Energy Survey Year 3 Results: Galaxy clustering and systematics treatment for lens galaxy samples](https://arxiv.org/abs/2105.13540)([pdf](https://arxiv.org/pdf/2105.13540.pdf)) 
+* [Dark Energy Survey Year 3 Results: High-precision measurement and modeling of galaxy-galaxy lensing](https://arxiv.org/abs/2105.13541)([pdf](https://arxiv.org/pdf/2105.13541.pdf)) 
+* [Dark Energy Survey Year 3 Results: Exploiting small-scale information with lensing shear ratios](https://arxiv.org/abs/2105.13542)([pdf](https://arxiv.org/pdf/2105.13542.pdf)) 
+* [Dark Energy Survey Year 3 Results: Cosmology from Cosmic Shear and Robustness to Data Calibration](https://arxiv.org/abs/2105.13543)([pdf](https://arxiv.org/pdf/2105.13543.pdf)) 
+* [Dark Energy Survey Year 3 Results: Cosmology from Cosmic Shear and Robustness to Modeling Uncertainty](https://arxiv.org/abs/2105.13544)([pdf](https://arxiv.org/pdf/2105.13544.pdf)) 
+* [Dark Energy Survey Year 3 Results: Constraints on cosmological parameters and galaxy bias models from galaxy clustering and galaxy-galaxy lensing using the redMaGiC sample](https://arxiv.org/abs/2105.13545)([pdf](https://arxiv.org/pdf/2105.13545.pdf)) 
+* [Dark Energy Survey Year 3 results: Cosmological constraints from galaxy clustering and galaxy-galaxy lensing using the MagLim lens sample](https://arxiv.org/abs/2105.13546)([pdf](https://arxiv.org/pdf/2105.13546.pdf)) 
+* [Dark Energy Survey Year 3 results: cosmology from combined galaxy clustering and lensing -- validation on cosmological simulations](https://arxiv.org/abs/2105.13547)([pdf](https://arxiv.org/pdf/2105.13547.pdf)) 
+* [Dark Energy Survey Year 3 Results: Multi-Probe Modeling Strategy and Validation](https://arxiv.org/abs/2105.13548)([pdf](https://arxiv.org/pdf/2105.13548.pdf)) 
+* [Dark Energy Survey Year 3 Results: Cosmological Constraints from Galaxy Clustering and Weak Lensing](https://arxiv.org/abs/2105.13549)([pdf](https://arxiv.org/pdf/2105.13549.pdf)) 
+
+
 ### 28日 周五
 * [he Million Quasars (Milliquas) v7.2 Catalogue, now with VLASS associations. The inclusion of SDSS-DR16Q quasars is detailed](https://arxiv.org/abs/2105.12985) ([pdf](https://arxiv.org/pdf/2105.12985.pdf)): “The totals are 829666 classified type-I QSOs/AGN, 703348 quasar candidates of 60%-100% pQSO, plus type-II objects and blazars which bring the total count to 1573824.”
 
