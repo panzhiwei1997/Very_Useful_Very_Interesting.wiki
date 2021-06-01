@@ -103,6 +103,8 @@
 
 * [Discovery of a radio halo (and relic) in a M500<2×1014 M⊙ cluster](https://arxiv.org/abs/2105.14025)([pdf](https://arxiv.org/pdf/2105.14025)): "Radio halos are diffuse synchrotron sources observed in dynamically unrelaxed galaxy clusters. Here, we report the least powerful radio halo in the least massive cluster discovered to date. Our results demonstrate that LOFAR has the potential to detect radio halos even in low-mass clusters. Together with the observation of large samples of clusters, this opens the possibility to constrain the low end of the power-mass relation of radio halos. "
 
+* [The Cosmic Large-Scale Structure in X-rays (CLASSIX) Cluster Survey III: The Perseus-Pisces supercluster and the Southern Great Wall as traced by X-ray luminous galaxy clusters](https://arxiv.org/abs/2105.14051)([pdf](https://arxiv.org/pdf/2105.14051.pdf)): "we take a new approach to a quantitative characterisation of the Perseus-Pisces supercluster using a statistically complete sample of X-ray luminous galaxy groups and clusters from our CLASSIX galaxy cluster redshift survey. The results establish Perseus-Pisces as the largest superstructure in the Universe at redshifts z ≤ 0.03. "
+
 ## 5月
 ### 31日 周一
 * [Dark Matter Fraction in z~1 Star-Forming Galaxies](https://arxiv.org/abs/2105.13684) ([pdf](https://arxiv.org/pdf/2105.13684.pdf)): “We report that at z∼1 only a small fraction (∼5%) of our sample has a low (<20%) DM fraction within ∼ 2-3 Re. The majority (>72%) of SFGs in our sample have dark matter dominated outer disks (∼5−10 kpc) in agreement with local SFGs.”
