@@ -105,6 +105,8 @@
 
 * [The Cosmic Large-Scale Structure in X-rays (CLASSIX) Cluster Survey III: The Perseus-Pisces supercluster and the Southern Great Wall as traced by X-ray luminous galaxy clusters](https://arxiv.org/abs/2105.14051)([pdf](https://arxiv.org/pdf/2105.14051.pdf)): "we take a new approach to a quantitative characterisation of the Perseus-Pisces supercluster using a statistically complete sample of X-ray luminous galaxy groups and clusters from our CLASSIX galaxy cluster redshift survey. The results establish Perseus-Pisces as the largest superstructure in the Universe at redshifts z ≤ 0.03. "
 
+* [Constraining black hole feedback in galaxy clusters from X-ray power spectra](https://arxiv.org/abs/2105.14053)([pdf](https://arxiv.org/pdf/2105.14053.pdf)): "Jets launched by the supermassive black holes in the centers of cool-core clusters are the most likely heat source to solve the cooling flow problem.  We analyze feedback simulations of the Perseus cluster to constrain the effect of the jet activity on the intensity fluctuations and kinematics of the cluster atmosphere. "
+
 ## 5月
 ### 31日 周一
 * [Dark Matter Fraction in z~1 Star-Forming Galaxies](https://arxiv.org/abs/2105.13684) ([pdf](https://arxiv.org/pdf/2105.13684.pdf)): “We report that at z∼1 only a small fraction (∼5%) of our sample has a low (<20%) DM fraction within ∼ 2-3 Re. The majority (>72%) of SFGs in our sample have dark matter dominated outer disks (∼5−10 kpc) in agreement with local SFGs.”
