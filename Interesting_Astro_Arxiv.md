@@ -101,6 +101,8 @@
 ### 1日 周二
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
+* [Discovery of a radio halo (and relic) in a M500<2×1014 M⊙ cluster](https://arxiv.org/abs/2105.14025)([pdf](https://arxiv.org/pdf/2105.14025)): "Radio halos are diffuse synchrotron sources observed in dynamically unrelaxed galaxy clusters. Here, we report the least powerful radio halo in the least massive cluster discovered to date. Our results demonstrate that LOFAR has the potential to detect radio halos even in low-mass clusters. Together with the observation of large samples of clusters, this opens the possibility to constrain the low end of the power-mass relation of radio halos. "
+
 ## 5月
 ### 31日 周一
 * [Dark Matter Fraction in z~1 Star-Forming Galaxies](https://arxiv.org/abs/2105.13684) ([pdf](https://arxiv.org/pdf/2105.13684.pdf)): “We report that at z∼1 only a small fraction (∼5%) of our sample has a low (<20%) DM fraction within ∼ 2-3 Re. The majority (>72%) of SFGs in our sample have dark matter dominated outer disks (∼5−10 kpc) in agreement with local SFGs.”
