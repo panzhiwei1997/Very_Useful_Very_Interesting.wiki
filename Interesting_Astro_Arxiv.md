@@ -102,6 +102,9 @@
 ### 2日 周三
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
+* [Head-to-Toe Measurement of El Gordo: Improved Analysis of the Galaxy Cluster ACT-CL J0102-4915 with New Wide-field Hubble Space Telescope Imaging Data](https://arxiv.org/abs/2106.00031)([pdf](https://arxiv.org/pdf/2106.00031)): "We present an improved weak-lensing (WL) study of the high−z (z=0.87) merging galaxy cluster ACT-CL J0102-4915 (El Gordo) based on new wide-field Hubble Space Telescope (HST) imaging data. The new imaging data cover the 3.5×3.5 Mpc region centered on the cluster and enable us to detect WL signals beyond the virial radius. By superposing the two best-fit NFW halos, we determine the total mass of El Gordo, as a more direct measurement. The new mass is compatible with the current ΛCDM cosmology."
+
+
 ### 1日 周二
 * [Discovery of a radio halo (and relic) in a M500<2×1014 M⊙ cluster](https://arxiv.org/abs/2105.14025)([pdf](https://arxiv.org/pdf/2105.14025)): "Radio halos are diffuse synchrotron sources observed in dynamically unrelaxed galaxy clusters. Here, we report the least powerful radio halo in the least massive cluster discovered to date. Our results demonstrate that LOFAR has the potential to detect radio halos even in low-mass clusters. Together with the observation of large samples of clusters, this opens the possibility to constrain the low end of the power-mass relation of radio halos. "
 
