@@ -110,6 +110,7 @@
 
 * [A 3.5 Mpc-long radio relic in the galaxy cluster ClG 0217+70](https://arxiv.org/abs/2106.00679)([pdf](https://arxiv.org/pdf/2106.00679)): With LOFAR, VLA, Chandra observations, we find a 3.5 Mpc-long radio relic in the galaxy cluster ClG 0217+70, and it is the most extended radio relic detected to date. The variations in the surface brightness of the relics and the low Mach numbers imply that the radio-emitting electrons are re-accelerated from fossil gas that is originally energised by active galactic nucleus activities.
 
+
 ### 1日 周二
 * [Discovery of a radio halo (and relic) in a M500<2×1014 M⊙ cluster](https://arxiv.org/abs/2105.14025)([pdf](https://arxiv.org/pdf/2105.14025)): "Radio halos are diffuse synchrotron sources observed in dynamically unrelaxed galaxy clusters. Here, we report the least powerful radio halo in the least massive cluster discovered to date. Our results demonstrate that LOFAR has the potential to detect radio halos even in low-mass clusters. Together with the observation of large samples of clusters, this opens the possibility to constrain the low end of the power-mass relation of radio halos. "
 
