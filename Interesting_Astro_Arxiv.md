@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [6月](#6月)
+    - [3日 周四](#3日-周四)
     - [2日 周三](#2日-周三)
     - [1日 周二](#1日-周二)
 
@@ -99,14 +100,15 @@
 
 # 2021年
 ## 6月
-### 2日 周三
+### 3日 周四
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
+### 2日 周三
 * [Head-to-Toe Measurement of El Gordo: Improved Analysis of the Galaxy Cluster ACT-CL J0102-4915 with New Wide-field Hubble Space Telescope Imaging Data](https://arxiv.org/abs/2106.00031)([pdf](https://arxiv.org/pdf/2106.00031)): "We present an improved weak-lensing (WL) study of the high−z (z=0.87) merging galaxy cluster ACT-CL J0102-4915 (El Gordo) based on new wide-field Hubble Space Telescope (HST) imaging data. The new imaging data cover the 3.5×3.5 Mpc region centered on the cluster and enable us to detect WL signals beyond the virial radius. By superposing the two best-fit NFW halos, we determine the total mass of El Gordo, as a more direct measurement. The new mass is compatible with the current ΛCDM cosmology."
 
 * [Who Ordered That? Unequal-Mass Binary Black Hole Mergers Have Larger Effective Spins](https://arxiv.org/abs/2106.00521)([pdf](https://arxiv.org/pdf/2106.00521)): "At 98.7% credibility, we find that more unequal-mass BBHs exhibit systematically larger effective inspiral spins. While many proposed astrophysical formation channels predict some degree correlation between spins and mass ratio, these predicted correlations typically act in an opposite sense to the trend we observationally identify in the data."
 
-* [A magnetic accretion disk-outflow model for changing look active galactic nuclei])(https://arxiv.org/abs/2106.00650)([pdf](https://arxiv.org/pdf/2106.00650)): "The time-scales of the variabilities in changing look (CL) AGNs are usually much shorter than the viscous timescale of a standard thin accretion disk. In this work, we employ a magnetic accretion disk-outflow model to calculate the inflow time of the disk predominantly driven by magnetic outflows. The derived inflow time of such a disk with outflows is roughly consistent with the observations of the variabilities in Mrk 1018."
+* [A magnetic accretion disk-outflow model for changing look active galactic nuclei](https://arxiv.org/abs/2106.00650)([pdf](https://arxiv.org/pdf/2106.00650)): "The time-scales of the variabilities in changing look (CL) AGNs are usually much shorter than the viscous timescale of a standard thin accretion disk. In this work, we employ a magnetic accretion disk-outflow model to calculate the inflow time of the disk predominantly driven by magnetic outflows. The derived inflow time of such a disk with outflows is roughly consistent with the observations of the variabilities in Mrk 1018."
 
 * [A 3.5 Mpc-long radio relic in the galaxy cluster ClG 0217+70](https://arxiv.org/abs/2106.00679)([pdf](https://arxiv.org/pdf/2106.00679)): With LOFAR, VLA, Chandra observations, we find a 3.5 Mpc-long radio relic in the galaxy cluster ClG 0217+70, and it is the most extended radio relic detected to date. The variations in the surface brightness of the relics and the low Mach numbers imply that the radio-emitting electrons are re-accelerated from fossil gas that is originally energised by active galactic nucleus activities.
 
