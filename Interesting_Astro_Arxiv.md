@@ -106,6 +106,8 @@
 
 * [Who Ordered That? Unequal-Mass Binary Black Hole Mergers Have Larger Effective Spins](https://arxiv.org/abs/2106.00521)([pdf](https://arxiv.org/pdf/2106.00521)): "At 98.7% credibility, we find that more unequal-mass BBHs exhibit systematically larger effective inspiral spins. While many proposed astrophysical formation channels predict some degree correlation between spins and mass ratio, these predicted correlations typically act in an opposite sense to the trend we observationally identify in the data."
 
+* [A magnetic accretion disk-outflow model for changing look active galactic nuclei])(https://arxiv.org/abs/2106.00650)([pdf](https://arxiv.org/pdf/2106.00650)): "The time-scales of the variabilities in changing look (CL) AGNs are usually much shorter than the viscous timescale of a standard thin accretion disk. In this work, we employ a magnetic accretion disk-outflow model to calculate the inflow time of the disk predominantly driven by magnetic outflows. The derived inflow time of such a disk with outflows is roughly consistent with the observations of the variabilities in Mrk 1018."
+
 ### 1日 周二
 * [Discovery of a radio halo (and relic) in a M500<2×1014 M⊙ cluster](https://arxiv.org/abs/2105.14025)([pdf](https://arxiv.org/pdf/2105.14025)): "Radio halos are diffuse synchrotron sources observed in dynamically unrelaxed galaxy clusters. Here, we report the least powerful radio halo in the least massive cluster discovered to date. Our results demonstrate that LOFAR has the potential to detect radio halos even in low-mass clusters. Together with the observation of large samples of clusters, this opens the possibility to constrain the low end of the power-mass relation of radio halos. "
 
