@@ -8,6 +8,7 @@
 # 目录
 - [2021年](#2021年)
   - [6月](#6月)
+    - [4日 周五](#4日-周五)
     - [3日 周四](#3日-周四)
     - [2日 周三](#2日-周三)
     - [1日 周二](#1日-周二)
@@ -100,8 +101,11 @@
 
 # 2021年
 ## 6月
-### 3日 周四
+### 4日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 3日 周四
+* [Taking a Long Look: A Two-Decade Reverberation Mapping Study of High-Luminosity Quasars](https://arxiv.org/abs/2106.00691) ([pdf](https://arxiv.org/pdf/2106.00691.pdf)): “Until recently the sample of objects with RM data was limited to low-luminosity AGNs (Lopt≲1046 ergs s−1) and low redshifts (z≲0.5). Here we present results from a reverberation-mapping project of some of the most luminous and highest redshift quasars that have been mapped to date. The study is based on almost twenty years of photometric monitoring of 11 quasars, six of which were monitored spectrophotometrically for 13 years”.
 
 ### 2日 周三
 * [Head-to-Toe Measurement of El Gordo: Improved Analysis of the Galaxy Cluster ACT-CL J0102-4915 with New Wide-field Hubble Space Telescope Imaging Data](https://arxiv.org/abs/2106.00031)([pdf](https://arxiv.org/pdf/2106.00031)): "We present an improved weak-lensing (WL) study of the high−z (z=0.87) merging galaxy cluster ACT-CL J0102-4915 (El Gordo) based on new wide-field Hubble Space Telescope (HST) imaging data. The new imaging data cover the 3.5×3.5 Mpc region centered on the cluster and enable us to detect WL signals beyond the virial radius. By superposing the two best-fit NFW halos, we determine the total mass of El Gordo, as a more direct measurement. The new mass is compatible with the current ΛCDM cosmology."
