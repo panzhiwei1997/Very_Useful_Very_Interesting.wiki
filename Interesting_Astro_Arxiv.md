@@ -112,6 +112,13 @@
 
 * [Morphological classification of galaxies with deep learning: comparing 3-way and 4-way CNNs](https://arxiv.org/abs/2106.01571)([pdf](https://arxiv.org/pdf/2106.01571)): "We train and test several convolutional neural network architectures to classify the morphologies of galaxies in both a 3-class (elliptical, lenticular, spiral) and 4-class (+irregular/miscellaneous) schema with a dataset of 14034 visually-classified SDSS images. We further combine our binary CNN classifiers to perform a hierarchical classification of samples, obtaining comparable accuracies (81%) to the direct 3-class CNN, but considerably worse accuracies in the 4-way case (65%). As an additional verification, we apply our networks to a small sample of Galaxy Zoo images, obtaining accuracies of 92%, 82% and 77% for the binary, 3-way and 4-way classifications respectively."
 
+* [The RapidXMM Upper Limit Server: X-ray aperture photometry of the XMM-Newton archival observations](https://arxiv.org/abs/2106.01687)([pdf](https://arxiv.org/pdf/2106.01687)): "This paper presents the construction of the RapidXMM database that is available through the XMM-Newton Science Archive and offers access to upper limits and aperture photometry across the field of view of the XMM-Newton Pointed and Slew Survey observations. It enables the fast retrieval of X-ray upper limits and photometry products in three energy bands (0.2-2, 2-12, 0.2-12 keV) for large numbers of input sky positions. "
+
+
+
+
+
+
 ### 3日 周四
 * [Taking a Long Look: A Two-Decade Reverberation Mapping Study of High-Luminosity Quasars](https://arxiv.org/abs/2106.00691) ([pdf](https://arxiv.org/pdf/2106.00691.pdf)): “Until recently the sample of objects with RM data was limited to low-luminosity AGNs (Lopt≲1046 ergs s−1) and low redshifts (z≲0.5). Here we present results from a reverberation-mapping project of some of the most luminous and highest redshift quasars that have been mapped to date. The study is based on almost twenty years of photometric monitoring of 11 quasars, six of which were monitored spectrophotometrically for 13 years”.
 
