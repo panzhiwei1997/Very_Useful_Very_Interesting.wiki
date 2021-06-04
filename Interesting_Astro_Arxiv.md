@@ -118,6 +118,8 @@
 
 *[Constraining cosmological parameters from strong lensing with DECIGO and B-DECIGO sources](https://arxiv.org/abs/2106.01765)([pdf](https://arxiv.org/pdf/2106.01765)): "Although the lensing effect of gravitational waves has not been observed by LIGO/Virgo, it is expected that there can be a few to a few hundreds lensed events to be detected by the future Japanese space-borne interferometers DECIGO and B-DECIGO, if they are running for 4 years. Given the predicted lensed gravitational wave events, one can estimate the constraints on the cosmological parameters via the lensing statistics and the time delay methods."
 
+*[High-redshift Narrow-line Seyfert 1 Galaxies: A Candidate Sample](https://arxiv.org/abs/2106.01772)([pdf](https://arxiv.org/pdf/2106.01772)): A catalog
+
 ### 3日 周四
 * [Taking a Long Look: A Two-Decade Reverberation Mapping Study of High-Luminosity Quasars](https://arxiv.org/abs/2106.00691) ([pdf](https://arxiv.org/pdf/2106.00691.pdf)): “Until recently the sample of objects with RM data was limited to low-luminosity AGNs (Lopt≲1046 ergs s−1) and low redshifts (z≲0.5). Here we present results from a reverberation-mapping project of some of the most luminous and highest redshift quasars that have been mapped to date. The study is based on almost twenty years of photometric monitoring of 11 quasars, six of which were monitored spectrophotometrically for 13 years”.
 
