@@ -108,6 +108,9 @@
 ### 4日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
+* [PyAutoLens: Open-Source Strong Gravitational Lensing](https://arxiv.org/abs/2106.01384)[(pdf)(https://arxiv.org/pdf/2106.01384)]: "PyAutoLens is an open-source Python 3.6+ package for strong gravitational lensing, with core features including fully automated strong lens modeling of galaxies and galaxy clusters, support for direct imaging and interferometer datasets and comprehensive tools for simulating samples of strong lenses. Accompanying PyAutoLens is the autolens workspace (see https://github.com/Jammy2211/autolens_workspace). Readers can try PyAutoLens right now by going to the introduction Jupyter notebook on Binder (see https://mybinder.org/v2/gh/Jammy2211/autolens_workspace/master) or checkout the readthedocs (see https://pyautolens.readthedocs.io/en/latest/) for a complete overview of PyAutoLens's features."
+
+
 ### 3日 周四
 * [Taking a Long Look: A Two-Decade Reverberation Mapping Study of High-Luminosity Quasars](https://arxiv.org/abs/2106.00691) ([pdf](https://arxiv.org/pdf/2106.00691.pdf)): “Until recently the sample of objects with RM data was limited to low-luminosity AGNs (Lopt≲1046 ergs s−1) and low redshifts (z≲0.5). Here we present results from a reverberation-mapping project of some of the most luminous and highest redshift quasars that have been mapped to date. The study is based on almost twenty years of photometric monitoring of 11 quasars, six of which were monitored spectrophotometrically for 13 years”.
 
