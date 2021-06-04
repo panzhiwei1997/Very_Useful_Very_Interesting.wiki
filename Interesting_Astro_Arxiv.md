@@ -114,10 +114,7 @@
 
 * [The RapidXMM Upper Limit Server: X-ray aperture photometry of the XMM-Newton archival observations](https://arxiv.org/abs/2106.01687)([pdf](https://arxiv.org/pdf/2106.01687)): "This paper presents the construction of the RapidXMM database that is available through the XMM-Newton Science Archive and offers access to upper limits and aperture photometry across the field of view of the XMM-Newton Pointed and Slew Survey observations. It enables the fast retrieval of X-ray upper limits and photometry products in three energy bands (0.2-2, 2-12, 0.2-12 keV) for large numbers of input sky positions. "
 
-
-
-
-
+* [A Comparative Study of Convolutional Neural Networks for the Detection of Strong Gravitational Lensing](https://arxiv.org/abs/2106.01754)([pdf](https://arxiv.org/pdf/2106.01754)): "we present Machine Learning techniques and apply them to the Gravitational Lens Finding Challenge. The Convolutional Neural Networks (CNNs) presented have been re-implemented within a new modular, and extendable framework, LEXACTUM. The results obtained by CNNs are very competitive with conventional methods (such as visual inspection and arc finders) for detecting gravitational lenses."
 
 ### 3日 周四
 * [Taking a Long Look: A Two-Decade Reverberation Mapping Study of High-Luminosity Quasars](https://arxiv.org/abs/2106.00691) ([pdf](https://arxiv.org/pdf/2106.00691.pdf)): “Until recently the sample of objects with RM data was limited to low-luminosity AGNs (Lopt≲1046 ergs s−1) and low redshifts (z≲0.5). Here we present results from a reverberation-mapping project of some of the most luminous and highest redshift quasars that have been mapped to date. The study is based on almost twenty years of photometric monitoring of 11 quasars, six of which were monitored spectrophotometrically for 13 years”.
