@@ -120,6 +120,8 @@
 
 *[High-redshift Narrow-line Seyfert 1 Galaxies: A Candidate Sample](https://arxiv.org/abs/2106.01772)([pdf](https://arxiv.org/pdf/2106.01772)): A catalog
 
+* [How can gravitational-wave standard sirens and 21 cm intensity mapping jointly provide a precise late-universe cosmological probe?](https://arxiv.org/abs/2106.01859)([pdf](https://arxiv.org/pdf/2106.01859)): "We choose the Taiji observatory and the Einstein Telescope (ET) as the representatives of the GW detection projects and choose the Square Kilometre Array (SKA) phase I mid-frequency array as the representative of the 21 cm IM experiments. We find that the synergy of the GW standard siren observations and the 21 cm IM surveys could break the cosmological parameter degeneracies. The joint Taiji+ET+SKA data give a result better than the results of Planck 2018 TT,TE,EE+lowE+lensing+SNe+BAO."
+
 ### 3日 周四
 * [Taking a Long Look: A Two-Decade Reverberation Mapping Study of High-Luminosity Quasars](https://arxiv.org/abs/2106.00691) ([pdf](https://arxiv.org/pdf/2106.00691.pdf)): “Until recently the sample of objects with RM data was limited to low-luminosity AGNs (Lopt≲1046 ergs s−1) and low redshifts (z≲0.5). Here we present results from a reverberation-mapping project of some of the most luminous and highest redshift quasars that have been mapped to date. The study is based on almost twenty years of photometric monitoring of 11 quasars, six of which were monitored spectrophotometrically for 13 years”.
 
