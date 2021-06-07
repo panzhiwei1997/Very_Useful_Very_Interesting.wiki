@@ -3,60 +3,36 @@
 
 
 
-
-
 # 目录
 - [2021年](#2021年)
   - [6月](#6月)
-    - [7日 周一](#7日-周一)
+    - [8日 周二](#8日-周二)&emsp;&emsp;        [7日 周一](#7日-周一)
     - [4日 (周五)](#4日-周五)&emsp;&emsp;      [3日 (周四)](#3日-周四)&emsp;&emsp;    [2日 (周三)](#2日-周三)&emsp;&emsp;   [1日 (周二)](#1日-周二)
-
   - [5月](#5月)
     - [31日 周一](#31日-周一)&emsp;&emsp;      [28日 周五](#28日-周五)&emsp;&emsp;    [27日 周四](#27日-周四)&emsp;&emsp;   [26日 周三](#26日-周三)
     - [25日 周二](#25日-周二)&emsp;&emsp;      [24日 周一](#24日-周一)&emsp;&emsp;    [21日 周五](#21日-周五)&emsp;&emsp;   [20日 周四](#20日-周四)
     - [19日 周三](#19日-周三)&emsp;&emsp;      [17日 周一](#17日-周一)&emsp;&emsp;    [14日 周五](#14日-周五)&emsp;&emsp;   [12日 周三](#12日-周三)
     - [11日 周二](#11日-周二)&emsp;&emsp;      [10日 周一](#10日-周一)&emsp;&emsp;    [7日 周五](#7日-周五)&emsp;&emsp;     [3日 周一](#3日-周一)
-
   - [4月](#4月)
     - [30日 周五](#30日-周五)&emsp;&emsp;      [27日 周二](#27日-周二)&emsp;&emsp;    
     - [26日 周一](#26日-周一)&emsp;&emsp;      [23日 周五](#23日-周五)&emsp;&emsp;    [22日 周四](#22日-周四)&emsp;&emsp;   [21日 周三](#21日-周三) 
     - [19日 周一](#19日-周一)&emsp;&emsp;      [16日 周五](#16日-周五)&emsp;&emsp;    [15日 周四](#15日-周四)&emsp;&emsp;   [13日 周二](#13日-周二)   
     - [7日 周三](#7日-周三)&emsp;&emsp;        [6日 周二](#6日-周二)&emsp;&emsp;      [2日 周五](#2日-周五)&emsp;&emsp;     [1日 周四](#1日-周四)
-
   - [3月](#3月)
     - [29日 周一](#29日-周一)&emsp;&emsp;   [26日 周五](#26日-周五)&emsp;&emsp;   [24日 周三](#24日-周三)
     - [23日 周二](#23日-周二)&emsp;&emsp;   [22日 周一](#22日-周一)&emsp;&emsp;   [19日 周五](#19日-周五)&emsp;&emsp;   [18日 周四](#18日-周四)
     - [17日 周三](#17日-周三)&emsp;&emsp;   [16日 周二](#16日-周二)&emsp;&emsp;   [15日 周一](#15日-周一)&emsp;&emsp;   [11日 周四](#11日-周四)
     - [10日 周三](#10日-周三)&emsp;&emsp;   [9日 周二](#9日-周二)&emsp;&emsp;     [8日 周一](#8日-周一)&emsp;&emsp;     [5日 周五](#5日-周五)
     - [4日 周四](#4日-周四)&emsp;&emsp;     [3日 周三](#3日-周三)&emsp;&emsp;     [2日 周二](#2日-周二)&emsp;&emsp;     [1日 周一](#1日-周一)
-
   - [2月](#2月)
-    - [26日 周五](#26日-周五-1)
-    - [24日 周三](#24日-周三-1)
-    - [22日 周一](#22日-周一-1)
-    - [19日 周五](#19日-周五-1)
-    - [18日 周四](#18日-周四-1)
-    - [17日 周三](#17日-周三-1)
-    - [16日 周二](#16日-周二-1)
-    - [10日 周三](#10日-周三-1)
-    - [5日 周五](#5日-周五-1)
-    - [3日 周三](#3日-周三-1)
-    - [1日 周一](#1日-周一-1)
+    - [26日 周五](#26日-周五-1)&emsp;&emsp;   [24日 周三](#24日-周三-1)&emsp;&emsp;   [22日 周一](#22日-周一-1)
+    - [19日 周五](#19日-周五-1)&emsp;&emsp;   [18日 周四](#18日-周四-1)&emsp;&emsp;   [17日 周三](#17日-周三-1)&emsp;&emsp;  [16日 周二](#16日-周二-1)
+    - [10日 周三](#10日-周三-1)&emsp;&emsp;   [5日 周五](#5日-周五-1)&emsp;&emsp;     [3日 周三](#3日-周三-1)&emsp;&emsp;    [1日 周一](#1日-周一-1)
   - [1月](#1月)
-    - [29日 周五](#29日-周五)
-    - [27日 周三](#27日-周三)
-    - [26日 周二](#26日-周二)
-    - [19日 周二](#19日-周二)
-    - [18日 周一](#18日-周一)
-    - [15日 周五](#15日-周五)
-    - [14日 周四](#14日-周四)
-    - [13日 周三](#13日-周三)
-    - [12日 周二](#12日-周二)
-    - [11日 周一](#11日-周一)
-    - [8日 周五](#8日-周五)
-    - [7日 周四](#7日-周四)
-    - [6日 周三](#6日-周三)
-    - [5日 周二](#5日-周二)
+    - [29日 周五](#29日-周五)&emsp;&emsp;   [27日 周三](#27日-周三)
+    - [26日 周二](#26日-周二)&emsp;&emsp;   [19日 周二](#19日-周二)&emsp;&emsp;    [18日 周一](#18日-周一)&emsp;&emsp;    [15日 周五](#15日-周五)
+    - [14日 周四](#14日-周四)&emsp;&emsp;   [13日 周三](#13日-周三)&emsp;&emsp;    [12日 周二](#12日-周二)&emsp;&emsp;    [11日 周一](#11日-周一)
+    - [8日 周五](#8日-周五)&emsp;&emsp;     [7日 周四](#7日-周四)&emsp;&emsp;      [6日 周三](#6日-周三)&emsp;&emsp;      [5日 周二](#5日-周二)
 
 
 
@@ -64,28 +40,21 @@
 
 # 2021年
 ## 6月
+### 8日 周二
+* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
 ### 7日 周一
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
 ### 4日 周五
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
-
 * [High-redshift Narrow-line Seyfert 1 Galaxies: A Candidate Sample](https://arxiv.org/abs/2106.01772)([pdf](https://arxiv.org/pdf/2106.01772)): A catalog
-
 * [The Impact of the CMB on the Evolution of high-z Blazars](https://arxiv.org/abs/2106.01953)([pdf](https://arxiv.org/pdf/2106.01953)):"Different works have recently found an increase of the average X-ray-to-radio luminosity ratio with redshift in the blazar population. We evaluate here whether the inverse Compton interaction between the relativistic electrons within the jet and the photons of the Cosmic Microwave Background (IC/CMB) can explain this trend. We find that this model can satisfactorily explain both the observed trend of the X-ray-to-radio luminosity ratios with redshift and the different cosmological evolutions derived from the radio and X-ray band."
-
 * [PyAutoLens: Open-Source Strong Gravitational Lensing](https://arxiv.org/abs/2106.01384)[(pdf)(https://arxiv.org/pdf/2106.01384)]: "PyAutoLens is an open-source Python 3.6+ package for strong gravitational lensing, with core features including fully automated strong lens modeling of galaxies and galaxy clusters, support for direct imaging and interferometer datasets and comprehensive tools for simulating samples of strong lenses. Accompanying PyAutoLens is the autolens workspace (see https://github.com/Jammy2211/autolens_workspace). Readers can try PyAutoLens right now by going to the introduction Jupyter notebook on Binder (see https://mybinder.org/v2/gh/Jammy2211/autolens_workspace/master) or checkout the readthedocs (see https://pyautolens.readthedocs.io/en/latest/) for a complete overview of PyAutoLens's features."
-
 * [Morphological classification of galaxies with deep learning: comparing 3-way and 4-way CNNs](https://arxiv.org/abs/2106.01571)([pdf](https://arxiv.org/pdf/2106.01571)): "We train and test several convolutional neural network architectures to classify the morphologies of galaxies in both a 3-class (elliptical, lenticular, spiral) and 4-class (+irregular/miscellaneous) schema with a dataset of 14034 visually-classified SDSS images. We further combine our binary CNN classifiers to perform a hierarchical classification of samples, obtaining comparable accuracies (81%) to the direct 3-class CNN, but considerably worse accuracies in the 4-way case (65%). As an additional verification, we apply our networks to a small sample of Galaxy Zoo images, obtaining accuracies of 92%, 82% and 77% for the binary, 3-way and 4-way classifications respectively."
-
 * [The RapidXMM Upper Limit Server: X-ray aperture photometry of the XMM-Newton archival observations](https://arxiv.org/abs/2106.01687)([pdf](https://arxiv.org/pdf/2106.01687)): "This paper presents the construction of the RapidXMM database that is available through the XMM-Newton Science Archive and offers access to upper limits and aperture photometry across the field of view of the XMM-Newton Pointed and Slew Survey observations. It enables the fast retrieval of X-ray upper limits and photometry products in three energy bands (0.2-2, 2-12, 0.2-12 keV) for large numbers of input sky positions. "
-
 * [A Comparative Study of Convolutional Neural Networks for the Detection of Strong Gravitational Lensing](https://arxiv.org/abs/2106.01754)([pdf](https://arxiv.org/pdf/2106.01754)): "we present Machine Learning techniques and apply them to the Gravitational Lens Finding Challenge. The Convolutional Neural Networks (CNNs) presented have been re-implemented within a new modular, and extendable framework, LEXACTUM. The results obtained by CNNs are very competitive with conventional methods (such as visual inspection and arc finders) for detecting gravitational lenses."
-
 * [Constraining cosmological parameters from strong lensing with DECIGO and B-DECIGO sources](https://arxiv.org/abs/2106.01765)([pdf](https://arxiv.org/pdf/2106.01765)): "Although the lensing effect of gravitational waves has not been observed by LIGO/Virgo, it is expected that there can be a few to a few hundreds lensed events to be detected by the future Japanese space-borne interferometers DECIGO and B-DECIGO, if they are running for 4 years. Given the predicted lensed gravitational wave events, one can estimate the constraints on the cosmological parameters via the lensing statistics and the time delay methods."
-
 * [How can gravitational-wave standard sirens and 21 cm intensity mapping jointly provide a precise late-universe cosmological probe?](https://arxiv.org/abs/2106.01859)([pdf](https://arxiv.org/pdf/2106.01859)): "We choose the Taiji observatory and the Einstein Telescope (ET) as the representatives of the GW detection projects and choose the Square Kilometre Array (SKA) phase I mid-frequency array as the representative of the 21 cm IM experiments. We find that the synergy of the GW standard siren observations and the 21 cm IM surveys could break the cosmological parameter degeneracies. The joint Taiji+ET+SKA data give a result better than the results of Planck 2018 TT,TE,EE+lowE+lensing+SNe+BAO."
-
 * [Low Frequency Two Meter Sky Survey Radial Artifacts Identified as BL Quasars](https://arxiv.org/abs/2106.01919)([pdf](https://arxiv.org/pdf/2106.01919)): "During an analysis of 1500 images of AGNs, we identified 10 radio sources with radial spokes emitted from an unknown source. According to LOFAR, the radial spokes are artifacts due to calibration errors with no origin. But our interpretation is that the radial spokes characterized as artifacts by LOFAR were produced by the emission of Type 1 BL quasars in the line of sight of the radio telescope."
 
 ### 3日 周四
