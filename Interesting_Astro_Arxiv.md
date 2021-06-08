@@ -44,7 +44,7 @@
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
 ### 8日 周二
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+* [Fundamental differences in the radio properties of red and blue quasars: kiloparsec-scale structures revealed by e-MERLIN](https://arxiv.org/abs/2106.02646) ([pdf](https://arxiv.org/pdf/2106.02646.pdf)): “Red quasi-stellar objects (QSOs) are a subset of the quasar population with colours consistent with reddening due to intervening dust. Recent work has demonstrated that red QSOs show special radio properties that fundamentally distinguish them from normal blue QSOs, specifically a higher incidence of low-power radio emission...Our results indicate that the primary mechanism that generates the enhanced radio emission in red QSOs is not directly connected with the nuclear engine or accretion disc, but is likely to arise from extended components such as AGN-driven jets or winds.” 
 
 ### 7日 周一
 * [The NewHorizon Simulation -- To Bar Or Not To Bar](https://arxiv.org/abs/2106.02622) ([pdf](https://arxiv.org/pdf/2106.02622.pdf)): "We use the NewHorizon simulation to study the redshift evolution of bar properties and fractions within galaxies in the stellar masses range M⋆=107.25−1011.4 M⊙ over the redshift range z=0.25−1.3. " 但是bar的比例只有0.07-0.01，非常低，与观测不一致。之后需要继续研究为什么NewHorizon的星系没有bar。
