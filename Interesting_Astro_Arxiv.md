@@ -56,6 +56,9 @@
 
 * [Late time acceleration due to generic modification of gravity and Hubble tension](https://arxiv.org/abs/2106.03093)([pdf](https://arxiv.org/pdf/2106.03093.pdf)): 作者用晚期加速来做修改引力的研究。这来自于Einstein框架中暗物质和重子成分的相互作用在Jordan框架不存在（Einstein框架中不存在宇宙存在晚期加速，而Jordan框架下存在），该晚期动力学可以带来明显的晚期宇宙学特征，并对于解决CMB和其他观测的哈勃参数的不一致有重要作用。
 
+* [Dark Matter as a Possible Solution to the Multiple Stellar Populations Problem in Globular Clusters](https://arxiv.org/abs/2106.03398) ([pdf](https://arxiv.org/pdf/2106.03398.pdf)): “the presence of dark matter inside globular clusters can be the reason for the multiple stellar populations.”
+
+
 ### 7日 周一
 * [The NewHorizon Simulation -- To Bar Or Not To Bar](https://arxiv.org/abs/2106.02622) ([pdf](https://arxiv.org/pdf/2106.02622.pdf)): "We use the NewHorizon simulation to study the redshift evolution of bar properties and fractions within galaxies in the stellar masses range M⋆=107.25−1011.4 M⊙ over the redshift range z=0.25−1.3. " 但是bar的比例只有0.07-0.01，非常低，与观测不一致。之后需要继续研究为什么NewHorizon的星系没有bar。
 
