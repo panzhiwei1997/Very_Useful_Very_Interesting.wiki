@@ -46,6 +46,8 @@
 ### 8日 周二
 * [Fundamental differences in the radio properties of red and blue quasars: kiloparsec-scale structures revealed by e-MERLIN](https://arxiv.org/abs/2106.02646) ([pdf](https://arxiv.org/pdf/2106.02646.pdf)): “Red quasi-stellar objects (QSOs) are a subset of the quasar population with colours consistent with reddening due to intervening dust. Recent work has demonstrated that red QSOs show special radio properties that fundamentally distinguish them from normal blue QSOs, specifically a higher incidence of low-power radio emission...Our results indicate that the primary mechanism that generates the enhanced radio emission in red QSOs is not directly connected with the nuclear engine or accretion disc, but is likely to arise from extended components such as AGN-driven jets or winds.” 
 
+* [Improving Physical Cosmology: An Empiricist's Assessment](https://arxiv.org/abs/2106.02672) ([pdf](https://arxiv.org/pdf/2106.02672.pdf)): Review by Peebles.
+
 * [Testing the Kerr black hole hypothesis with GRS 1716-249 by combining the continuum-fitting and the iron-line methods](https://arxiv.org/abs/2106.03086)([pdf](https://arxiv.org/pdf/2106.03086.pdf)): 在测量黑洞自旋时，通常使用连续谱拟合和铁线拟合的方法，作者分析了GRS 1716–249在2016-2017期间的爆发状态的三次NUSTAR观测，用两种方法分析得知它有强的热谱和反射谱。本文不仅对其自旋做出测量，还对其偏离广义相对论的程度做出限制。（两个XSPEC模型（nkbb和relxill_nk)通常用来分别拟合热谱和反射谱，其中relxill_nk也用来检验强引力场下的弱等效原理。这两个模型均可以在简单修改之后用来检验任何黑洞解。）本文的观测源，存在对黑洞质量和距离的独立检验方法，因此可以同时使用连续谱和热谱的拟合。
 
 * [Late time acceleration due to generic modification of gravity and Hubble tension](https://arxiv.org/abs/2106.03093)([pdf](https://arxiv.org/pdf/2106.03093.pdf)): 作者用晚期加速来做修改引力的研究。这来自于Einstein框架中暗物质和重子成分的相互作用在Jordan框架不存在（Einstein框架中不存在宇宙存在晚期加速，而Jordan框架下存在），该晚期动力学可以带来明显的晚期宇宙学特征，并对于解决CMB和其他观测的哈勃参数的不一致有重要作用。
