@@ -53,6 +53,12 @@
 
 * [Simulating time-varying strong lenses](https://arxiv.org/abs/2106.04344)([pdf](https://arxiv.org/pdf/2106.04344)): "We present a self-consistent and versatile forward modelling software package that can produce time series and pixel-level simulations of time-varying strongly lensed systems. The Mock Lenses in Time (MOLET) software package is available at: \url{https://github.com/gvernard/molet}"
 
+* a series of papers about the first CHIME/FRB Fast Radio Burst Catalog:
+* [The First CHIME/FRB Fast Radio Burst Catalog](https://arxiv.org/abs/2106.04352)([pdf](https://arxiv.org/pdf/2106.04352.pdf))
+*[No Evidence for Galactic Latitude Dependence of the Fast Radio Burst Sky Distribution](https://arxiv.org/abs/2106.04353)([pdf](https://arxiv.org/pdf/2106.04353.pdf))
+*[CHIME/FRB Catalog 1 results: statistical cross-correlations with large-scale structure](https://arxiv.org/abs/2106.04354)([pdf](https://arxiv.org/pdf/2106.04354.pdf))
+* [Fast Radio Burst Morphology in the First CHIME/FRB Catalog](https://arxiv.org/abs/2106.04356)([pdf](https://arxiv.org/pdf/2106.04356.pdf))
+
 ### 8日 周二
 * [Fundamental differences in the radio properties of red and blue quasars: kiloparsec-scale structures revealed by e-MERLIN](https://arxiv.org/abs/2106.02646) ([pdf](https://arxiv.org/pdf/2106.02646.pdf)): “Red quasi-stellar objects (QSOs) are a subset of the quasar population with colours consistent with reddening due to intervening dust. Recent work has demonstrated that red QSOs show special radio properties that fundamentally distinguish them from normal blue QSOs, specifically a higher incidence of low-power radio emission...Our results indicate that the primary mechanism that generates the enhanced radio emission in red QSOs is not directly connected with the nuclear engine or accretion disc, but is likely to arise from extended components such as AGN-driven jets or winds.” 
 
