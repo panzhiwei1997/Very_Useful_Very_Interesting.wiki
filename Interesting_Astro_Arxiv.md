@@ -43,6 +43,8 @@
 ### 9日 周三
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
+* [MAHGIC: A Model Adapter for the Halo-Galaxy Inter-Connection](https://arxiv.org/abs/2106.03984)([pdf](https://arxiv.org/pdf/2106.03984.pdf)): "We develop a model to establish the interconnection between galaxies and their dark matter halos. We use Principal Component Analysis (PCA) to reduce the dimensionality of both the mass assembly histories of halos/subhalos and the star formation histories of galaxies, and Gradient Boosted Decision Trees (GBDT) to transform halo/subhalo properties into galaxy properties."
+
 ### 8日 周二
 * [Fundamental differences in the radio properties of red and blue quasars: kiloparsec-scale structures revealed by e-MERLIN](https://arxiv.org/abs/2106.02646) ([pdf](https://arxiv.org/pdf/2106.02646.pdf)): “Red quasi-stellar objects (QSOs) are a subset of the quasar population with colours consistent with reddening due to intervening dust. Recent work has demonstrated that red QSOs show special radio properties that fundamentally distinguish them from normal blue QSOs, specifically a higher incidence of low-power radio emission...Our results indicate that the primary mechanism that generates the enhanced radio emission in red QSOs is not directly connected with the nuclear engine or accretion disc, but is likely to arise from extended components such as AGN-driven jets or winds.” 
 
