@@ -53,10 +53,10 @@
 
 * [Simulating time-varying strong lenses](https://arxiv.org/abs/2106.04344)([pdf](https://arxiv.org/pdf/2106.04344)): "We present a self-consistent and versatile forward modelling software package that can produce time series and pixel-level simulations of time-varying strongly lensed systems. The Mock Lenses in Time (MOLET) software package is available at: \url{https://github.com/gvernard/molet}"
 
-* a series of papers about the first CHIME/FRB Fast Radio Burst Catalog:
+* Below is a series of papers about the first CHIME/FRB Fast Radio Burst Catalog:
 * [The First CHIME/FRB Fast Radio Burst Catalog](https://arxiv.org/abs/2106.04352)([pdf](https://arxiv.org/pdf/2106.04352.pdf))
-*[No Evidence for Galactic Latitude Dependence of the Fast Radio Burst Sky Distribution](https://arxiv.org/abs/2106.04353)([pdf](https://arxiv.org/pdf/2106.04353.pdf))
-*[CHIME/FRB Catalog 1 results: statistical cross-correlations with large-scale structure](https://arxiv.org/abs/2106.04354)([pdf](https://arxiv.org/pdf/2106.04354.pdf))
+* [No Evidence for Galactic Latitude Dependence of the Fast Radio Burst Sky Distribution](https://arxiv.org/abs/2106.04353)([pdf](https://arxiv.org/pdf/2106.04353.pdf))
+* [CHIME/FRB Catalog 1 results: statistical cross-correlations with large-scale structure](https://arxiv.org/abs/2106.04354)([pdf](https://arxiv.org/pdf/2106.04354.pdf))
 * [Fast Radio Burst Morphology in the First CHIME/FRB Catalog](https://arxiv.org/abs/2106.04356)([pdf](https://arxiv.org/pdf/2106.04356.pdf))
 
 ### 8日 周二
