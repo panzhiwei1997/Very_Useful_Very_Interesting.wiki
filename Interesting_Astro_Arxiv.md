@@ -6,7 +6,8 @@
 # 目录
 - [2021年](#2021年)
   - [6月](#6月)
-    - [9日 周三](#9日-周三)&emsp;&emsp;        [8日 周二](#8日-周二)&emsp;&emsp;      [7日 周一](#7日-周一)
+    - [16日 周三](#16日-周三)&emsp;&emsp;      [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一)&emsp;&emsp;   [11日 周五](#11日-周五)
+    - [10日 周四](#10日-周四)&emsp;&emsp;      [9日 周三](#9日-周三)&emsp;&emsp;      [8日 周二](#8日-周二)&emsp;&emsp;     [7日 周一](#7日-周一)
     - [4日 (周五)](#4日-周五)&emsp;&emsp;      [3日 (周四)](#3日-周四)&emsp;&emsp;    [2日 (周三)](#2日-周三)&emsp;&emsp;   [1日 (周二)](#1日-周二)
   - [5月](#5月)
     - [31日 周一](#31日-周一)&emsp;&emsp;      [28日 周五](#28日-周五)&emsp;&emsp;    [27日 周四](#27日-周四)&emsp;&emsp;   [26日 周三](#26日-周三)
@@ -40,23 +41,20 @@
 
 # 2021年
 ## 6月
-### 9日 周三
+### 11日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
+### 10日 周四
+* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 9日 周三
 * [A Simulation Study of Ultra-relativistic Jets -- II. Structures and Dynamics of FR-II Jets](https://arxiv.org/abs/2106.04100)([pdf](https://arxiv.org/pdf/2106.04100)):"We study the structures of ultra-relativistic jets injected into the intracluster medium (ICM) and the associated flow dynamics, through three-dimensional relativistic hydrodynamic (RHD) simulations. With the developed a high-order accurate RHD code, we confirm that the overall FR-II jet morphology is primarily determined by the jet power, and the jet-to-background density and pressure ratios play secondary roles."
-
 * [A feather on the hat: Tracing the giant stellar stream around the Sombrero galaxy](https://arxiv.org/abs/2106.04548)([pdf](https://arxiv.org/pdf/2106.04548.pdf)): "Our wide-field deep images of the M104 outskirts, together with a model of the M104 inner halo and scattered light from stars around the field, allow us to trace for the first time the full path of the stream on both sides of the disk of the galaxy. The formation of the tidal stream can put a constraint on the time when the major merger occurred."
-
 * [Evolution of the galaxy merger fraction in the CLAUDS+HSC-SSP deep fields](https://arxiv.org/abs/2106.04266)([pdf](https://arxiv.org/pdf/2106.04266)):"We estimate the evolution of the galaxy-galaxy merger fraction for M⋆>10^10.5M⊙ galaxies over 0.25<z<1 in the ∼18.6 deg^2 deep CLAUDS+HSC-SSP surveys. We do this by training a Random Forest Classifier to identify merger candidates from a host of parametric morphological features, and then visually follow-up likely merger candidates to reach a high-purity, high-completeness merger sample. This pilot study illustrates the power of very deep ground-based imaging surveys combined with machine learning to detect and study mergers through the presence of faint, low surface brightness merger features out to at least z∼1. "
-
 * [MAHGIC: A Model Adapter for the Halo-Galaxy Inter-Connection](https://arxiv.org/abs/2106.03984)([pdf](https://arxiv.org/pdf/2106.03984.pdf)): "We develop a model to establish the interconnection between galaxies and their dark matter halos. We use Principal Component Analysis (PCA) to reduce the dimensionality of both the mass assembly histories of halos/subhalos and the star formation histories of galaxies, and Gradient Boosted Decision Trees (GBDT) to transform halo/subhalo properties into galaxy properties."
-
 * [Viewing angle observations and effects of evolution with redshift, black hole mass, and Eddington ratio in quasar based cosmology](https://arxiv.org/abs/2106.03877)([pdf](https://arxiv.org/pdf/2106.03877.pdf)): "This study is focused on the observational measurement of the viewing angle of individual quasars by modeling the broadband quasar spectrum ranging from the infra-red (IR) to soft X-ray band. In result, we did not find any significant evolution of viewing angle with redshift, black hole (BH) mass, or Eddington ratio within the 95% confidence interval. We conclude that the use of quasars in cosmology to determine the expansion rate of the universe is therefore justified, and biases are not expected."
-
 * [Simulating time-varying strong lenses](https://arxiv.org/abs/2106.04344)([pdf](https://arxiv.org/pdf/2106.04344)): "We present a self-consistent and versatile forward modelling software package that can produce time series and pixel-level simulations of time-varying strongly lensed systems. The Mock Lenses in Time (MOLET) software package is available at: \url{https://github.com/gvernard/molet}"
-
 * [Cross-Correlation Study between CMB Lensing and Galaxy Surveys](https://arxiv.org/abs/2106.04422)([pdf](https://arxiv.org/pdf/2106.04422.pdf)): "The main focus of this project is to study the cross- correlations between CMB lensing and the galaxy matter density to constrain the galaxy bias (b) and the amplitude scaling parameter (A), to test the validity of ΛCDM model."
-
 * Below is a series of papers about the first CHIME/FRB Fast Radio Burst Catalog:
 * [The First CHIME/FRB Fast Radio Burst Catalog](https://arxiv.org/abs/2106.04352)([pdf](https://arxiv.org/pdf/2106.04352.pdf))
 * [No Evidence for Galactic Latitude Dependence of the Fast Radio Burst Sky Distribution](https://arxiv.org/abs/2106.04353)([pdf](https://arxiv.org/pdf/2106.04353.pdf))
@@ -65,23 +63,14 @@
 
 ### 8日 周二
 * [Fundamental differences in the radio properties of red and blue quasars: kiloparsec-scale structures revealed by e-MERLIN](https://arxiv.org/abs/2106.02646) ([pdf](https://arxiv.org/pdf/2106.02646.pdf)): “Red quasi-stellar objects (QSOs) are a subset of the quasar population with colours consistent with reddening due to intervening dust. Recent work has demonstrated that red QSOs show special radio properties that fundamentally distinguish them from normal blue QSOs, specifically a higher incidence of low-power radio emission...Our results indicate that the primary mechanism that generates the enhanced radio emission in red QSOs is not directly connected with the nuclear engine or accretion disc, but is likely to arise from extended components such as AGN-driven jets or winds.” 
-
 * [Improving Physical Cosmology: An Empiricist's Assessment](https://arxiv.org/abs/2106.02672) ([pdf](https://arxiv.org/pdf/2106.02672.pdf)): Review by Peebles.
-
 * [Long-term and multi-wavelength evolution of a changing-look AGN Mrk 1018](https://arxiv.org/abs/2106.03059)([pdf](https://arxiv.org/pdf/2106.03059.pdf)): "We explore this issue based on the multi-wavelength spectral and flux variations for a changing-look AGN Mrk 1018 with long-term observations in the X-ray, optical/ultraviolet(UV), and radio bands. It is suggested that the change of broad emission lines might be regulated by the evolution of accretion disk (e.g., disappearing of the inner cold disk in the type 1.9 phase)."
-
 * [Testing the Kerr black hole hypothesis with GRS 1716-249 by combining the continuum-fitting and the iron-line methods](https://arxiv.org/abs/2106.03086)([pdf](https://arxiv.org/pdf/2106.03086.pdf)): 在测量黑洞自旋时，通常使用连续谱拟合和铁线拟合的方法，作者分析了GRS 1716–249在2016-2017期间的爆发状态的三次NUSTAR观测，用两种方法分析得知它有强的热谱和反射谱。本文不仅对其自旋做出测量，还对其偏离广义相对论的程度做出限制。（两个XSPEC模型（nkbb和relxill_nk)通常用来分别拟合热谱和反射谱，其中relxill_nk也用来检验强引力场下的弱等效原理。这两个模型均可以在简单修改之后用来检验任何黑洞解。）本文的观测源，存在对黑洞质量和距离的独立检验方法，因此可以同时使用连续谱和热谱的拟合。
-
 * [Database For Studying Edge-on Galaxies](https://arxiv.org/abs/2106.03264)([pdf](https://arxiv.org/pdf/2106.03264)):"The database combines information from previous catalogs on edge-on galaxies and data from current projects; provides access to astrometric and photometric data; carries out interconnection with other databases: https://www.sao.ru/edgeon/ "
-
 * [Understanding matched filters for precision cosmology](https://arxiv.org/abs/2106.03718)([pdf](https://arxiv.org/pdf/2106.03718.pdf)): "Matched filters are routinely used in cosmology in order to detect galaxy clusters from mm observations through their thermal Sunyaev-Zeldovich (tSZ) signature. And the detection SNR or significance, which can be used as a mass proxy in number counts analyses of tSZ-selected cluster samples. We study the statistics of the signal-to-noise with a set Monte Carlo mock observations, finding it to be well-described by a unit-variance Gaussian for signal-to-noise values of 6 and above, and quantify the magnitude of the optimisation bias, for which we give an approximate expression that may be used in practice."
-
 * [Do supernovae indicate an accelerating universe?](https://arxiv.org/abs/2106.03119)([pdf](https://arxiv.org/pdf/2106.03119.pdf)):"The analysis of a larger sample of 740 SNe Ia shows that these are not quite standard candles, and more importantly highlights the ‘corrections’ that are applied to analyse the data in the FLRW framework. The dark energy could be an artefact of analysing data assuming that we are idealised observers in an FLRW universe, when in fact the real universe is inhomogeneous and anisotropic out to distances large enough to impact on cosmological analyses."
-
 * [Cosmic expansion parametrization: Implication for curvature and H0 tension](https://arxiv.org/abs/2106.02963)([pdf](https://arxiv.org/pdf/2106.02963.pdf)): "We propose an analytical parametrization of the comoving distance and Hubble parameter to study the cosmic expansion history beyond the vanilla ΛCDM model. We find that the late time modification of the cosmic expansion can solve the Hubble tension between CMB & SHOES (local distance ladder observation for H0), between CMB+BAO & SHOES and between CMB+SN & SHOES, but can not solve the Hubble tension between CMB+BAO+SN and SHOES. "
-
 * [Late time acceleration due to generic modification of gravity and Hubble tension](https://arxiv.org/abs/2106.03093)([pdf](https://arxiv.org/pdf/2106.03093.pdf)): 作者用晚期加速来做修改引力的研究。这来自于Einstein框架中暗物质和重子成分的相互作用在Jordan框架不存在（Einstein框架中不存在宇宙存在晚期加速，而Jordan框架下存在），该晚期动力学可以带来明显的晚期宇宙学特征，并对于解决CMB和其他观测的哈勃参数的不一致有重要作用。
-
 * [Dark Matter as a Possible Solution to the Multiple Stellar Populations Problem in Globular Clusters](https://arxiv.org/abs/2106.03398) ([pdf](https://arxiv.org/pdf/2106.03398.pdf)): “the presence of dark matter inside globular clusters can be the reason for the multiple stellar populations.”
 
 
