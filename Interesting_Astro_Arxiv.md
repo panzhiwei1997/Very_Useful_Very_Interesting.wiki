@@ -45,7 +45,7 @@
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
 ### 10日 周四
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+* [Detecting and Characterizing Young Quasars II: Four Quasars at z∼6 with Lifetimes <10^4 years](https://arxiv.org/abs/2106.04586) ([pdf](https://arxiv.org/pdf/2106.04586.pdf)): “...we deduce extremely short lifetimes tQ<10^4 yr for four objects in our sample, whereas the remaining quasars are consistent with longer lifetimes of tQ≳10^5 yr. These young objects with small proximity zones represent ≲10% of the quasar population as a whole. We compare our results in detail to other studies on timescales of quasar activity, which point towards an average lifetime of tQ∼10^6 yr for the quasar population. ”
 
 ### 9日 周三
 * [A Simulation Study of Ultra-relativistic Jets -- II. Structures and Dynamics of FR-II Jets](https://arxiv.org/abs/2106.04100)([pdf](https://arxiv.org/pdf/2106.04100)):"We study the structures of ultra-relativistic jets injected into the intracluster medium (ICM) and the associated flow dynamics, through three-dimensional relativistic hydrodynamic (RHD) simulations. With the developed a high-order accurate RHD code, we confirm that the overall FR-II jet morphology is primarily determined by the jet power, and the jet-to-background density and pressure ratios play secondary roles."
