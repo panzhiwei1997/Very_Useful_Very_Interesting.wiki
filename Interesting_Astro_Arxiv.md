@@ -44,6 +44,12 @@
 ### 11日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
+* [Reverberation Mapping of Two Luminous Quasars: the Broad-line Region Structure and Black Hole Mass](https://arxiv.org/abs/2106.05655)([pdf](https://arxiv.org/pdf/2106.05655.pdf)):"We report the results of a multi-year spectroscopic and photometric monitoring campaign of two luminous quasars, PG 0923+201 and PG 1001+291. We detect time lags of variations of the broad Hβ, Hγ, Fe II lines with respect to those of the 5100 A ̊ continuum. PG 0923+201 is a sub-Eddington accretor and PG 1001+291 is a super-Eddington accretor. It is confirmed that in high-luminosity AGN the BLR size depends on both luminosity and Eddington ratio. Black hole mass estimates from single AGN spectra will be over-estimated at high luminosities and redshifts if this effect is not taken into account."
+
+* []()([pdf]())
+* []()([pdf]())
+* []()([pdf]())
+
 ### 10日 周四
 * [Detecting and Characterizing Young Quasars II: Four Quasars at z∼6 with Lifetimes <10^4 years](https://arxiv.org/abs/2106.04586) ([pdf](https://arxiv.org/pdf/2106.04586.pdf)): “...we deduce extremely short lifetimes tQ<10^4 yr for four objects in our sample, whereas the remaining quasars are consistent with longer lifetimes of tQ≳10^5 yr. These young objects with small proximity zones represent ≲10% of the quasar population as a whole. We compare our results in detail to other studies on timescales of quasar activity, which point towards an average lifetime of tQ∼10^6 yr for the quasar population. ”
 * [Anisotropic satellite galaxy quenching modulated by supermassive black hole activity](https://arxiv.org/abs/2106.04587) ([pdf](https://arxiv.org/pdf/2106.04587)): "We find that quiescent satellites are relatively less frequent along the minor axis of their central galaxies. This observation might appear counterintuitive as black hole activity is expected to eject mass and energy preferentially in the direction of the minor axis of the host galaxy...active galactic nuclei-powered outflows clear out the circumgalactic medium, reducing the ram pressure and thus preserving star formation." AGN能保护卫星星系的SF。
