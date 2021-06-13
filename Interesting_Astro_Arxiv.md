@@ -46,7 +46,8 @@
 
 * [Reverberation Mapping of Two Luminous Quasars: the Broad-line Region Structure and Black Hole Mass](https://arxiv.org/abs/2106.05655)([pdf](https://arxiv.org/pdf/2106.05655.pdf)):"We report the results of a multi-year spectroscopic and photometric monitoring campaign of two luminous quasars, PG 0923+201 and PG 1001+291. We detect time lags of variations of the broad Hβ, Hγ, Fe II lines with respect to those of the 5100 A ̊ continuum. PG 0923+201 is a sub-Eddington accretor and PG 1001+291 is a super-Eddington accretor. It is confirmed that in high-luminosity AGN the BLR size depends on both luminosity and Eddington ratio. Black hole mass estimates from single AGN spectra will be over-estimated at high luminosities and redshifts if this effect is not taken into account."
 
-* []()([pdf]())
+* [The Intrinsic Shapes of Low Surface Brightness Galaxies: a Discriminant of LSBG Formation Mechanisms](https://arxiv.org/abs/2106.05288)([pdf](https://arxiv.org/pdf/2106.05288.pdf)): "We use the low surface brightness galaxy (LSBG) samples created from the HSC-SSP, the DES, and the Legacy Survey to infer the intrinsic shape distribution of the LSBG population. The inferred shape distribution is in good agreement with similar inferences made for ultra-diffuse cluster galaxy samples, indicating that environment does not play a key role in determining the intrinsic shape of LSBG. We also find some evidence that LSBGs are more thickened than similarly massive high surface brightness dwarfs. We also find that the observed LSBG intrinsic shapes place considerable constraints on the formation path of such galaxies. "
+
 * []()([pdf]())
 * []()([pdf]())
 
