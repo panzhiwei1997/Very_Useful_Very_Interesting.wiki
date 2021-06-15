@@ -53,6 +53,8 @@
 
 * [Accretion-modified Stars in Accretion Disks of Active Galactic Nuclei. II. Gravitational Wave Bursts and Electromagnetic Counterparts from Merging Stellar Black Hole Binaries](https://arxiv.org/abs/2106.07334)([pdf](https://arxiv.org/pdf/2106.07334.pdf)): 最近LIGO/Virg探测到的恒星级黑洞双星并合产生的引力波信号(尤其是GW190521)表明这个双星系统可能位于AGN中心黑洞的吸积盘上。吸积盘上的致密气体环境可以形成大质量双星的包层，然后其在吸积盘上沿径向迁移时会彼此相互作用，形成恒星级黑洞双星(BBH)。此后，BBH的轨道最初由SMBH的潮汐力矩主导，随后BBH的超爱吸积有效移除了双星的轨道角动量，从而最终并合产生引力波。同时BZ效应将合并后的黑洞的自选能转换为电磁能，形成引力波的电磁辐射。另外，BBH的超爱吸积触发了Bondi爆发和高能外流，从而使它成为GW爆的电磁对应体。该过程中，BBH辐射的GW频率在LIGO的探测范围内。
 
+* [ShapeFit: Extracting the power spectrum shape information in galaxy surveys beyond BAO and RSD](https://arxiv.org/abs/2106.07641)([pdf](https://arxiv.org/pdf/2106.07641.pdf)):在标准（传统）的宇宙学模型限制方法中，来自光谱巡天项目的星系成团测量通常被转化为重子声波振荡（BAO)或者红移空间扭曲（RSD）的测量，然后再用来限制宇宙学。本文用一个新的方法(ShapeFit),省略BAO和RSD，直接拟合功率谱信号，从而得到对宇宙学参数更严格的限制。该方法更不依赖于模型，对其他宇宙学信息的起源有更好的理解，且可以控制观测中的各种不确定性的影响。
+
 * [ALMA Observations of the Sub-kpc Structure of the Host Galaxy of a z = 6.5 Lensed Quasar: A Rotationally-Supported Hyper-Starburst System at the Epoch of Reionization](https://arxiv.org/abs/2106.07429)([pdf](https://arxiv.org/pdf/2106.07429.pdf)):作者用ALMA观测z=6.5的quasar的宿主星系的尘埃连续谱和[CII]辐射。因为前景源的透镜效应，对该宿主星系的观测的分辨率得到提高，达到了~0.15"(~0.8kpc)。另外，该宿主星系的恒星形成率达到了最大可能的值，其恒星形成面密度也接近了宇宙中已知的在任何星系中观测到的最大值。
 
 * [Planetary Systems Around White Dwarfs](https://arxiv.org/abs/2106.06550) ([pdf](https://arxiv.org/pdf/2106.06550.pdf)): Review. "Giant planets, minor planets, and debris discs have all been detected orbiting white dwarfs."
