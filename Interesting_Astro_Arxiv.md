@@ -45,10 +45,11 @@
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
 ### 15日 周二
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+* [The Physical Properties of Luminous z≳8 Galaxies and Implications for the Cosmic Star Formation Rate Density From ~0.35 deg2 of (Pure-)Parallel HST Observations](https://arxiv.org/abs/2106.06544) ([pdf](https://arxiv.org/pdf/2106.06544.pdf)): “Using NIR color cuts and careful photo-z analyses, we find 49 z∼8−12 galaxy candidates over 44 unique sightlines, and derive global galaxy properties such as UV magnitudes and continuum slopes, sizes, and rest-frame optical properties (e.g., SFRs, stellar masses, Av)...Furthermore, we present follow up observations of 4 (Super)BoRG targets with Keck/MOSFIRE”
 
 ### 14日 周一
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+* [Using atomic clocks to detect local dark matter halos](https://arxiv.org/abs/2106.06023) ([pdf](https://arxiv.org/pdf/2106.06023.pdf)): “Bosonic dark matter halos surrounding the Earth can potentially be probed with current
+optical atomic clocks.”
 
 ### 11日 周五
 * [Reverberation Mapping of Two Luminous Quasars: the Broad-line Region Structure and Black Hole Mass](https://arxiv.org/abs/2106.05655)([pdf](https://arxiv.org/pdf/2106.05655.pdf)):"We report the results of a multi-year spectroscopic and photometric monitoring campaign of two luminous quasars, PG 0923+201 and PG 1001+291. We detect time lags of variations of the broad Hβ, Hγ, Fe II lines with respect to those of the 5100 A ̊ continuum. PG 0923+201 is a sub-Eddington accretor and PG 1001+291 is a super-Eddington accretor. It is confirmed that in high-luminosity AGN the BLR size depends on both luminosity and Eddington ratio. Black hole mass estimates from single AGN spectra will be over-estimated at high luminosities and redshifts if this effect is not taken into account."
