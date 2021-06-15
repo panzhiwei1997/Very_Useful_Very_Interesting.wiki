@@ -46,6 +46,9 @@
 
 ### 15日 周二
 * [The Physical Properties of Luminous z≳8 Galaxies and Implications for the Cosmic Star Formation Rate Density From ~0.35 deg2 of (Pure-)Parallel HST Observations](https://arxiv.org/abs/2106.06544) ([pdf](https://arxiv.org/pdf/2106.06544.pdf)): “Using NIR color cuts and careful photo-z analyses, we find 49 z∼8−12 galaxy candidates over 44 unique sightlines, and derive global galaxy properties such as UV magnitudes and continuum slopes, sizes, and rest-frame optical properties (e.g., SFRs, stellar masses, Av)...Furthermore, we present follow up observations of 4 (Super)BoRG targets with Keck/MOSFIRE”
+* [Planetary Systems Around White Dwarfs](https://arxiv.org/abs/2106.06550) ([pdf](https://arxiv.org/pdf/2106.06550.pdf)): Review. "Giant planets, minor planets, and debris discs have all been detected orbiting white dwarfs."
+<img width="600" height="400" src="https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/Astro_Arxiv_image/planet_review.png"/>
+<img width="600" height="400" src="https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/Astro_Arxiv_image/majorplanet.png"/>
 
 ### 14日 周一
 * [Using atomic clocks to detect local dark matter halos](https://arxiv.org/abs/2106.06023) ([pdf](https://arxiv.org/pdf/2106.06023.pdf)): “Bosonic dark matter halos surrounding the Earth can potentially be probed with current
