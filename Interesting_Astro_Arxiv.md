@@ -49,6 +49,8 @@
 
 *[Beyond Mass: Detecting Secondary Halo Properties with Galaxy-Galaxy Lensing](https://arxiv.org/abs/2106.06656)([pdf](https://arxiv.org/pdf/2106.06656.pdf)):本文用Galaxy-Galaxy Lensing的方法来研究halo除了质量之外的其他性质，如mass accretion rate (MAR), concentration, and the half mass scale, 从而研究大尺度结构和暗物质晕的形成。本工作为利用观测数据测量暗物质晕的形成和演化历史提供新的思路。
 
+* [Systematic Perturbations of the Thermodynamic Properties in Cool Cores of HIFLUGCS Galaxy Clusters](https://arxiv.org/abs/2106.07168)([pdf](https://arxiv.org/pdf/2106.07168.pdf)): "We present an ensemble X-ray analysis of systematic perturbations in the central hot gas properties for a sample of 28 nearby strong cool-core systems selected from the HIghest X-ray FLUx Galaxy Cluster Sample (HIFLUGCS) with the Chandra X-ray Observatory. We conclude that gas sloshing induced by infalling substructures plays a major role in producing the characteristic gas perturbations in cool cores. The ubiquitous presence of gas perturbations in cool cores may suggest a significant contribution of gas sloshing to suppressing runaway cooling of the ICM."
+
 * [Planetary Systems Around White Dwarfs](https://arxiv.org/abs/2106.06550) ([pdf](https://arxiv.org/pdf/2106.06550.pdf)): Review. "Giant planets, minor planets, and debris discs have all been detected orbiting white dwarfs."
 <img width="600" height="400" src="https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/Astro_Arxiv_image/planet_review.png"/>
 <img width="600" height="400" src="https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/Astro_Arxiv_image/majorplanet.png"/>
