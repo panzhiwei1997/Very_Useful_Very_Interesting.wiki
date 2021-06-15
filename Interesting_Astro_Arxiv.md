@@ -46,6 +46,9 @@
 
 ### 15日 周二
 * [The Physical Properties of Luminous z≳8 Galaxies and Implications for the Cosmic Star Formation Rate Density From ~0.35 deg2 of (Pure-)Parallel HST Observations](https://arxiv.org/abs/2106.06544) ([pdf](https://arxiv.org/pdf/2106.06544.pdf)): “Using NIR color cuts and careful photo-z analyses, we find 49 z∼8−12 galaxy candidates over 44 unique sightlines, and derive global galaxy properties such as UV magnitudes and continuum slopes, sizes, and rest-frame optical properties (e.g., SFRs, stellar masses, Av)...Furthermore, we present follow up observations of 4 (Super)BoRG targets with Keck/MOSFIRE”
+
+*[Beyond Mass: Detecting Secondary Halo Properties with Galaxy-Galaxy Lensing](https://arxiv.org/abs/2106.06656)([pdf](https://arxiv.org/pdf/2106.06656.pdf)):本文用Galaxy-Galaxy Lensing的方法来研究halo除了质量之外的其他性质，如mass accretion rate (MAR), concentration, and the half mass scale, 从而研究大尺度结构和暗物质晕的形成。本工作为利用观测数据测量暗物质晕的形成和演化历史提供新的思路。
+
 * [Planetary Systems Around White Dwarfs](https://arxiv.org/abs/2106.06550) ([pdf](https://arxiv.org/pdf/2106.06550.pdf)): Review. "Giant planets, minor planets, and debris discs have all been detected orbiting white dwarfs."
 <img width="600" height="400" src="https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/Astro_Arxiv_image/planet_review.png"/>
 <img width="600" height="400" src="https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/Astro_Arxiv_image/majorplanet.png"/>
