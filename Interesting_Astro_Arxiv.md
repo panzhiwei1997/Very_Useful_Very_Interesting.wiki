@@ -48,6 +48,8 @@
 ### 16日 周三
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
+* [Searching for changing-state AGNs in massive datasets -- I: applying deep learning and anomaly detection techniques to find AGNs with anomalous variability behaviours](https://arxiv.org/abs/2106.07660)([pdf](https://arxiv.org/pdf/2106.07660)): 用深度学习算法搜寻“变脸AGN”候选体。
+
 ### 15日 周二
 * [The Physical Properties of Luminous z≳8 Galaxies and Implications for the Cosmic Star Formation Rate Density From ~0.35 deg2 of (Pure-)Parallel HST Observations](https://arxiv.org/abs/2106.06544) ([pdf](https://arxiv.org/pdf/2106.06544.pdf)): “Using NIR color cuts and careful photo-z analyses, we find 49 z∼8−12 galaxy candidates over 44 unique sightlines, and derive global galaxy properties such as UV magnitudes and continuum slopes, sizes, and rest-frame optical properties (e.g., SFRs, stellar masses, Av)...Furthermore, we present follow up observations of 4 (Super)BoRG targets with Keck/MOSFIRE”
 
