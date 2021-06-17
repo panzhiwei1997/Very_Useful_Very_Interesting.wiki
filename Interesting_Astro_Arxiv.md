@@ -42,16 +42,15 @@
 
 # 2021年
 ## 6月
-### 17日 周四
+### 18日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 17日 周四
+* [AT2019 avd: A tidal disruption event with a two-phase evolution](https://arxiv.org/abs/2106.08835) ([pdf](https://arxiv.org/pdf/2106.08835.pdf)): "The recent TDE candidate AT 2019avd has double peaks in its optical light curve, and the X-ray emerges near the second peak. "
 
 ### 16日 周三
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
-
 * [Searching for changing-state AGNs in massive datasets -- I: applying deep learning and anomaly detection techniques to find AGNs with anomalous variability behaviours](https://arxiv.org/abs/2106.07660)([pdf](https://arxiv.org/pdf/2106.07660)): 用深度学习算法搜寻“变脸AGN”候选体。
-
 * [Galaxy Flybys: Evolution of the Bulge, Disk, and Spiral Arms](https://arxiv.org/abs/2106.08284)([pdf](https://arxiv.org/pdf/2106.08284.pdf)): 本文研究星系flybys对星系演化的作用，尤其是minor flybys对bulges, disks, spiral arms的影响。其中非旋转经典盘基本不受星系相互作用的影响，而pseudobulges会被很有效的动力学加热，从而加速盘星系的secular演化。正文中图2,4,5很生动的示意了flybys的影响过程。
-
 * [Dust in the central parsecs of unobscured AGN: more challenges to the torus](https://arxiv.org/abs/2106.07753)([pdf](https://arxiv.org/pdf/2106.07753.pdf)): AGN中pc尺度的尘埃环通常认为是存在AGN的I/II型分类的原因。之前的工作发现在II型AGN中存在几百pc尺度的尘埃纤维状结构，且光深足够来遮挡光学AGN。本文发现该大尺度尘埃纤维结构在I,II型AGN中普遍存在，只是II型AGN中该结构位于遮挡AGN的视线方向且光深很大。
 
 ### 15日 周二
