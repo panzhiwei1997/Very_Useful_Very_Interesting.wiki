@@ -42,8 +42,11 @@
 
 # 2021年
 ## 6月
-### 18日 周五
+### 21日 周一
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 18日 周五
+* [The Nature of Jets in Double-Peaked Emission Line AGN in the KISSR Sample](https://arxiv.org/abs/2106.09304) ([pdf](https://arxiv.org/pdf/2106.09304.pdf)): “For the nine sources, we detect dual parsec-scale cores which could be the signature of binary supermassive black holes, only in the case of KISSR 102 (Kharb et al. 2020). Jet-NLR interaction instead, appears to be the primary reason for the splitting of the emission line peaks in these sources.”
 
 ### 17日 周四
 * [AT2019 avd: A tidal disruption event with a two-phase evolution](https://arxiv.org/abs/2106.08835) ([pdf](https://arxiv.org/pdf/2106.08835.pdf)): "The recent TDE candidate AT 2019avd has double peaks in its optical light curve, and the X-ray emerges near the second peak. "
