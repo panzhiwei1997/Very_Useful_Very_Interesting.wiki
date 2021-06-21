@@ -1,4 +1,4 @@
-# 大家可以在这里分享当天有趣的arxiv文章，并给出一句话介绍（推荐理由或文章结论等），中英皆可，自己的话与文章原话皆可。
+# 大家可以在这里分享当天有趣的arxiv文章，并给出一两句话介绍（推荐理由或文章结论等），中英皆可，自己的话与文章原话皆可。
 格式为: * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
 
@@ -6,6 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [6月](#6月)
+    - [28日 周一](#28日-周一)&emsp;&emsp;      [25日 周五](#25日-周五)&emsp;&emsp;    [24日 周四](#24日-周四)&emsp;&emsp;   [23日 周三](#23日-周三)
     - [22日 周二](#22日-周二)&emsp;&emsp;      [21日 周一](#21日-周一)&emsp;&emsp;    [18日 周五](#18日-周五)&emsp;&emsp;   [17日 周四](#17日-周四)
     - [16日 周三](#16日-周三)&emsp;&emsp;      [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一)&emsp;&emsp;   [11日 周五](#11日-周五)
     - [10日 周四](#10日-周四)&emsp;&emsp;      [9日 周三](#9日-周三)&emsp;&emsp;      [8日 周二](#8日-周二)&emsp;&emsp;     [7日 周一](#7日-周一)
@@ -42,8 +43,11 @@
 
 # 2021年
 ## 6月
-### 21日 周一
+### 22日 周二
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 21日 周一
+* [Strong correlation between FeII/MgII ratio and Eddington ratio of type 1 Active galactic nuclei](https://arxiv.org/abs/2106.09720) ([pdf](https://arxiv.org/pdf/2106.09720.pdf)): “We confirm that the FeII/MgII ratio strongly correlates with Eddington ratio but not with black hole mass, AGN luminosity, or redshift. Our results suggest that the metallicity in the BLR are physically related to the accretion activity of AGNs, but not to the global properties of galaxies (i.e., galaxy mass and luminosity). With regard to the relation between the BLR metallicity and the accretion rate of AGNs, we discuss that metal cooling may play an important role in enhancing the gas inflow into the central region of host galaxies, resulting in the high accretion rate of AGNs.”
 
 ### 18日 周五
 * [The Nature of Jets in Double-Peaked Emission Line AGN in the KISSR Sample](https://arxiv.org/abs/2106.09304) ([pdf](https://arxiv.org/pdf/2106.09304.pdf)): “For the nine sources, we detect dual parsec-scale cores which could be the signature of binary supermassive black holes, only in the case of KISSR 102 (Kharb et al. 2020). Jet-NLR interaction instead, appears to be the primary reason for the splitting of the emission line peaks in these sources.”
