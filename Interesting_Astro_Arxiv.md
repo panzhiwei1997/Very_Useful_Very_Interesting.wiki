@@ -43,10 +43,12 @@
 
 # 2021年
 ## 6月
-### 22日 周二
+### 23日 周三
+* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
 ### 22日 周二
 * [Fast galaxy bars continue to challenge standard cosmology](https://arxiv.org/abs/2106.10304) ([pdf](https://arxiv.org/pdf/2106.10304.pdf)): "bar lengths and pattern speeds...The simulated bar fraction and its trend with stellar mass... differ greatly from observations.These dramatic disagreements cast serious doubt on the efficiency of dynamical friction acting on real-world galactic bars, and therefore also on the actual presence of cold dark matter particles on these scales."
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+* [The role of AGN and its obscuration on the position of the host galaxy relative to Main Sequence](https://arxiv.org/abs/2106.10678) ([pdf](https://arxiv.org/pdf/2106.10678.pdf)): “in less massive galaxies (log[M∗(M⊙)]∼11), AGN enhances the SFR of the host galaxy by ∼50% compared to non AGN systems. A flat relation is observed for the most massive galaxies...are consistent with a scenario in which, in less massive systems, both AGN and star formation (SF) are fed by cold gas, supplied by a merger event. In more massive galaxies, the flat relation could be explained by a different SMBH fuelling mechanism that is decoupled from the star formation of the host galaxy (e.g. hot diffuse gas)...X-ray absorption is not linked with the properties of the galaxy.”
 
 ### 21日 周一
 * [Strong correlation between FeII/MgII ratio and Eddington ratio of type 1 Active galactic nuclei](https://arxiv.org/abs/2106.09720) ([pdf](https://arxiv.org/pdf/2106.09720.pdf)): “We confirm that the FeII/MgII ratio strongly correlates with Eddington ratio but not with black hole mass, AGN luminosity, or redshift. Our results suggest that the metallicity in the BLR are physically related to the accretion activity of AGNs, but not to the global properties of galaxies (i.e., galaxy mass and luminosity). With regard to the relation between the BLR metallicity and the accretion rate of AGNs, we discuss that metal cooling may play an important role in enhancing the gas inflow into the central region of host galaxies, resulting in the high accretion rate of AGNs.”
