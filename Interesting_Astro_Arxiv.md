@@ -44,7 +44,7 @@
 # 2021年
 ## 6月
 ### 23日 周三
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+* [AGB interlopers in YSO catalogues hunted out by NEOWISE](https://arxiv.org/abs/2106.11518) ([pdf](https://arxiv.org/pdf/2106.11518.pdf)): AGB和YSO在颜色和星等上很接近，不好区分。但是YSO的IR光变更随机，AGB周期性更强。这篇文章用光变选出候选体，然后用SiO maser emission证认了AGB。
 
 ### 22日 周二
 * [Fast galaxy bars continue to challenge standard cosmology](https://arxiv.org/abs/2106.10304) ([pdf](https://arxiv.org/pdf/2106.10304.pdf)): "bar lengths and pattern speeds...The simulated bar fraction and its trend with stellar mass... differ greatly from observations.These dramatic disagreements cast serious doubt on the efficiency of dynamical friction acting on real-world galactic bars, and therefore also on the actual presence of cold dark matter particles on these scales."
