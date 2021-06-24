@@ -6,6 +6,8 @@
 # 目录
 - [2021年](#2021年)
   - [6月](#6月)
+    - [30日 周三](#30日-周三)&emsp;&emsp;      [29日 周二](#29日-周二)
+    - [28日 周一](#28日-周一)&emsp;&emsp;      [25日 周五](#25日-周五)&emsp;&emsp;    [24日 周四](#24日-周四)&emsp;&emsp;   [23日 周三](#23日-周三)
     - [28日 周一](#28日-周一)&emsp;&emsp;      [25日 周五](#25日-周五)&emsp;&emsp;    [24日 周四](#24日-周四)&emsp;&emsp;   [23日 周三](#23日-周三)
     - [22日 周二](#22日-周二)&emsp;&emsp;      [21日 周一](#21日-周一)&emsp;&emsp;    [18日 周五](#18日-周五)&emsp;&emsp;   [17日 周四](#17日-周四)
     - [16日 周三](#16日-周三)&emsp;&emsp;      [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一)&emsp;&emsp;   [11日 周五](#11日-周五)
@@ -43,6 +45,12 @@
 
 # 2021年
 ## 6月
+### 25日 周五
+* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 24日 周四
+* [A Triple AGN in the NGC 7733-7734 Merging Group](https://arxiv.org/abs/2106.12441) ([pdf](https://arxiv.org/pdf/2106.12441.pdf)): “The emission line analysis from the central regions of NGC\,7733 and NGC\,7734 show Seyfert and LINER type AGN activity. The galaxy pair NGC\,7733--34 also shows evidence of a third component, which has Seyfert-like emission.”
+
 ### 23日 周三
 * [AGB interlopers in YSO catalogues hunted out by NEOWISE](https://arxiv.org/abs/2106.11518) ([pdf](https://arxiv.org/pdf/2106.11518.pdf)): AGB和YSO在颜色和星等上很接近，不好区分。但是YSO的IR光变更随机，AGB周期性更强。这篇文章用光变选出候选体，然后用SiO maser emission证认了AGB。
 
