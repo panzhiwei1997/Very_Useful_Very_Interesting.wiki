@@ -46,7 +46,7 @@
 # 2021年
 ## 6月
 ### 25日 周五
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+* [The First Data Release of LAMOST Low Resolution Single Epoch Spectra](https://arxiv.org/abs/2106.12715) ([pdf](https://arxiv.org/pdf/2106.12715.pdf)): “LAMOST Data Release 5, covering ∼17,000 deg2 from −10∘ to 80∘ in declination, contains 9 millions co-added low resolution spectra of celestial objects, each spectrum combined from repeat exposure of two to tens of times during Oct 2011 to Jun 2017.”
 
 ### 24日 周四
 * [A Triple AGN in the NGC 7733-7734 Merging Group](https://arxiv.org/abs/2106.12441) ([pdf](https://arxiv.org/pdf/2106.12441.pdf)): “The emission line analysis from the central regions of NGC\,7733 and NGC\,7734 show Seyfert and LINER type AGN activity. The galaxy pair NGC\,7733--34 also shows evidence of a third component, which has Seyfert-like emission.”
