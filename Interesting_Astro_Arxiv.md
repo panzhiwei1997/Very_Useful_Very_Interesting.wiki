@@ -45,6 +45,11 @@
 
 # 2021年
 ## 6月
+### 29日 周二
+
+### 28日 周一
+* [Subaru High-z Exploration of Low-Luminosity Quasars (SHELLQs). XIV. A Candidate Type-II Quasar at z=6.1292](https://arxiv.org/abs/2106.13807) ([pdf](https://arxiv.org/pdf/2106.13807.pdf)): 如题
+
 ### 25日 周五
 * [The First Data Release of LAMOST Low Resolution Single Epoch Spectra](https://arxiv.org/abs/2106.12715) ([pdf](https://arxiv.org/pdf/2106.12715.pdf)): “LAMOST Data Release 5, covering ∼17,000 deg2 from −10∘ to 80∘ in declination, contains 9 millions co-added low resolution spectra of celestial objects, each spectrum combined from repeat exposure of two to tens of times during Oct 2011 to Jun 2017.”
 * [The Probabilistic Random Forest applied to the selection of quasar candidates in the QUBRICS Survey](https://arxiv.org/abs/2106.12990) ([pdf](https://arxiv.org/pdf/2106.12990.pdf)): “We estimate for our proposed algorithm a completeness of ∼84% and a purity of ∼78% on the test datasets. Preliminary spectroscopic campaigns allowed us to observe 41 candidates, of which 29 turned out to be z>2.5 QSOs.”
