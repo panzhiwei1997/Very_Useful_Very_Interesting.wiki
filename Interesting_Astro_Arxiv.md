@@ -45,7 +45,11 @@
 
 # 2021年
 ## 6月
+### 30日 周三
+* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
 ### 29日 周二
+* 今日有一系列eROSITA文章。
 
 ### 28日 周一
 * [Subaru High-z Exploration of Low-Luminosity Quasars (SHELLQs). XIV. A Candidate Type-II Quasar at z=6.1292](https://arxiv.org/abs/2106.13807) ([pdf](https://arxiv.org/pdf/2106.13807.pdf)): 如题
