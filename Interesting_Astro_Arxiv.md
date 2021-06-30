@@ -56,6 +56,7 @@
 ## 6月
 ### 30日 周三
 * [Observation of gravitational waves from two neutron star-black hole coalescences](https://arxiv.org/abs/2106.15163) ([pdf](https://arxiv.org/pdf/2106.15163.pdf)): “We report the observation of gravitational waves from two compact binary coalescences in LIGO's and Virgo's third observing run with properties consistent with neutron star-black hole (NSBH) binaries...the source of GW200105 has component masses 8.9+1.2−1.5M⊙ and 1.9+0.3−0.2M⊙, whereas the source of GW200115 has component masses 5.7+1.8−2.1M⊙ and 1.5+0.7−0.3M⊙ (all measurements quoted at the 90% credible level).”
+* [A Dyson Sphere around a black hole](https://arxiv.org/abs/2106.15181) ([pdf](https://arxiv.org/pdf/2106.15181.pdf)): "A Dyson Sphere, a spherical structure that surrounds a star and transports its radiative energy outward as an energy source for an advanced civilisation, is one of the main targets of SETI...our results show that the Dyson Sphere around a stellar-mass black hole in the Milky Way (10kpc away from us) is detectable in the ultraviolet(10−400nm), optical(400−760nm), near-infrared(760nm−5μm), and mid-infrared(5−40μm) wavelengths"
 
 ### 29日 周二
 * 今日有一系列eROSITA文章。
