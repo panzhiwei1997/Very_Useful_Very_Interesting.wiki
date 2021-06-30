@@ -47,12 +47,15 @@
 
 # 2021年
 ## 7月
+### 2日 周五
+* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
 ### 1日 周四
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
 ## 6月
 ### 30日 周三
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+* [Observation of gravitational waves from two neutron star-black hole coalescences](https://arxiv.org/abs/2106.15163) ([pdf](https://arxiv.org/pdf/2106.15163.pdf)): “We report the observation of gravitational waves from two compact binary coalescences in LIGO's and Virgo's third observing run with properties consistent with neutron star-black hole (NSBH) binaries...the source of GW200105 has component masses 8.9+1.2−1.5M⊙ and 1.9+0.3−0.2M⊙, whereas the source of GW200115 has component masses 5.7+1.8−2.1M⊙ and 1.5+0.7−0.3M⊙ (all measurements quoted at the 90% credible level).”
 
 ### 29日 周二
 * 今日有一系列eROSITA文章。
