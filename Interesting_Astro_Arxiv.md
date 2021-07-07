@@ -47,12 +47,11 @@
 
 # 2021年
 ## 7月
+### 8日 周四
+* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
 ### 7日 周三
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
-
-### 6日 周二
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
-
+* [Inclusive Astronomy in Peru: Contribution of Astronomy Teaching for Visually Impaired People](https://arxiv.org/abs/2107.02781) ([pdf](https://arxiv.org/pdf/2107.02781.pdf)): “visiting various institutions and benefiting more than 160 participants with blindness and low vision, identifying in them a lot of interest, which shows the enormous potential presented by these 3D tactile materials”
 
 ## 6月
 ### 30日 周三
