@@ -47,8 +47,11 @@
 
 # 2021年
 ## 7月
-### 8日 周四
+### 9日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 8日 周四
+* [The most luminous blue quasars at 3.0<z<3.3. II. CIV/X-ray emission and accretion disc physics](https://arxiv.org/abs/2107.02806) ([pdf](https://arxiv.org/pdf/2107.02806.pdf)): “ We find a correlation between the hard X-ray flux and the integrated CIV flux for X-ray normal quasars, whilst X-ray weak quasars deviate from the main trend by more than 0.5 dex. We argue that X-ray weakness might be interpreted in a starved X-ray corona picture associated with an ongoing disc-wind phase. If the wind is ejected in the vicinity of the black hole, the extreme-UV radiation that reaches the corona will be depleted, depriving the corona of seeds photons and generating an X-ray weak quasar.”
 
 ### 7日 周三
 * [Inclusive Astronomy in Peru: Contribution of Astronomy Teaching for Visually Impaired People](https://arxiv.org/abs/2107.02781) ([pdf](https://arxiv.org/pdf/2107.02781.pdf)): “visiting various institutions and benefiting more than 160 participants with blindness and low vision, identifying in them a lot of interest, which shows the enormous potential presented by these 3D tactile materials”
