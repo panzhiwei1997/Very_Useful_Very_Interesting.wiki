@@ -5,7 +5,8 @@
 
 # 目录
 - [2021年](#2021年)
-  - [7月](#7月)   
+  - [7月](#7月)  
+    - [14日 周三](#14日-周三)&emsp;&emsp;      [13日 周二](#13日-周二)&emsp;&emsp;    [12日 周一](#12日-周一)&emsp;&emsp;   [9日 周五](#9日-周五) 
     - [8日 周四](#8日-周四)&emsp;&emsp;        [7日 周三](#7日-周三)&emsp;&emsp;      [6日 周二](#6日-周二)&emsp;&emsp;     [5日 周一](#5日-周一)
   - [6月](#6月)
     - [30日 周三](#30日-周三)&emsp;&emsp;      [29日 周二](#29日-周二)
@@ -47,8 +48,11 @@
 
 # 2021年
 ## 7月
-### 9日 周五
+### 12日 周一
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 9日 周五
+* [A New Challenge for Dark Matter Models](https://arxiv.org/abs/2107.03478) ([pdf](https://arxiv.org/pdf/2107.03478.pdf)): "Here we present a new challenge for CDM by showing that some of Milky Way's satellites are too dense, requiring the formation masses and redshifts of halos in CDM not compatible with being a satellite...This problem, unlike other issues facing CDM, has no solution in the baryonic sector and none of the current alternatives of dark matter can account for it. "
 
 ### 8日 周四
 * [The most luminous blue quasars at 3.0<z<3.3. II. CIV/X-ray emission and accretion disc physics](https://arxiv.org/abs/2107.02806) ([pdf](https://arxiv.org/pdf/2107.02806.pdf)): “ We find a correlation between the hard X-ray flux and the integrated CIV flux for X-ray normal quasars, whilst X-ray weak quasars deviate from the main trend by more than 0.5 dex. We argue that X-ray weakness might be interpreted in a starved X-ray corona picture associated with an ongoing disc-wind phase. If the wind is ejected in the vicinity of the black hole, the extreme-UV radiation that reaches the corona will be depleted, depriving the corona of seeds photons and generating an X-ray weak quasar.”
