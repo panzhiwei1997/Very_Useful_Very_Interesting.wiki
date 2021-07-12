@@ -48,8 +48,12 @@
 
 # 2021年
 ## 7月
-### 12日 周一
+### 13日 周二
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 12日 周一
+* [On The Origin And Evolution Of The Intra-Cluster Light: A Brief Review Of The Most Recent Developments
+](https://arxiv.org/abs/2107.04180) ([pdf](https://arxiv.org/pdf/2107.04180.pdf)): Review. "Not all the light in galaxy groups and clusters comes from stars that are bound to galaxies. A significant fraction of it constitutes the so-called intracluster or diffuse light (ICL), a low surface brightness component of groups/clusters generally believed to be the envelop of the brightest cluster galaxies and intermediate/massive satellites."
 
 ### 9日 周五
 * [A New Challenge for Dark Matter Models](https://arxiv.org/abs/2107.03478) ([pdf](https://arxiv.org/pdf/2107.03478.pdf)): "Here we present a new challenge for CDM by showing that some of Milky Way's satellites are too dense, requiring the formation masses and redshifts of halos in CDM not compatible with being a satellite...This problem, unlike other issues facing CDM, has no solution in the baryonic sector and none of the current alternatives of dark matter can account for it. "
