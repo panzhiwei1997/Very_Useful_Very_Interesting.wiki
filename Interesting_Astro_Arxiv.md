@@ -52,7 +52,7 @@
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
 ### 14日 周三
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+* [AGN Selection Methods Have Profound Impacts on the Distributions of Host Galaxy Properties](https://arxiv.org/abs/2107.05640) ([pdf](https://arxiv.org/pdf/2107.05640.pdf)): “We present a comparative study of X-ray and IR selected AGNs at z≈2 to highlight the importance of the AGN selection effects on the distributions of star formation (SF) and morphological properties of the host galaxies...The additional evidence that no clear correlation is observed between SF and AGN bolometric luminosity, regardless of the selection, calls into question the notion that AGNs are the direct cause of quenching in z≈2 massive galaxies.”
 
 ### 12日 周一
 * [On The Origin And Evolution Of The Intra-Cluster Light: A Brief Review Of The Most Recent Developments
