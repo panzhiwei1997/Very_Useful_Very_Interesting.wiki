@@ -53,6 +53,7 @@
 
 ### 14日 周三
 * [AGN Selection Methods Have Profound Impacts on the Distributions of Host Galaxy Properties](https://arxiv.org/abs/2107.05640) ([pdf](https://arxiv.org/pdf/2107.05640.pdf)): “We present a comparative study of X-ray and IR selected AGNs at z≈2 to highlight the importance of the AGN selection effects on the distributions of star formation (SF) and morphological properties of the host galaxies...The additional evidence that no clear correlation is observed between SF and AGN bolometric luminosity, regardless of the selection, calls into question the notion that AGNs are the direct cause of quenching in z≈2 massive galaxies.”
+* [Microlensing of the broad emission lines in 27 gravitationally lensed quasars. Broad line region structure and kinematics](https://arxiv.org/abs/2107.06227) ([pdf](https://arxiv.org/pdf/2107.06227.pdf)): quasar的宽线区可能被透镜星系的横星微引力透镜放大。MgII没怎么被放大，CIV的透镜效应很强。此外， CIV的红蓝两翼放大效应不对称。“This observation indicates that the BLR is, in general, not spherically symmetric and supports the existence of two regions in the BLR, one insensitive to microlensing and another that only shows up when it is magnified by microlensing.”
 
 ### 12日 周一
 * [On The Origin And Evolution Of The Intra-Cluster Light: A Brief Review Of The Most Recent Developments
