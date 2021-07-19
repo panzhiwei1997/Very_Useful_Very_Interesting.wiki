@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [7月](#7月) 
-    - [20日 周二](#20日-周二)&emsp;&emsp;      [19日 周一](#19日-周一)&emsp;&emsp;    [16日 周五](#16日-周五)&emsp;&emsp;   [14日 周三](#14日-周三)
+    - [21日 周三](#21日-周三)&emsp;&emsp;      [20日 周二](#20日-周二)&emsp;&emsp;    [19日 周一](#19日-周一)&emsp;&emsp;   [14日 周三](#14日-周三)
     - [12日 周一](#12日-周一)&emsp;&emsp;      [9日 周五](#9日-周五)&emsp;&emsp;      [8日 周四](#8日-周四)&emsp;&emsp;     [7日 周三](#7日-周三)
   - [6月](#6月)
     - [30日 周三](#30日-周三)&emsp;&emsp;      [29日 周二](#29日-周二)
@@ -48,8 +48,11 @@
 
 # 2021年
 ## 7月
-### 16日 周五
+### 20日 周二
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 19日 周一
+* [Past, Present and Future Stars that can see Earth as a Transiting Exoplanet](https://arxiv.org/abs/2107.07936) ([pdf](https://arxiv.org/pdf/2107.07936.pdf)): （Nature）2000左右的太阳附近的恒星能在五千年之内或者五千年之后观测到地球凌日，其中有7个是我们观测到有行星系统的。有一个行星29年之后将能观测到地球凌日。
 
 ### 14日 周三
 * [AGN Selection Methods Have Profound Impacts on the Distributions of Host Galaxy Properties](https://arxiv.org/abs/2107.05640) ([pdf](https://arxiv.org/pdf/2107.05640.pdf)): “We present a comparative study of X-ray and IR selected AGNs at z≈2 to highlight the importance of the AGN selection effects on the distributions of star formation (SF) and morphological properties of the host galaxies...The additional evidence that no clear correlation is observed between SF and AGN bolometric luminosity, regardless of the selection, calls into question the notion that AGNs are the direct cause of quenching in z≈2 massive galaxies.”
