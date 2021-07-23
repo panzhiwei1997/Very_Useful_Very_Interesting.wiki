@@ -6,6 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [7月](#7月) 
+    - [23日 周五](#23日-周五)
     - [22日 周四](#22日-周四)&emsp;&emsp;      [20日 周二](#20日-周二)&emsp;&emsp;    [19日 周一](#19日-周一)&emsp;&emsp;   [14日 周三](#14日-周三)
     - [12日 周一](#12日-周一)&emsp;&emsp;      [9日 周五](#9日-周五)&emsp;&emsp;      [8日 周四](#8日-周四)&emsp;&emsp;     [7日 周三](#7日-周三)
   - [6月](#6月)
@@ -48,8 +49,11 @@
 
 # 2021年
 ## 7月
-### 23日 周五
+### 26日 周一
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 23日 周五
+* [The H0 Olympics: A fair ranking of proposed models](https://arxiv.org/abs/2107.10291) ([pdf](https://arxiv.org/pdf/2107.10291.pdf)): Review.
 
 ### 22日 周四
 * [Fast radio bursts at the dawn of the 2020s](https://arxiv.org/abs/2107.10113) ([pdf](https://arxiv.org/pdf/2107.10113.pdf)): Review.
