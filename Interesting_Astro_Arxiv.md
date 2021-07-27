@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [7月](#7月) 
-    - [23日 周五](#23日-周五)
+    - [27日 周二](#27日-周二)&emsp;&emsp;      [23日 周五](#23日-周五)
     - [22日 周四](#22日-周四)&emsp;&emsp;      [20日 周二](#20日-周二)&emsp;&emsp;    [19日 周一](#19日-周一)&emsp;&emsp;   [14日 周三](#14日-周三)
     - [12日 周一](#12日-周一)&emsp;&emsp;      [9日 周五](#9日-周五)&emsp;&emsp;      [8日 周四](#8日-周四)&emsp;&emsp;     [7日 周三](#7日-周三)
   - [6月](#6月)
@@ -49,8 +49,12 @@
 
 # 2021年
 ## 7月
-### 27日 周二
+### 28日 周三
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 27日 周二
+* [The effect of the morphological quenching mechanism on star formation activity at 0.5 < z < 1.5 in 3D-HST/CANDELS](https://arxiv.org/abs/2107.11984) ([pdf](https://arxiv.org/pdf/2107.11984.pdf)): “Compared to the LTD galaxies, it is found that the ETD galaxies possess higher concentration index and lower specific star formation rate, whereas the environments surrounding them are not different. This may suggest that the morphological quenching may dominate the star formation activity of massive GV galaxies rather than the environmental quenching.”
+* [DBSP_DRP: A Python package for automated spectroscopic data reduction of DBSP data](https://arxiv.org/abs/2107.12339) ([pdf](https://arxiv.org/pdf/2107.12339.pdf)): “DBSP_DRP is a python package that provides fully automated data reduction of data taken by the Double Spectrograph (DBSP) at the 200-inch Hale Telescope at Palomar Observatory.”
 
 ### 23日 周五
 * [The H0 Olympics: A fair ranking of proposed models](https://arxiv.org/abs/2107.10291) ([pdf](https://arxiv.org/pdf/2107.10291.pdf)): Review.
