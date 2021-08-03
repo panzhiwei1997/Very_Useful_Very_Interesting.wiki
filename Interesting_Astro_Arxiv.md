@@ -56,7 +56,7 @@
 
 ### 3日 周二
 * [Searching for the hydrogen 21 cm line in cosmos](https://arxiv.org/abs/2108.00115) ([pdf](https://arxiv.org/pdf/2108.00115.pdf)): Review.
-
+* [GALExtin: An alternative online tool to determine the interstellar extinction in the Milky Way](https://arxiv.org/abs/2108.00561) ([pdf](https://arxiv.org/ftp/arxiv/papers/2108/2108.00561.pdf)): "The user only needs to provide a list with coordinates (and distance) and to choose a model/map. GALExtin will then provide an output list with extinction estimates."   [GALExtin](http://www.galextin.org/)
 ## 7月
 ### 27日 周二
 * [The effect of the morphological quenching mechanism on star formation activity at 0.5 < z < 1.5 in 3D-HST/CANDELS](https://arxiv.org/abs/2107.11984) ([pdf](https://arxiv.org/pdf/2107.11984.pdf)): “Compared to the LTD galaxies, it is found that the ETD galaxies possess higher concentration index and lower specific star formation rate, whereas the environments surrounding them are not different. This may suggest that the morphological quenching may dominate the star formation activity of massive GV galaxies rather than the environmental quenching.”
