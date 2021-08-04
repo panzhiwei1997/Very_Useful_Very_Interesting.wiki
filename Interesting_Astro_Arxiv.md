@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [8月](#8月) 
-    - [3日 周二](#3日-周二)
+    - [4日 周三](#4日-周三)&emsp;&emsp;        [3日 周二](#3日-周二)
   - [7月](#7月) 
     - [27日 周二](#27日-周二)&emsp;&emsp;      [23日 周五](#23日-周五)
     - [22日 周四](#22日-周四)&emsp;&emsp;      [20日 周二](#20日-周二)&emsp;&emsp;    [19日 周一](#19日-周一)&emsp;&emsp;   [14日 周三](#14日-周三)
@@ -51,12 +51,17 @@
 
 # 2021年
 ## 8月
-### 4日 周三
+### 5日 周四
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 4日 周三
+* [Radio and Far-IR Emission Associated with a Massive Star-forming Galaxy Candidate at z≃6.8: A Radio-Loud AGN in the Reionization Era?](https://arxiv.org/abs/2108.01084) ([pdf](https://arxiv.org/pdf/2108.01084.pdf)): “The full multi-wavelength (X-ray through radio) data of COS-87529 can be self-consistently explained by a very massive (M∗=1010.8 M⊙) and extremely red (rest-UV slope β=−0.59) z≃6.8 galaxy with hyperluminous infrared emission (LIR=1013.6 L⊙) powered by both an intense burst of highly-obscured star formation (SFR≈1800 M⊙ yr−1) and an obscured (τ9.7μm=7.7±2.5) radio-loud (L1.4 GHz∼1025.5 W Hz−1) AGN.”  还需要未来光谱红移证认。
+* [Exploring the stellar rotation of early-type stars in the LAMOST Medium-Resolution Survey. I. Catalog](https://arxiv.org/abs/2108.01212) ([pdf](https://arxiv.org/pdf/2108.01212.pdf));    [Exploring the stellar rotation of early-type stars in the LAMOST Medium-Resolution Survey. II. Statistics](https://arxiv.org/abs/2108.01213) ([pdf](https://arxiv.org/pdf/2108.01213.pdf)): 文章介绍.
 
 ### 3日 周二
 * [Searching for the hydrogen 21 cm line in cosmos](https://arxiv.org/abs/2108.00115) ([pdf](https://arxiv.org/pdf/2108.00115.pdf)): Review.
 * [GALExtin: An alternative online tool to determine the interstellar extinction in the Milky Way](https://arxiv.org/abs/2108.00561) ([pdf](https://arxiv.org/ftp/arxiv/papers/2108/2108.00561.pdf)): "The user only needs to provide a list with coordinates (and distance) and to choose a model/map. GALExtin will then provide an output list with extinction estimates."   [GALExtin](http://www.galextin.org/)
+
 ## 7月
 ### 27日 周二
 * [The effect of the morphological quenching mechanism on star formation activity at 0.5 < z < 1.5 in 3D-HST/CANDELS](https://arxiv.org/abs/2107.11984) ([pdf](https://arxiv.org/pdf/2107.11984.pdf)): “Compared to the LTD galaxies, it is found that the ETD galaxies possess higher concentration index and lower specific star formation rate, whereas the environments surrounding them are not different. This may suggest that the morphological quenching may dominate the star formation activity of massive GV galaxies rather than the environmental quenching.”
