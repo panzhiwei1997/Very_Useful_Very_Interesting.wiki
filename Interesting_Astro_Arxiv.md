@@ -56,7 +56,7 @@
 
 ### 4日 周三
 * [Radio and Far-IR Emission Associated with a Massive Star-forming Galaxy Candidate at z≃6.8: A Radio-Loud AGN in the Reionization Era?](https://arxiv.org/abs/2108.01084) ([pdf](https://arxiv.org/pdf/2108.01084.pdf)): “The full multi-wavelength (X-ray through radio) data of COS-87529 can be self-consistently explained by a very massive (M∗=1010.8 M⊙) and extremely red (rest-UV slope β=−0.59) z≃6.8 galaxy with hyperluminous infrared emission (LIR=1013.6 L⊙) powered by both an intense burst of highly-obscured star formation (SFR≈1800 M⊙ yr−1) and an obscured (τ9.7μm=7.7±2.5) radio-loud (L1.4 GHz∼1025.5 W Hz−1) AGN.”  还需要未来光谱红移证认。
-* [Exploring the stellar rotation of early-type stars in the LAMOST Medium-Resolution Survey. I. Catalog](https://arxiv.org/abs/2108.01212) ([pdf](https://arxiv.org/pdf/2108.01212.pdf));    [Exploring the stellar rotation of early-type stars in the LAMOST Medium-Resolution Survey. II. Statistics](https://arxiv.org/abs/2108.01213) ([pdf](https://arxiv.org/pdf/2108.01213.pdf)): 文章介绍.
+* [Exploring the stellar rotation of early-type stars in the LAMOST Medium-Resolution Survey. I. Catalog](https://arxiv.org/abs/2108.01212) ([pdf](https://arxiv.org/pdf/2108.01212.pdf));    [Exploring the stellar rotation of early-type stars in the LAMOST Medium-Resolution Survey. II. Statistics](https://arxiv.org/abs/2108.01213) ([pdf](https://arxiv.org/pdf/2108.01213.pdf)): LAMOST中分辨率光谱在早型星上的利用，重点对恒星自转速度进行了消卷积分析，发现不同恒星质量以及金属丰度对自转影响的显著差异。
 
 ### 3日 周二
 * [Searching for the hydrogen 21 cm line in cosmos](https://arxiv.org/abs/2108.00115) ([pdf](https://arxiv.org/pdf/2108.00115.pdf)): Review.
