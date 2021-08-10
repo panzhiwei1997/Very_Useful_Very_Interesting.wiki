@@ -57,6 +57,7 @@
 ### 10日 周二
 * [Halo Mass-Concentration Relation at High-Mass End](https://arxiv.org/abs/2108.03252) ([pdf](https://arxiv.org/pdf/2108.03252.pdf)): (KIAA)
 * [Hydrogen reionisation ends by z=5.3: Lyman-α optical depth measured by the XQR-30 sample(https://arxiv.org/abs/2108.03699) ([pdf](https://arxiv.org/pdf/2108.03699.pdf)): “XQR-30 is a large program on VLT/X-Shooter which obtained deep (SNR >20 per pixel) spectra of 30 quasars at z>5.7”结论如题
+* [A forecast of using fast radio burst observations to constrain holographic dark energy](https://arxiv.org/abs/2108.04127) ([pdf](https://arxiv.org/pdf/2108.04127.pdf)): 需要10000个FRB来限制全息暗能量模型。
 
 ### 4日 周三
 * [Radio and Far-IR Emission Associated with a Massive Star-forming Galaxy Candidate at z≃6.8: A Radio-Loud AGN in the Reionization Era?](https://arxiv.org/abs/2108.01084) ([pdf](https://arxiv.org/pdf/2108.01084.pdf)): “The full multi-wavelength (X-ray through radio) data of COS-87529 can be self-consistently explained by a very massive (M∗=1010.8 M⊙) and extremely red (rest-UV slope β=−0.59) z≃6.8 galaxy with hyperluminous infrared emission (LIR=1013.6 L⊙) powered by both an intense burst of highly-obscured star formation (SFR≈1800 M⊙ yr−1) and an obscured (τ9.7μm=7.7±2.5) radio-loud (L1.4 GHz∼1025.5 W Hz−1) AGN.”  还需要未来光谱红移证认。
