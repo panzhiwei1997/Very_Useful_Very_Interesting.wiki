@@ -56,7 +56,7 @@
 
 ### 10日 周二
 * [Halo Mass-Concentration Relation at High-Mass End](https://arxiv.org/abs/2108.03252) ([pdf](https://arxiv.org/pdf/2108.03252.pdf)): (KIAA)
-* [Hydrogen reionisation ends by z=5.3: Lyman-α optical depth measured by the XQR-30 sample(https://arxiv.org/abs/2108.03699) ([pdf](https://arxiv.org/pdf/2108.03699.pdf)): “XQR-30 is a large program on VLT/X-Shooter which obtained deep (SNR >20 per pixel) spectra of 30 quasars at z>5.7”结论如题
+* [Hydrogen reionisation ends by z=5.3: Lyman-α optical depth measured by the XQR-30 sample](https://arxiv.org/abs/2108.03699) ([pdf](https://arxiv.org/pdf/2108.03699.pdf)): “XQR-30 is a large program on VLT/X-Shooter which obtained deep (SNR >20 per pixel) spectra of 30 quasars at z>5.7”结论如题
 * [A forecast of using fast radio burst observations to constrain holographic dark energy](https://arxiv.org/abs/2108.04127) ([pdf](https://arxiv.org/pdf/2108.04127.pdf)): 需要10000个FRB来限制全息暗能量模型。
 
 ### 4日 周三
