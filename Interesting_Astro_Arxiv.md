@@ -58,7 +58,7 @@
 * [Dynamics and Morphology of Cold Gas in Fast, Radiatively Cooling Outflows: Constraining AGN Energetics with Horseshoes](https://arxiv.org/abs/2108.04247) ([pdf](https://arxiv.org/pdf/2108.04247.pdf)): “Warm ionized and cold neutral outflows with velocities exceeding 100kms−1 are commonly observed in galaxies and clusters. Theoretical studies however indicate that ram pressure from a hot wind, driven either by the central active galactic nucleus (AGN) or a starburst, cannot accelerate existing cold gas to such high speeds without destroying it. In this work we explore a different scenario, where cold gas forms in a fast, radiatively cooling outflow with temperature T≲107K.”（KIAA）
 
 ### 10日 周二
-* [Halo Mass-Concentration Relation at High-Mass End](https://arxiv.org/abs/2108.03252) ([pdf](https://arxiv.org/pdf/2108.03252.pdf)): (KIAA)
+* [Halo Mass-Concentration Relation at High-Mass End](https://arxiv.org/abs/2108.03252) ([pdf](https://arxiv.org/pdf/2108.03252.pdf)): 本文用DECaLS DR8的弱引力透镜数据，研究RedMaPPER, CMASS, LOWZ列表中暗物质晕的质量和聚集度关系（c-M关系）。该工作使用目前覆盖面积最大的弱引力透镜数据，覆盖9500平方度天区。所研究的暗物质晕的质量范围从10^13到10^15太阳质量，对c-M关系的拟合发现，聚集度在高质量端不再随质量增加而减小，而是存在增加趋势。这是对Klypic ea. 2016由模拟数据提出的c-M关系并非单一反相关理论后的第一次观测验证。
 * [Hydrogen reionisation ends by z=5.3: Lyman-α optical depth measured by the XQR-30 sample](https://arxiv.org/abs/2108.03699) ([pdf](https://arxiv.org/pdf/2108.03699.pdf)): “XQR-30 is a large program on VLT/X-Shooter which obtained deep (SNR >20 per pixel) spectra of 30 quasars at z>5.7”结论如题
 * [A forecast of using fast radio burst observations to constrain holographic dark energy](https://arxiv.org/abs/2108.04127) ([pdf](https://arxiv.org/pdf/2108.04127.pdf)): 需要10000个FRB来限制全息暗能量模型。
 
