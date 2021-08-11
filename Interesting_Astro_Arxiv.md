@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [8月](#8月) 
-    - [10日 周二](#10日-周二)&emsp;&emsp;        [3日 周二](#3日-周二)
+    - [11日 周三](#11日-周三)&emsp;&emsp;      [10日 周二](#10日-周二)&emsp;&emsp;        [3日 周二](#3日-周二)
   - [7月](#7月) 
     - [27日 周二](#27日-周二)&emsp;&emsp;      [23日 周五](#23日-周五)
     - [22日 周四](#22日-周四)&emsp;&emsp;      [20日 周二](#20日-周二)&emsp;&emsp;    [19日 周一](#19日-周一)&emsp;&emsp;   [14日 周三](#14日-周三)
@@ -51,8 +51,11 @@
 
 # 2021年
 ## 8月
-### 11日 周三
+### 12日 周四
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 11日 周三
+* [Dynamics and Morphology of Cold Gas in Fast, Radiatively Cooling Outflows: Constraining AGN Energetics with Horseshoes](https://arxiv.org/abs/2108.04247) ([pdf](https://arxiv.org/pdf/2108.04247.pdf)): “Warm ionized and cold neutral outflows with velocities exceeding 100kms−1 are commonly observed in galaxies and clusters. Theoretical studies however indicate that ram pressure from a hot wind, driven either by the central active galactic nucleus (AGN) or a starburst, cannot accelerate existing cold gas to such high speeds without destroying it. In this work we explore a different scenario, where cold gas forms in a fast, radiatively cooling outflow with temperature T≲107K.”（KIAA）
 
 ### 10日 周二
 * [Halo Mass-Concentration Relation at High-Mass End](https://arxiv.org/abs/2108.03252) ([pdf](https://arxiv.org/pdf/2108.03252.pdf)): (KIAA)
