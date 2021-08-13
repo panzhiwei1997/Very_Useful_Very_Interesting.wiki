@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [8月](#8月) 
-    - [11日 周三](#11日-周三)&emsp;&emsp;      [10日 周二](#10日-周二)&emsp;&emsp;        [3日 周二](#3日-周二)
+    - [13日 周五](#13日-周五)&emsp;&emsp;      [11日 周三](#11日-周三)&emsp;&emsp;    [10日 周二](#10日-周二)&emsp;&emsp;   [3日 周二](#3日-周二)
   - [7月](#7月) 
     - [27日 周二](#27日-周二)&emsp;&emsp;      [23日 周五](#23日-周五)
     - [22日 周四](#22日-周四)&emsp;&emsp;      [20日 周二](#20日-周二)&emsp;&emsp;    [19日 周一](#19日-周一)&emsp;&emsp;   [14日 周三](#14日-周三)
@@ -51,8 +51,12 @@
 
 # 2021年
 ## 8月
-### 12日 周四
+### 16日 周一
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 13日 周五
+* [Extreme Variability and Episodic Lifetime of Quasars](https://arxiv.org/abs/2108.05381) ([pdf](https://arxiv.org/pdf/2108.05381.pdf)): “ the average episodic quasar lifetime to be hundreds to thousands of years...This average episodic lifetime is broadly consistent with the infall timescale (viscous time) in the standard accretion disk model for quasars, suggesting that quasar episodes are governed by accretion disk physics rather than by the gas supply on much larger scales... Compared with the cumulative quasar lifetime of ∼10^6−10^8yrs constrained from quasar clustering and massive black hole demographics, our results suggest that there are ∼10^3−10^5 episodes of quasar accretion during the assembly history of the supermassive black hole”
+* [A characteristic optical variability timescale in astrophysical accretion disks](https://arxiv.org/abs/2108.05389) ([pdf](https://arxiv.org/pdf/2108.05389.pdf)): "We measure the optical continuum variability observed in 67 active galactic nuclei and the characteristic timescale at which the variability power spectrum flattens. We find a correlation between this timescale and the black hole mass, extending over the entire mass range of supermassive black holes. This timescale is consistent with the expected thermal timescale at the ultraviolet-emitting radius in standard accretion disk theory. Accreting white dwarfs lie close to this correlation, suggesting a common process for all accretion disks." (Science)
 
 ### 11日 周三
 * [Dynamics and Morphology of Cold Gas in Fast, Radiatively Cooling Outflows: Constraining AGN Energetics with Horseshoes](https://arxiv.org/abs/2108.04247) ([pdf](https://arxiv.org/pdf/2108.04247.pdf)): “Warm ionized and cold neutral outflows with velocities exceeding 100kms−1 are commonly observed in galaxies and clusters. Theoretical studies however indicate that ram pressure from a hot wind, driven either by the central active galactic nucleus (AGN) or a starburst, cannot accelerate existing cold gas to such high speeds without destroying it. In this work we explore a different scenario, where cold gas forms in a fast, radiatively cooling outflow with temperature T≲107K.”（KIAA）
