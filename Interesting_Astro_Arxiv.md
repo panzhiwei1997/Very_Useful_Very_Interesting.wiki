@@ -6,6 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [8月](#8月) 
+    - [18日 周三](#18日-周三)&emsp;&emsp;      [17日 周二](#17日-周二)&emsp;&emsp;      
     - [13日 周五](#13日-周五)&emsp;&emsp;      [11日 周三](#11日-周三)&emsp;&emsp;    [10日 周二](#10日-周二)&emsp;&emsp;   [3日 周二](#3日-周二)
   - [7月](#7月) 
     - [27日 周二](#27日-周二)&emsp;&emsp;      [23日 周五](#23日-周五)
@@ -57,6 +58,7 @@
 ### 18日 周三
 * [AGNet: Weighing Black Holes with Deep Learning](https://arxiv.org/abs/2108.07749) ([pdf](https://arxiv.org/pdf/2108.07749.pdf)): “We train, validate, and test neural networks that directly learn from the Sloan Digital Sky Survey (SDSS) Stripe 82 light curves for a sample of 38,939 spectroscopically confirmed quasars to map out the nonlinear encoding between SMBH mass and multi-color optical light curves.” https://github.com/snehjp2/AGNet
 
+### 17日 周二
 * [Strong Conformity and Assembly Bias: Towards a Physical Understanding of the Galaxy-Halo Connection in SDSS Clusters](https://arxiv.org/abs/2108.06790) ([pdf](https://arxiv.org/pdf/2108.06790.pdf)): 我们用新的方法得到BCG的恒星质量M*^BCG和恒星丰度lamdba的一致性。该一致性的定义为固定的晕质量时他们的相关系数rho_cc，该一致性依赖于晕质量。该一致性解决了“晕质量平等”的难题，这个问题是在相同的平均晕质量，固定的lambda时，按照M*^BCG分为的子样本。在CosmicGrowth模拟中，我们发展了一个星系团形成偏差的校准。我们的模型预测在更小c的样本中，更低M*^BCG的星系团比更高M*^BCG的星系团偏差更大。这个观测符合的很好，且可以和投影效应区分开。我们对于该相关性的物理解释，晚期的干并合导致了BCG的增长，自然产生了M*^BCG与lambda的一致性；早期BCG与晕的共同演化产生了M*^BCG与c的相关。该方法可以同时限制宇宙学和星系团的形成。
 
 * [X-ray spectra, light-curves and SEDs of blazars frequently observed by Swift](https://arxiv.org/abs/2108.07255)([pdf](https://arxiv.org/pdf/2108.07255.pdf)): Blazar是主要的河外Gamma射线源，我们对Swift在2004.12至2020.12之间观测了至少50次的blazar做光谱和测光的分析，并与其他波段的数据结合得到它们的SED和长时间的光变曲线。结果显示，样本中的所有源都有不同时标的大幅度的X射线光变。基于不同的SED类型，blazar的SED可以分为"更亮更硬"和“更亮更软”类型。“更亮更硬”blazar的同步成分的峰值能量对于同一个源存在很大的变化。
