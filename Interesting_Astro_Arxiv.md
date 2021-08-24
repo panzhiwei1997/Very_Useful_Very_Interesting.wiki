@@ -52,8 +52,11 @@
 
 # 2021年
 ## 8月
-### 24日 周二
+### 26日 周四
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 25日 周三
+* [SDSS J154751.94+025550 with double-peaked broad Hβbut single-peaked broad Hα: a candidate for central binary black hole system?](https://arxiv.org/abs/2108.09714) ([pdf](https://arxiv.org/pdf/2108.09714.pdf)): “double-peaked broad Hβ but single-peaked broad Hα. SDSS J1547 is the first AGN with detailed discussions on very different line profiles of the broad Balmer emission lines...well explained by different physical conditions to two central BLRs in a central BBH system in SDSS J1547. Furthermore, the long-term light curve from CSS can be well described by a sinusoidal function with a periodicity about 2159 days, providing further evidence to support the expected central BBH system in SDSS J1547.”
 
 ### 18日 周三
 * [AGNet: Weighing Black Holes with Deep Learning](https://arxiv.org/abs/2108.07749) ([pdf](https://arxiv.org/pdf/2108.07749.pdf)): “We train, validate, and test neural networks that directly learn from the Sloan Digital Sky Survey (SDSS) Stripe 82 light curves for a sample of 38,939 spectroscopically confirmed quasars to map out the nonlinear encoding between SMBH mass and multi-color optical light curves.” https://github.com/snehjp2/AGNet
