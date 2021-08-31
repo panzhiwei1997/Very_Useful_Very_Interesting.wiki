@@ -51,9 +51,12 @@
 
 
 # 2021年
+## 9月
+### 1日 周三
+
 ## 8月
 ### 31日 周二
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+* [Third Data Release of the Hyper Suprime-Cam Subaru Strategic Program](https://arxiv.org/abs/2108.13045) ([pdf](https://arxiv.org/pdf/2108.13045.pdf)): “The paper presents the third data release of Hyper Suprime-Cam Subaru Strategic Program (HSC-SSP), a wide-field multi-band imaging survey with the Subaru 8.2m telescope. HSC-SSP has three survey layers (Wide, Deep, and UltraDeep) with different area coverages and depths, designed to address a wide array of astrophysical questions. This third release from HSC-SSP includes data from 278 nights of observing time and covers about 670 square degrees in all five broad-band filters at the full depth (∼26~mag at 5σ) in the Wide layer.”
 
 ### 25日 周三
 * [SDSS J154751.94+025550 with double-peaked broad Hβbut single-peaked broad Hα: a candidate for central binary black hole system?](https://arxiv.org/abs/2108.09714) ([pdf](https://arxiv.org/pdf/2108.09714.pdf)): “double-peaked broad Hβ but single-peaked broad Hα. SDSS J1547 is the first AGN with detailed discussions on very different line profiles of the broad Balmer emission lines...well explained by different physical conditions to two central BLRs in a central BBH system in SDSS J1547. Furthermore, the long-term light curve from CSS can be well described by a sinusoidal function with a periodicity about 2159 days, providing further evidence to support the expected central BBH system in SDSS J1547.”
