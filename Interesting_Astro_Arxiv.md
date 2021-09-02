@@ -6,6 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [9月](#9月) 
+    - [2日 周四](#2日-周四)
   - [8月](#8月) 
     - [31日 周二](#31日-周二)&emsp;&emsp;      [25日 周三](#25日-周三)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;   [17日 周二](#17日-周二)     
     - [13日 周五](#13日-周五)&emsp;&emsp;      [11日 周三](#11日-周三)&emsp;&emsp;    [10日 周二](#10日-周二)&emsp;&emsp;   [3日 周二](#3日-周二)
@@ -53,7 +54,11 @@
 
 # 2021年
 ## 9月
-### 1日 周三
+### 3日 周五
+[文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 2日 周四
+* [A Multi-messenger view of Cosmic Dawn: Conquering the Final Frontier](https://arxiv.org/abs/2109.00003) ([pdf](https://arxiv.org/pdf/2109.00003.pdf)): "We review the progress in modelling baryonic gas observations as tracers of the cosmological large-scale structure from Cosmic Dawn to the present day. We illustrate how the description of dark matter haloes can be extended to describe baryonic gas abundances and clustering. This innovative approach allows us to fully utilize our current knowledge of astrophysics to constrain cosmological parameters from future observations. Combined with the information content of multi-messenger probes, this will also elucidate the properties of the first supermassive black holes at Cosmic Dawn. We present a host of fascinating implications for constraining physics beyond the ΛCDM model" (Review)
 
 ## 8月
 ### 31日 周二
