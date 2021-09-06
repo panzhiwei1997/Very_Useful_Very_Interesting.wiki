@@ -57,6 +57,10 @@
 ### 3日 周五
 [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
+
+### 6日 周一
+[J1721+8842: a gravitationally lensed binary quasar with a proximate damped Lyman-α absorber](https://arxiv.org/abs/2109.01144) ([pdf](https://arxiv.org/pdf/2109.01144)): 利用StanCam Nordic Optical Telescope (NOT) monitoring data的图像解耦技术，在一个已知的z≈2.38的quadruply lensed quasar (quad), J1721+8842中发现了两个点源。ALFOSC/NOT的长缝光谱显示更亮的那个源是z=2.369±0.007的quasar. 且这两个源的观测都显示出Ly_alpha吸收。通过分析现在的透镜分辨能力和已经发现的透镜quasar的统计表明，有很多没有发现的，没有透镜效应的，距离小于kpc的双系统。
+
 ### 2日 周四
 * [A Multi-messenger view of Cosmic Dawn: Conquering the Final Frontier](https://arxiv.org/abs/2109.00003) ([pdf](https://arxiv.org/pdf/2109.00003.pdf)): "We review the progress in modelling baryonic gas observations as tracers of the cosmological large-scale structure from Cosmic Dawn to the present day. We illustrate how the description of dark matter haloes can be extended to describe baryonic gas abundances and clustering. This innovative approach allows us to fully utilize our current knowledge of astrophysics to constrain cosmological parameters from future observations. Combined with the information content of multi-messenger probes, this will also elucidate the properties of the first supermassive black holes at Cosmic Dawn. We present a host of fascinating implications for constraining physics beyond the ΛCDM model" (Review)
 
