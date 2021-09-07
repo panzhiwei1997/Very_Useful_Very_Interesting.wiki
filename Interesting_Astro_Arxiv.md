@@ -59,8 +59,9 @@
 
 ### 7日 周二
 * [ZELDA: fitting Lyman-alpha line profiles using deep learning](arxiv链接) ([pdf](https://arxiv.org/pdf/2109.01680.pdf)): “We present zELDA(redshift Estimator for Line profiles of Distant Lyman-Alpha emitters), an open source code to fit Lyman-Alpha (Lya) line profiles. The main motivation is to provide the community with an easy to use and fast tool to analyze Lya line profiles uniformly to improve the understating of Lya emitting galaxies.”
-
 *[Quiescent Ultra-diffuse galaxies in the field originating from backsplash orbits](https://arxiv.org/abs/2109.01677)([pdf](https://arxiv.org/pdf/2109.01677)): UDG(ultra-diffuse galaxies)的面亮度低，质量和矮星系类似，但是尺度却和正常星系接近。它延展的尺度可能来自内在过程或外部因素或者二者结合。这类天体通常在星系团、星系群中是红色的宁静星系，在场中是蓝色的恒星形成星系。因此，环境是其中的主要原因。但是现在发现了场中的孤立宁静UDG，与之前的观点不符。这可能来自于它之前是星系团或星系群的卫星星系，位于backsplash radius附近，因此它的气体被剥夺，而后它移动到场中。类似的宁静UDG在纤维或者空洞中应该存在很多。
+* [From Data Processes to Data Products: Knowledge Infrastructures in Astronomy](https://arxiv.org/abs/2109.01707) ([pdf](https://arxiv.org/pdf/2109.01707.pdf)): “We explore how astronomers take observational data from telescopes, process them into usable scientific data products, curate them for later use, and reuse data for further inquiry.” (review)
+* [Λ CDM: Much more than we expected, but now less than what we want](https://arxiv.org/abs/2109.01760) ([pdf](https://arxiv.org/pdf/2109.01760.pdf)): “I discuss the path forward, which involves both discovery and disruption, some grand challenges and finally the limits of scientific cosmology.” (Review)
 
 ### 6日 周一
 * [J1721+8842: a gravitationally lensed binary quasar with a proximate damped Lyman-α absorber](https://arxiv.org/abs/2109.01144) ([pdf](https://arxiv.org/pdf/2109.01144)): 利用StanCam Nordic Optical Telescope (NOT) monitoring data的图像解耦技术，在一个已知的z≈2.38的quadruply lensed quasar (quad), J1721+8842中发现了两个点源。ALFOSC/NOT的长缝光谱显示更亮的那个源是z=2.369±0.007的quasar. 且这两个源的观测都显示出Ly_alpha吸收。通过分析现在的透镜分辨能力和已经发现的透镜quasar的统计表明，有很多没有发现的，没有透镜效应的，距离小于kpc的双系统。
