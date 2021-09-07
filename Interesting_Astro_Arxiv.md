@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [9月](#9月) 
-    - [2日 周四](#2日-周四)
+    - [7日 周二](#7日-周二)&emsp;&emsp;        [6日 周一](#6日-周一)&emsp;&emsp;        [2日 周四](#2日-周四)
   - [8月](#8月) 
     - [31日 周二](#31日-周二)&emsp;&emsp;      [25日 周三](#25日-周三)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;   [17日 周二](#17日-周二)     
     - [13日 周五](#13日-周五)&emsp;&emsp;      [11日 周三](#11日-周三)&emsp;&emsp;    [10日 周二](#10日-周二)&emsp;&emsp;   [3日 周二](#3日-周二)
@@ -54,8 +54,11 @@
 
 # 2021年
 ## 9月
-### 7日 周二
+### 8日 周三
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 7日 周二
+* [ZELDA: fitting Lyman-alpha line profiles using deep learning](arxiv链接) ([pdf](https://arxiv.org/pdf/2109.01680.pdf)): “We present zELDA(redshift Estimator for Line profiles of Distant Lyman-Alpha emitters), an open source code to fit Lyman-Alpha (Lya) line profiles. The main motivation is to provide the community with an easy to use and fast tool to analyze Lya line profiles uniformly to improve the understating of Lya emitting galaxies.”
 
 ### 6日 周一
 * [J1721+8842: a gravitationally lensed binary quasar with a proximate damped Lyman-α absorber](https://arxiv.org/abs/2109.01144) ([pdf](https://arxiv.org/pdf/2109.01144)): 利用StanCam Nordic Optical Telescope (NOT) monitoring data的图像解耦技术，在一个已知的z≈2.38的quadruply lensed quasar (quad), J1721+8842中发现了两个点源。ALFOSC/NOT的长缝光谱显示更亮的那个源是z=2.369±0.007的quasar. 且这两个源的观测都显示出Ly_alpha吸收。通过分析现在的透镜分辨能力和已经发现的透镜quasar的统计表明，有很多没有发现的，没有透镜效应的，距离小于kpc的双系统。
