@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [9月](#9月) 
-    - [7日 周二](#7日-周二)&emsp;&emsp;        [6日 周一](#6日-周一)&emsp;&emsp;        [2日 周四](#2日-周四)
+    - [9日 周四](#9日-周四)&emsp;&emsp;        [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)&emsp;&emsp;     [2日 周四](#2日-周四)
   - [8月](#8月) 
     - [31日 周二](#31日-周二)&emsp;&emsp;      [25日 周三](#25日-周三)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;   [17日 周二](#17日-周二)     
     - [13日 周五](#13日-周五)&emsp;&emsp;      [11日 周三](#11日-周三)&emsp;&emsp;    [10日 周二](#10日-周二)&emsp;&emsp;   [3日 周二](#3日-周二)
@@ -54,8 +54,11 @@
 
 # 2021年
 ## 9月
-### 8日 周三
+### 10日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 9日 周四
+* [Electromagnetic Counterparts to Massive Black Hole Mergers](https://arxiv.org/abs/2109.03262) ([pdf](https://arxiv.org/pdf/2109.03262.pdf)): “. We review current observational evidence for close MBH binaries, discuss relevant physical processes and timescales, and summarize the possible EM counterparts to GWs in the precursor, coalescence, and afterglow stages of a MBH merger. We also describe open questions and discuss future prospects in this dynamic and quick paced research area.” （Review）
 
 ### 7日 周二
 * [ZELDA: fitting Lyman-alpha line profiles using deep learning](arxiv链接) ([pdf](https://arxiv.org/pdf/2109.01680.pdf)): “We present zELDA(redshift Estimator for Line profiles of Distant Lyman-Alpha emitters), an open source code to fit Lyman-Alpha (Lya) line profiles. The main motivation is to provide the community with an easy to use and fast tool to analyze Lya line profiles uniformly to improve the understating of Lya emitting galaxies.”
