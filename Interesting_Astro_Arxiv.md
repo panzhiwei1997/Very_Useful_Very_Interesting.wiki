@@ -59,6 +59,7 @@
 
 ### 9日 周四
 * [Electromagnetic Counterparts to Massive Black Hole Mergers](https://arxiv.org/abs/2109.03262) ([pdf](https://arxiv.org/pdf/2109.03262.pdf)): “. We review current observational evidence for close MBH binaries, discuss relevant physical processes and timescales, and summarize the possible EM counterparts to GWs in the precursor, coalescence, and afterglow stages of a MBH merger. We also describe open questions and discuss future prospects in this dynamic and quick paced research area.” （Review）
+* [Disentangling the optical AGN and Host-galaxy luminosity with a probabilistic Flux Variation Gradient(https://arxiv.org/abs/2109.03619) ([pdf](https://arxiv.org/pdf/2109.03619.pdf)): “We present a novel Probabilistic Flux Variation Gradient (PFVG) approach to disentangle the active galactic nuclei (AGN) and host-galaxy contributions in the context of photometric reverberation mapping (PRM) of AGN. ”
 
 ### 7日 周二
 * [ZELDA: fitting Lyman-alpha line profiles using deep learning](arxiv链接) ([pdf](https://arxiv.org/pdf/2109.01680.pdf)): “We present zELDA(redshift Estimator for Line profiles of Distant Lyman-Alpha emitters), an open source code to fit Lyman-Alpha (Lya) line profiles. The main motivation is to provide the community with an easy to use and fast tool to analyze Lya line profiles uniformly to improve the understating of Lya emitting galaxies.”
