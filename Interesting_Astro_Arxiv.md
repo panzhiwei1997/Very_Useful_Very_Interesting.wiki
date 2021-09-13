@@ -6,6 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [9月](#9月) 
+    - [13日 周一](#13日-周一)
     - [9日 周四](#9日-周四)&emsp;&emsp;        [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)&emsp;&emsp;     [2日 周四](#2日-周四)
   - [8月](#8月) 
     - [31日 周二](#31日-周二)&emsp;&emsp;      [25日 周三](#25日-周三)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;   [17日 周二](#17日-周二)     
@@ -54,8 +55,11 @@
 
 # 2021年
 ## 9月
-### 10日 周五
+### 14日 周二
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 13日 周一
+* [Modelling type 1 quasar colours in the era of Rubin and Euclid](https://arxiv.org/abs/2109.04472) ([pdf](https://arxiv.org/pdf/2109.04472.pdf)): “We construct a parametric SED model which is able to reproduce the average observed SDSS-UKIDSS-WISE quasar colours to within one tenth of a magnitude across a wide range of redshift (0<z<5) and luminosity (−22>Mi>−29).” [Code (QSOGEN)](https://github.com/MJTemple/qsogen/):
 
 ### 9日 周四
 * [Electromagnetic Counterparts to Massive Black Hole Mergers](https://arxiv.org/abs/2109.03262) ([pdf](https://arxiv.org/pdf/2109.03262.pdf)): “. We review current observational evidence for close MBH binaries, discuss relevant physical processes and timescales, and summarize the possible EM counterparts to GWs in the precursor, coalescence, and afterglow stages of a MBH merger. We also describe open questions and discuss future prospects in this dynamic and quick paced research area.” （Review）
