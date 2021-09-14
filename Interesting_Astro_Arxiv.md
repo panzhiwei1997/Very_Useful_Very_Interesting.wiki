@@ -59,7 +59,7 @@
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
 ### 14日 周二
-* [AstronomicAL: An interactive dashboard for visualisation, integration and classification of data using Active Learning](https://arxiv.org/abs/2109.05207) ([pdf](https://arxiv.org/pdf/2109.05207.pdf)): “AstronomicAL is a human-in-the-loop interactive labelling and training dashboard that allows users to create reliable datasets and robust classifiers using active learning.”
+* [AstronomicAL: An interactive dashboard for visualisation, integration and classification of data using Active Learning](https://arxiv.org/abs/2109.05207) ([pdf](https://arxiv.org/pdf/2109.05207.pdf)): “AstronomicAL is a human-in-the-loop interactive labelling and training dashboard that allows users to create reliable datasets and robust classifiers using active learning.” [Github](https://github.com/grant-m-s/astronomicAL)
 
 ### 13日 周一
 * [Modelling type 1 quasar colours in the era of Rubin and Euclid](https://arxiv.org/abs/2109.04472) ([pdf](https://arxiv.org/pdf/2109.04472.pdf)): “We construct a parametric SED model which is able to reproduce the average observed SDSS-UKIDSS-WISE quasar colours to within one tenth of a magnitude across a wide range of redshift (0<z<5) and luminosity (−22>Mi>−29).” [Code (QSOGEN)](https://github.com/MJTemple/qsogen/):
