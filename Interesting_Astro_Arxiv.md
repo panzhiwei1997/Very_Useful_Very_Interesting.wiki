@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [9月](#9月) 
-    - [14日 周二](#14日-周二)&emsp;&emsp;      [13日 周一](#13日-周一)
+    - [15日 周三](#15日-周三)&emsp;&emsp;      [14日 周二](#14日-周二)&emsp;&emsp;    [13日 周一](#13日-周一)
     - [9日 周四](#9日-周四)&emsp;&emsp;        [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)&emsp;&emsp;     [2日 周四](#2日-周四)
   - [8月](#8月) 
     - [31日 周二](#31日-周二)&emsp;&emsp;      [25日 周三](#25日-周三)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;   [17日 周二](#17日-周二)     
@@ -55,8 +55,11 @@
 
 # 2021年
 ## 9月
-### 15日 周三
+### 16日 周四
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 15日 周三
+* [Past, present and Future of the Scaling Relations of Galaxies and Active Galactic Nuclei](https://arxiv.org/abs/2109.06301) ([pdf](https://arxiv.org/pdf/2109.06301.pdf)): “We review the properties of the established Scaling Relations (SRs) of galaxies and active galactic nuclei (AGN), focusing on their origin and expected evolution back in time, providing a short history of the most important progresses obtained up to now and discussing the possible future studies.” （Review）
 
 ### 14日 周二
 * [AstronomicAL: An interactive dashboard for visualisation, integration and classification of data using Active Learning](https://arxiv.org/abs/2109.05207) ([pdf](https://arxiv.org/pdf/2109.05207.pdf)): “AstronomicAL is a human-in-the-loop interactive labelling and training dashboard that allows users to create reliable datasets and robust classifiers using active learning.” [Github](https://github.com/grant-m-s/astronomicAL)
