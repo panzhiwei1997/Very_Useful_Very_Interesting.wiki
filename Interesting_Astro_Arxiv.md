@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [9月](#9月) 
-    - [15日 周三](#15日-周三)&emsp;&emsp;      [14日 周二](#14日-周二)&emsp;&emsp;    [13日 周一](#13日-周一)
+    - [16日 周四](#16日-周四)&emsp;&emsp;      [15日 周三](#15日-周三)&emsp;&emsp;    [14日 周二](#14日-周二)&emsp;&emsp;   [13日 周一](#13日-周一)
     - [9日 周四](#9日-周四)&emsp;&emsp;        [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)&emsp;&emsp;     [2日 周四](#2日-周四)
   - [8月](#8月) 
     - [31日 周二](#31日-周二)&emsp;&emsp;      [25日 周三](#25日-周三)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;   [17日 周二](#17日-周二)     
@@ -55,10 +55,11 @@
 
 # 2021年
 ## 9月
-### 16日 周四
+### 17日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
 ### 16日 周四
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+* [Concepts and status of Chinese space gravitational wave detection projects](https://arxiv.org/abs/2109.07442) ([pdf](https://arxiv.org/pdf/2109.07442.pdf)): “ In this Perspective we explain the concepts for both facilities and introduce the development milestones of TianQin and Taiji projects in testing extraordinary technologies to pave the way for future space-based GW detections.”
 
 ### 15日 周三
 * [Past, present and Future of the Scaling Relations of Galaxies and Active Galactic Nuclei](https://arxiv.org/abs/2109.06301) ([pdf](https://arxiv.org/pdf/2109.06301.pdf)): “We review the properties of the established Scaling Relations (SRs) of galaxies and active galactic nuclei (AGN), focusing on their origin and expected evolution back in time, providing a short history of the most important progresses obtained up to now and discussing the possible future studies.” （Review）
