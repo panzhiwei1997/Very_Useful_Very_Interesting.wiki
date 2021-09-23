@@ -56,8 +56,11 @@
 
 # 2021年
 ## 9月
-### 22日 周三
+### 24日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 23日 周四
+* [Void Galaxy Distribution: A Challenge for ΛCDM](https://arxiv.org/abs/2109.10369) ([pdf](https://arxiv.org/pdf/2109.10369.pdf)): “...void galaxies in the observation sample seem to have generally larger mean-distance than simulated ones at any given void size. In addition, observed void galaxies tend to reside closer to the void center than those in the simulation...Regardless of the void size, the central densities of real void profiles are higher than the ones in the predicted simulated catalog.”
 
 ### 17日 周五
 * [Planet Formation](https://arxiv.org/abs/2109.07790) ([pdf](https://arxiv.org/pdf/2109.07790.pdf)): “In this review we list some of the key open questions in planet formation theory as well as the challenges and upcoming opportunities.” （Review）
