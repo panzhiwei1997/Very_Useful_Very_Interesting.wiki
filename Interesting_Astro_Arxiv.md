@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [9月](#9月) 
-    - [23日 周四](#23日-周四)&emsp;&emsp;      [17日 周五](#17日-周五)
+    - [24日 周五](#24日-周五)&emsp;&emsp;      [23日 周四](#23日-周四)&emsp;&emsp;      [17日 周五](#17日-周五)
     - [16日 周四](#16日-周四)&emsp;&emsp;      [15日 周三](#15日-周三)&emsp;&emsp;    [14日 周二](#14日-周二)&emsp;&emsp;   [13日 周一](#13日-周一)
     - [9日 周四](#9日-周四)&emsp;&emsp;        [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)&emsp;&emsp;     [2日 周四](#2日-周四)
   - [8月](#8月) 
@@ -55,8 +55,11 @@
 
 # 2021年
 ## 9月
-### 24日 周五
+### 27日 周一
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 24日 周五
+* [An IFU View of the Active Galactic Nuclei in MaNGA Galaxy Pairs](https://arxiv.org/abs/2109.11084) ([pdf](https://arxiv.org/pdf/2109.11084.pdf)): “Our findings suggest that AGNs likely follow an inside-out quenching and the merger impact on the star formation in AGNs is less prominent than in SFGs.”
 
 ### 23日 周四
 * [Void Galaxy Distribution: A Challenge for ΛCDM](https://arxiv.org/abs/2109.10369) ([pdf](https://arxiv.org/pdf/2109.10369.pdf)): “...void galaxies in the observation sample seem to have generally larger mean-distance than simulated ones at any given void size. In addition, observed void galaxies tend to reside closer to the void center than those in the simulation...Regardless of the void size, the central densities of real void profiles are higher than the ones in the predicted simulated catalog.”
