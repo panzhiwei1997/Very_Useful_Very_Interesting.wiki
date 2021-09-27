@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [9月](#9月) 
-    - [24日 周五](#24日-周五)&emsp;&emsp;      [23日 周四](#23日-周四)&emsp;&emsp;      [17日 周五](#17日-周五)
+    - [27日 周一](#27日-周一)&emsp;&emsp;      [24日 周五](#24日-周五)&emsp;&emsp;    [23日 周四](#23日-周四)&emsp;&emsp;   [17日 周五](#17日-周五)
     - [16日 周四](#16日-周四)&emsp;&emsp;      [15日 周三](#15日-周三)&emsp;&emsp;    [14日 周二](#14日-周二)&emsp;&emsp;   [13日 周一](#13日-周一)
     - [9日 周四](#9日-周四)&emsp;&emsp;        [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)&emsp;&emsp;     [2日 周四](#2日-周四)
   - [8月](#8月) 
@@ -55,8 +55,11 @@
 
 # 2021年
 ## 9月
-### 27日 周一
+### 28日 周二
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 27日 周一
+* [BayesicFitting, a PYTHON Toolbox for Bayesian Fitting and Evidence Calculation](https://arxiv.org/abs/2109.11976) ([pdf](https://arxiv.org/pdf/2109.11976.pdf)): “BayesicFitting is a comprehensive, general-purpose toolbox for simple and standardized model fitting.”  [Homepage](https://bayesicfitting.nl/)
 
 ### 24日 周五
 * [An IFU View of the Active Galactic Nuclei in MaNGA Galaxy Pairs](https://arxiv.org/abs/2109.11084) ([pdf](https://arxiv.org/pdf/2109.11084.pdf)): “Our findings suggest that AGNs likely follow an inside-out quenching and the merger impact on the star formation in AGNs is less prominent than in SFGs.”
