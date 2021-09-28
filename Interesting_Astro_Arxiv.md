@@ -55,8 +55,13 @@
 
 # 2021年
 ## 9月
-### 28日 周二
+### 29日 周三
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 28日 周二
+* [The first supermassive black hole mass measurement in active galactic nuclei using the polarization of broad emission line Mg II](https://arxiv.org/abs/2109.12154) ([pdf](https://arxiv.org/pdf/2109.12154.pdf)): “ Here we present black hole measurements of SBS 1419+538 using spectropolarimetric observations in the Mg II spectral band. The observations are performed by 6m telescope of SAO RAS using SCORPIO-2.”
+* [A Pixon-Based Method for Reverberation-mapping Analysis in Active Galactic Nuclei](https://arxiv.org/abs/2109.12387) ([pdf](https://arxiv.org/pdf/2109.12387.pdf)): “We present an alternative method for reconstructing a velocity-delay map in reverberation mapping (RM) based on the pixon algorithm initially proposed for image reconstruction by Pina & Puetter (1993).”
+* [The role of HI in regulating size growth of local galaxies](https://arxiv.org/abs/2109.12589) ([pdf](https://arxiv.org/pdf/2109.12589.pdf)): “ We find that the positions of galaxies in the size (Dr, 25)−stellar mass (M∗) plane strongly depend on their HI-to-stellar mass ratio (MHI/M∗). In the HI-rich regime, galaxies that are more rich in HI tend to have larger sizes. Such a trend is not seen in the HI-poor regime, suggesting that size growth is barely affected by the HI content when it has declined to a sufficiently low level.”
 
 ### 27日 周一
 * [BayesicFitting, a PYTHON Toolbox for Bayesian Fitting and Evidence Calculation](https://arxiv.org/abs/2109.11976) ([pdf](https://arxiv.org/pdf/2109.11976.pdf)): “BayesicFitting is a comprehensive, general-purpose toolbox for simple and standardized model fitting.”  [Homepage](https://bayesicfitting.nl/)
