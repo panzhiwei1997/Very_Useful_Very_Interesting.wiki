@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [9月](#9月) 
-    - [28日 周二](#28日-周二)&emsp;&emsp;  
+    - [30日 周四](#30日-周四)&emsp;&emsp;      [28日 周二](#28日-周二)&emsp;&emsp;  
     - [27日 周一](#27日-周一)&emsp;&emsp;      [24日 周五](#24日-周五)&emsp;&emsp;    [23日 周四](#23日-周四)&emsp;&emsp;   [17日 周五](#17日-周五)
     - [16日 周四](#16日-周四)&emsp;&emsp;      [15日 周三](#15日-周三)&emsp;&emsp;    [14日 周二](#14日-周二)&emsp;&emsp;   [13日 周一](#13日-周一)
     - [9日 周四](#9日-周四)&emsp;&emsp;        [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)&emsp;&emsp;     [2日 周四](#2日-周四)
@@ -55,9 +55,14 @@
 
 
 # 2021年
-## 9月
-### 29日 周三
+## 10月
+### 1日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+
+## 9月
+### 30日 周四
+* [Probing Early Super-massive Black Hole Growth and Quasar Evolution with Near-infrared Spectroscopy of 37 Reionization-era Quasars at 6.3 < z <= 7.64](https://arxiv.org/abs/2109.13942) ([pdf](https://arxiv.org/pdf/2109.13942.pdf)): “We report the results of near-infrared spectroscopic observations of 37 quasars in the redshift range 6.3<z≤7.64, including 32 quasars at z>6.5, forming the largest quasar near-infrared spectral sample at this redshift...no significant redshift evolution of quasar broad emission lines and continuum slope, except for a blueshift of the CIV line.”
 
 ### 28日 周二
 * [The first supermassive black hole mass measurement in active galactic nuclei using the polarization of broad emission line Mg II](https://arxiv.org/abs/2109.12154) ([pdf](https://arxiv.org/pdf/2109.12154.pdf)): “ Here we present black hole measurements of SBS 1419+538 using spectropolarimetric observations in the Mg II spectral band. The observations are performed by 6m telescope of SAO RAS using SCORPIO-2.”
