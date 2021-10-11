@@ -56,8 +56,13 @@
 
 # 2021年
 ## 10月
+
+### 11日 周一
+* [Two striking head-tail galaxies in the galaxy cluster IIZW108: insights into transition to turbulence, magnetic fields and particle re-acceleration](https://arxiv.org/abs/2110.03705)([pdf](https://arxiv.org/pdf/2110.03705.pdf)):"We present deep JVLA observations at 1.4 GHz and 2.7 GHz (full polarization), as well as optical OmegaWINGS/WINGS and X-ray observations of two extended radio galaxies in the IIZW108 galaxy cluster at 𝑧 = 0.04889. These galaxies can be used as a laboratory to study gentle re-acceleration of relativistic electrons in galaxy jets via transition from laminar to turbulent motion."
+
 ### 8日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
 
 
 ## 9月
