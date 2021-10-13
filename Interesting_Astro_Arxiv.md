@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [10月](#10月)
-    - [11日 周一](#11日-周一)&emsp;&emsp;  
+    - [13日 周三](#13日-周三)&emsp;&emsp;      [11日 周一](#11日-周一)&emsp;&emsp;  
   - [9月](#9月) 
     - [30日 周四](#30日-周四)&emsp;&emsp;      [28日 周二](#28日-周二)&emsp;&emsp;  
     - [27日 周一](#27日-周一)&emsp;&emsp;      [24日 周五](#24日-周五)&emsp;&emsp;    [23日 周四](#23日-周四)&emsp;&emsp;   [17日 周五](#17日-周五)
@@ -49,7 +49,7 @@
   - [1月](#1月)
     - [29日 周五](#29日-周五)&emsp;&emsp;   [27日 周三](#27日-周三)
     - [26日 周二](#26日-周二)&emsp;&emsp;   [19日 周二](#19日-周二)&emsp;&emsp;    [18日 周一](#18日-周一)&emsp;&emsp;    [15日 周五](#15日-周五)
-    - [14日 周四](#14日-周四)&emsp;&emsp;   [13日 周三](#13日-周三)&emsp;&emsp;    [12日 周二](#12日-周二)&emsp;&emsp;    [11日 周一](#11日-周一-1)
+    - [14日 周四](#14日-周四)&emsp;&emsp;   [13日 周三](#13日-周三-1)&emsp;&emsp;    [12日 周二](#12日-周二)&emsp;&emsp;    [11日 周一](#11日-周一-1)
     - [8日 周五](#8日-周五)&emsp;&emsp;     [7日 周四](#7日-周四)&emsp;&emsp;      [6日 周三](#6日-周三)&emsp;&emsp;      [5日 周二](#5日-周二)
 
 
@@ -58,8 +58,11 @@
 
 # 2021年
 ## 10月
-### 12日 周二
+### 14日 周四
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 13日 周三
+* [Writing Scientific Papers in Astronomy](https://arxiv.org/abs/2110.05503) ([pdf](https://arxiv.org/pdf/2110.05503.pdf)): “We present a step-by-step guide to writing in astronomy. We concentrate on how to write scientific papers, and address various aspects including how to crystallise the ideas that underlie the research project, and how the paper is constructed considering the audience and the chosen journal. We also describe a number of grammar and spelling issues that often cause trouble to writers.”
 
 ### 11日 周一
 * [Two striking head-tail galaxies in the galaxy cluster IIZW108: insights into transition to turbulence, magnetic fields and particle re-acceleration](https://arxiv.org/abs/2110.03705)([pdf](https://arxiv.org/pdf/2110.03705.pdf)):"We present deep JVLA observations at 1.4 GHz and 2.7 GHz (full polarization), as well as optical OmegaWINGS/WINGS and X-ray observations of two extended radio galaxies in the IIZW108 galaxy cluster at 𝑧 = 0.04889. These galaxies can be used as a laboratory to study gentle re-acceleration of relativistic electrons in galaxy jets via transition from laminar to turbulent motion."
