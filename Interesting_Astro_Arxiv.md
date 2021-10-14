@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [10月](#10月)
-    - [13日 周三](#13日-周三)&emsp;&emsp;      [11日 周一](#11日-周一)&emsp;&emsp;  
+    - [14日 周四](#14日-周四)&emsp;&emsp;      [13日 周三](#13日-周三)&emsp;&emsp;      [11日 周一](#11日-周一)&emsp;&emsp;  
   - [9月](#9月) 
     - [30日 周四](#30日-周四)&emsp;&emsp;      [28日 周二](#28日-周二)&emsp;&emsp;  
     - [27日 周一](#27日-周一)&emsp;&emsp;      [24日 周五](#24日-周五)&emsp;&emsp;    [23日 周四](#23日-周四)&emsp;&emsp;   [17日 周五](#17日-周五)
@@ -58,8 +58,11 @@
 
 # 2021年
 ## 10月
-### 14日 周四
+### 15日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 14日 周四
+* [Coalescence of black hole--neutron star binaries](https://arxiv.org/abs/2110.06218) ([pdf](https://arxiv.org/pdf/2110.06218.pdf)): Review.
 
 ### 13日 周三
 * [Writing Scientific Papers in Astronomy](https://arxiv.org/abs/2110.05503) ([pdf](https://arxiv.org/pdf/2110.05503.pdf)): “We present a step-by-step guide to writing in astronomy. We concentrate on how to write scientific papers, and address various aspects including how to crystallise the ideas that underlie the research project, and how the paper is constructed considering the audience and the chosen journal. We also describe a number of grammar and spelling issues that often cause trouble to writers.”
