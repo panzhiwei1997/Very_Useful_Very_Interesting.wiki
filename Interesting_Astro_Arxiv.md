@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [10月](#10月)
-    - [18日 周一](#18日-周一)&emsp;&emsp;      [14日 周四](#14日-周四)&emsp;&emsp;    [13日 周三](#13日-周三)&emsp;&emsp;   [11日 周一](#11日-周一) 
+    - [19日 周二](#19日-周二)&emsp;&emsp;      [14日 周四](#14日-周四)&emsp;&emsp;    [13日 周三](#13日-周三)&emsp;&emsp;   [11日 周一](#11日-周一) 
   - [9月](#9月) 
     - [30日 周四](#30日-周四)&emsp;&emsp;      [28日 周二](#28日-周二)&emsp;&emsp;  
     - [27日 周一](#27日-周一)&emsp;&emsp;      [24日 周五](#24日-周五)&emsp;&emsp;    [23日 周四](#23日-周四)&emsp;&emsp;   [17日 周五](#17日-周五)
@@ -58,8 +58,11 @@
 
 # 2021年
 ## 10月
-### 18日 周一
+### 20日 周三
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 19日 周二
+* [Black holes](https://arxiv.org/abs/2110.08629) ([pdf](https://arxiv.org/pdf/2110.08629.pdf)): A simple review. “This entry describes how to weight and detect these three types of black holes, summarizes key research findings such as the universality of black hole accretion and black hole-galaxy co-evolution, and gives an outlook to what the next generation of observational facilities will provide.”
 
 ### 14日 周四
 * [Coalescence of black hole--neutron star binaries](https://arxiv.org/abs/2110.06218) ([pdf](https://arxiv.org/pdf/2110.06218.pdf)): Review.
