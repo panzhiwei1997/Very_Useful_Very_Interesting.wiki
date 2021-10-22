@@ -61,6 +61,8 @@
 ## 10月
 ### 20日 周三
 * [The Ionization and Destruction of Polycyclic Aromatic Hydrocarbons in Powerful Quasars](https://arxiv.org/abs/2110.09705) ([pdf](https://arxiv.org/pdf/2110.09705.pdf)): “PAHs can trace star formation activity in quasars with bolometric luminosities ≲10^46ergs−1...powerful AGNs preferentially destroy small grains and enhance the PAH ionization fraction.”
+### 20日 周三
+* [The Ionization and Destruction of Polycyclic Aromatic Hydrocarbons in Powerful Quasars](https://arxiv.org/abs/2110.09705) ([pdf](https://arxiv.org/pdf/2110.09705.pdf)): “PAHs can trace star formation activity in quasars with bolometric luminosities ≲10^46ergs−1...powerful AGNs preferentially destroy small grains and enhance the PAH ionization fraction.”
 
 ### 19日 周二
 * [Black holes](https://arxiv.org/abs/2110.08629) ([pdf](https://arxiv.org/pdf/2110.08629.pdf)): A simple review. “This entry describes how to weight and detect these three types of black holes, summarizes key research findings such as the universality of black hole accretion and black hole-galaxy co-evolution, and gives an outlook to what the next generation of observational facilities will provide.”
