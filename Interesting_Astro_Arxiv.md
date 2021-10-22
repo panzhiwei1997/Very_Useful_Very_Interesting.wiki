@@ -59,8 +59,9 @@
 
 # 2021年
 ## 10月
-### 20日 周三
-* [The Ionization and Destruction of Polycyclic Aromatic Hydrocarbons in Powerful Quasars](https://arxiv.org/abs/2110.09705) ([pdf](https://arxiv.org/pdf/2110.09705.pdf)): “PAHs can trace star formation activity in quasars with bolometric luminosities ≲10^46ergs−1...powerful AGNs preferentially destroy small grains and enhance the PAH ionization fraction.”
+### 22日 周五
+* [The origins of massive black holes](https://arxiv.org/abs/2110.10175) ([pdf](https://arxiv.org/pdf/2110.10175.pdf)): “ In this article we link three main topics: the channels of black hole seed formation, the journey from seeds to massive black holes, the diagnostics on the origins of MBHs.” Review.
+
 ### 20日 周三
 * [The Ionization and Destruction of Polycyclic Aromatic Hydrocarbons in Powerful Quasars](https://arxiv.org/abs/2110.09705) ([pdf](https://arxiv.org/pdf/2110.09705.pdf)): “PAHs can trace star formation activity in quasars with bolometric luminosities ≲10^46ergs−1...powerful AGNs preferentially destroy small grains and enhance the PAH ionization fraction.”
 
