@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [10月](#10月)
-    - [20日 周三](#20日-周三) 
+    - [22日 周五](#22日-周五)&emsp;&emsp;      [20日 周三](#20日-周三) 
     - [19日 周二](#19日-周二)&emsp;&emsp;      [14日 周四](#14日-周四)&emsp;&emsp;    [13日 周三](#13日-周三)&emsp;&emsp;   [11日 周一](#11日-周一) 
   - [9月](#9月) 
     - [30日 周四](#30日-周四)&emsp;&emsp;      [28日 周二](#28日-周二)&emsp;&emsp;  
@@ -59,8 +59,12 @@
 
 # 2021年
 ## 10月
+### 25日 周一
+* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
 ### 22日 周五
 * [The origins of massive black holes](https://arxiv.org/abs/2110.10175) ([pdf](https://arxiv.org/pdf/2110.10175.pdf)): “ In this article we link three main topics: the channels of black hole seed formation, the journey from seeds to massive black holes, the diagnostics on the origins of MBHs.” Review.
+* [Rapid growth of seed black holes during early bulge formation](https://arxiv.org/abs/2110.10693) ([pdf](https://arxiv.org/pdf/2110.10693.pdf)): “ We find that when a seed BH with M∙∼105 M⊙ is embedded in dense metal-poor gas (Z=0.01 Z⊙) with a density of ≳100 cm−3 and bulge stars with a total mass of M⋆≳100 M∙, a massive gaseous disk feeds the BH efficiently at rates of ≳0.3−1 M⊙ yr−1 and the BH mass increases nearly tenfold within ∼2 Myr...the existence of such overmassive BHs provides us a unique opportunity of detecting highly accreting seed BHs at z∼15 with AB magnitude of mAB∼26−29 mag at 2 μm (rest-frame 10 eV) by the upcoming observations by the James Webb Space Telescope and Nancy Grace Roman Space Telescope.”
 
 ### 20日 周三
 * [The Ionization and Destruction of Polycyclic Aromatic Hydrocarbons in Powerful Quasars](https://arxiv.org/abs/2110.09705) ([pdf](https://arxiv.org/pdf/2110.09705.pdf)): “PAHs can trace star formation activity in quasars with bolometric luminosities ≲10^46ergs−1...powerful AGNs preferentially destroy small grains and enhance the PAH ionization fraction.”
