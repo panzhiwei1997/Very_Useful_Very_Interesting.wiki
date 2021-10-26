@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [10月](#10月)
-    - [25日 周一](#25日-周一)&emsp;&emsp;      [22日 周五](#22日-周五)&emsp;&emsp;      [20日 周三](#20日-周三) 
+    - [26日 周二](#26日-周二)&emsp;&emsp;      [25日 周一](#25日-周一)&emsp;&emsp;    [22日 周五](#22日-周五)&emsp;&emsp;   [20日 周三](#20日-周三) 
     - [19日 周二](#19日-周二)&emsp;&emsp;      [14日 周四](#14日-周四)&emsp;&emsp;    [13日 周三](#13日-周三)&emsp;&emsp;   [11日 周一](#11日-周一) 
   - [9月](#9月) 
     - [30日 周四](#30日-周四)&emsp;&emsp;      [28日 周二](#28日-周二)&emsp;&emsp;  
@@ -59,8 +59,11 @@
 
 # 2021年
 ## 10月
-### 26日 周二
+### 27日 周三
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 26日 周二
+* [A Candidate Kiloparsec-scale Quasar Pair at z=5.66](https://arxiv.org/abs/2110.12315) ([pdf](https://arxiv.org/pdf/2110.12315.pdf)): “gives the first observational constraint on the pair fraction of z>5 quasars, fpair(r<30~pkpc)>0.3%.”
 
 ### 25日 周一
 * [Multimessenger Astronomy with Neutrinos](https://arxiv.org/abs/2110.11817) ([pdf](https://arxiv.org/pdf/2110.11817.pdf)): Review. "we will review the state-of-the-art, the recent observations, and the prospects and challenges for the near future. We will give special emphasis to the observation carried out with neutrino telescopes."
