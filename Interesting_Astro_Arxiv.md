@@ -49,7 +49,7 @@
     - [10日 周三](#10日-周三-1)&emsp;&emsp;   [5日 周五](#5日-周五-1)&emsp;&emsp;     [3日 周三](#3日-周三-1)&emsp;&emsp;    [1日 周一](#1日-周一-1)
   - [1月](#1月)
     - [29日 周五](#29日-周五)&emsp;&emsp;   [27日 周三](#27日-周三)
-    - [26日 周二](#26日-周二)&emsp;&emsp;   [19日 周二](#19日-周二)&emsp;&emsp;    [18日 周一](#18日-周一)&emsp;&emsp;    [15日 周五](#15日-周五)
+    - [26日 周二](#26日-周二-1)&emsp;&emsp;   [19日 周二](#19日-周二-1)&emsp;&emsp;    [18日 周一](#18日-周一)&emsp;&emsp;    [15日 周五](#15日-周五)
     - [14日 周四](#14日-周四-1)&emsp;&emsp;   [13日 周三](#13日-周三-1)&emsp;&emsp;    [12日 周二](#12日-周二)&emsp;&emsp;    [11日 周一](#11日-周一-1)
     - [8日 周五](#8日-周五)&emsp;&emsp;     [7日 周四](#7日-周四)&emsp;&emsp;      [6日 周三](#6日-周三)&emsp;&emsp;      [5日 周二](#5日-周二)
 
@@ -64,6 +64,7 @@
 
 ### 26日 周二
 * [A Candidate Kiloparsec-scale Quasar Pair at z=5.66](https://arxiv.org/abs/2110.12315) ([pdf](https://arxiv.org/pdf/2110.12315.pdf)): “gives the first observational constraint on the pair fraction of z>5 quasars, fpair(r<30~pkpc)>0.3%.”
+* [The First Interstellar Astronauts Will Not Be Human](https://arxiv.org/abs/2110.13080) ([pdf](https://arxiv.org/pdf/2110.13080.pdf)): 未来可以将生物装在无人飞船上运往其他恒星系，这些生物需要具备低代谢率、隐生能力（Cryptobiotic capability）、高辐射忍耐力。作者认为符合条件的生物有 水熊、秀丽线虫、单细胞有机体、轮虫等。
 
 ### 25日 周一
 * [Multimessenger Astronomy with Neutrinos](https://arxiv.org/abs/2110.11817) ([pdf](https://arxiv.org/pdf/2110.11817.pdf)): Review. "we will review the state-of-the-art, the recent observations, and the prospects and challenges for the near future. We will give special emphasis to the observation carried out with neutrino telescopes."
