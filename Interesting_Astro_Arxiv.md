@@ -6,6 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [10月](#10月)
+    - [27日 周三](#27日-周三)
     - [26日 周二](#26日-周二)&emsp;&emsp;      [25日 周一](#25日-周一)&emsp;&emsp;    [22日 周五](#22日-周五)&emsp;&emsp;   [20日 周三](#20日-周三) 
     - [19日 周二](#19日-周二)&emsp;&emsp;      [14日 周四](#14日-周四)&emsp;&emsp;    [13日 周三](#13日-周三)&emsp;&emsp;   [11日 周一](#11日-周一) 
   - [9月](#9月) 
@@ -48,7 +49,7 @@
     - [19日 周五](#19日-周五-1)&emsp;&emsp;   [18日 周四](#18日-周四-1)&emsp;&emsp;   [17日 周三](#17日-周三-1)&emsp;&emsp;  [16日 周二](#16日-周二-1)
     - [10日 周三](#10日-周三-1)&emsp;&emsp;   [5日 周五](#5日-周五-1)&emsp;&emsp;     [3日 周三](#3日-周三-1)&emsp;&emsp;    [1日 周一](#1日-周一-1)
   - [1月](#1月)
-    - [29日 周五](#29日-周五)&emsp;&emsp;   [27日 周三](#27日-周三)
+    - [29日 周五](#29日-周五)&emsp;&emsp;   [27日 周三](#27日-周三-1)
     - [26日 周二](#26日-周二-1)&emsp;&emsp;   [19日 周二](#19日-周二-1)&emsp;&emsp;    [18日 周一](#18日-周一)&emsp;&emsp;    [15日 周五](#15日-周五)
     - [14日 周四](#14日-周四-1)&emsp;&emsp;   [13日 周三](#13日-周三-1)&emsp;&emsp;    [12日 周二](#12日-周二)&emsp;&emsp;    [11日 周一](#11日-周一-1)
     - [8日 周五](#8日-周五)&emsp;&emsp;     [7日 周四](#7日-周四)&emsp;&emsp;      [6日 周三](#6日-周三)&emsp;&emsp;      [5日 周二](#5日-周二)
@@ -59,8 +60,11 @@
 
 # 2021年
 ## 10月
-### 27日 周三
+### 28日 周四
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 27日 周三
+* [Galaxy Formation and Reionization: Key Unknowns and Expected Breakthroughs by the James Webb Space Telescope](https://arxiv.org/abs/2110.13160) ([pdf](https://arxiv.org/pdf/2110.13160.pdf)): Annual Review. （This review summarizes our current knowledge of the role of galaxies in reionizing intergalactic hydrogen ahead of JWST...We identify outstanding questions in the field that JWST can address）
 
 ### 26日 周二
 * [A Candidate Kiloparsec-scale Quasar Pair at z=5.66](https://arxiv.org/abs/2110.12315) ([pdf](https://arxiv.org/pdf/2110.12315.pdf)): “gives the first observational constraint on the pair fraction of z>5 quasars, fpair(r<30~pkpc)>0.3%.”
