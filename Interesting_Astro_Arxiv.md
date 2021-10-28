@@ -65,6 +65,7 @@
 
 ### 28日 周四
 * [COSMOS2020: A panchromatic view of the Universe to z∼10 from two complementary catalogs](https://arxiv.org/abs/2110.13923) ([pdf](https://arxiv.org/pdf/2110.13923.pdf)): “Source detection and multi-wavelength photometry is performed for 1.7 million sources across the 2deg2 of the COSMOS field, ∼966,000 of which are measured with all available broad-band data using both traditional aperture photometric methods and a new profile-fitting photometric extraction tool, The Farmer, which we have developed.”
+* [Metrics of research impact in astronomy: Predicting later impact from metrics measured 10-15 years after the PhD](https://arxiv.org/abs/2110.14115) ([pdf](https://arxiv.org/pdf/2110.14115.pdf)): “This paper calibrates how metrics derivable from the SAO/NASA Astrophysics Data System can be used to estimate the future impact of astronomy research careers and thereby to inform decisions on resource allocation such as job hires and tenure decisions. ”
 
 ### 27日 周三
 * [Galaxy Formation and Reionization: Key Unknowns and Expected Breakthroughs by the James Webb Space Telescope](https://arxiv.org/abs/2110.13160) ([pdf](https://arxiv.org/pdf/2110.13160.pdf)): Annual Review. （This review summarizes our current knowledge of the role of galaxies in reionizing intergalactic hydrogen ahead of JWST...We identify outstanding questions in the field that JWST can address）
