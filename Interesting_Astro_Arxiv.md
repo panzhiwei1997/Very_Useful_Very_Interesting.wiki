@@ -60,10 +60,11 @@
 
 # 2021年
 ## 10月
-### 28日 周四
+### 29日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
 ### 28日 周四
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+* [COSMOS2020: A panchromatic view of the Universe to z∼10 from two complementary catalogs](https://arxiv.org/abs/2110.13923) ([pdf](https://arxiv.org/pdf/2110.13923.pdf)): “Source detection and multi-wavelength photometry is performed for 1.7 million sources across the 2deg2 of the COSMOS field, ∼966,000 of which are measured with all available broad-band data using both traditional aperture photometric methods and a new profile-fitting photometric extraction tool, The Farmer, which we have developed.”
 
 ### 27日 周三
 * [Galaxy Formation and Reionization: Key Unknowns and Expected Breakthroughs by the James Webb Space Telescope](https://arxiv.org/abs/2110.13160) ([pdf](https://arxiv.org/pdf/2110.13160.pdf)): Annual Review. （This review summarizes our current knowledge of the role of galaxies in reionizing intergalactic hydrogen ahead of JWST...We identify outstanding questions in the field that JWST can address）
