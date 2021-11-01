@@ -6,6 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [11月](#11月)
+    - [1日 周一](#1日-周一)
   - [10月](#10月)
     - [28日 周四](#28日-周四)&emsp;&emsp;      [27日 周三](#27日-周三)
     - [26日 周二](#26日-周二)&emsp;&emsp;      [25日 周一](#25日-周一)&emsp;&emsp;    [22日 周五](#22日-周五)&emsp;&emsp;   [20日 周三](#20日-周三) 
@@ -44,7 +45,7 @@
     - [23日 周二](#23日-周二)&emsp;&emsp;   [22日 周一](#22日-周一)&emsp;&emsp;   [19日 周五](#19日-周五)&emsp;&emsp;   [18日 周四](#18日-周四)
     - [17日 周三](#17日-周三)&emsp;&emsp;   [16日 周二](#16日-周二)&emsp;&emsp;   [15日 周一](#15日-周一)&emsp;&emsp;   [11日 周四](#11日-周四)
     - [10日 周三](#10日-周三)&emsp;&emsp;   [9日 周二](#9日-周二)&emsp;&emsp;     [8日 周一](#8日-周一)&emsp;&emsp;     [5日 周五](#5日-周五)
-    - [4日 周四](#4日-周四)&emsp;&emsp;     [3日 周三](#3日-周三)&emsp;&emsp;     [2日 周二](#2日-周二)&emsp;&emsp;     [1日 周一](#1日-周一)
+    - [4日 周四](#4日-周四)&emsp;&emsp;     [3日 周三](#3日-周三)&emsp;&emsp;     [2日 周二](#2日-周二)&emsp;&emsp;     [1日 周一](#1日-周一-1)
   - [2月](#2月)
     - [26日 周五](#26日-周五-1)&emsp;&emsp;   [24日 周三](#24日-周三-1)&emsp;&emsp;   [22日 周一](#22日-周一-1)
     - [19日 周五](#19日-周五-1)&emsp;&emsp;   [18日 周四](#18日-周四-1)&emsp;&emsp;   [17日 周三](#17日-周三-1)&emsp;&emsp;  [16日 周二](#16日-周二-1)
@@ -60,10 +61,14 @@
 
 
 # 2021年
-## 10月
-### 29日 周五
+## 11月
+### 2日 周二
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
+### 1日 周一
+* [On measuring the Hubble constant with X-ray reverberation mapping of active galactic nuclei](https://arxiv.org/abs/2110.15651) ([pdf](https://arxiv.org/pdf/2110.15651.pdf)): “X-ray photons originally emitted from the `corona' close to the black hole irradiate the accretion disc and are re-emitted with a characteristic `reflection' spectrum...Simultaneously modelling the X-ray spectrum and the time delays between photons of different energies therefore constrains the intrinsic reflected luminosity, and the distance follows from the observed reflected flux. Alternatively, the distance can be measured from the X-ray spectrum alone if the black hole mass is known...We simulate a synthetic observation that we fit with our new model, and find that this technique applied to a sample of ∼25 AGNs can be used to measure the Hubble constant with a 3σ statistical uncertainty of ∼6 km s−1Mpc−1”
+
+## 10月
 ### 28日 周四
 * [COSMOS2020: A panchromatic view of the Universe to z∼10 from two complementary catalogs](https://arxiv.org/abs/2110.13923) ([pdf](https://arxiv.org/pdf/2110.13923.pdf)): “Source detection and multi-wavelength photometry is performed for 1.7 million sources across the 2deg2 of the COSMOS field, ∼966,000 of which are measured with all available broad-band data using both traditional aperture photometric methods and a new profile-fitting photometric extraction tool, The Farmer, which we have developed.”
 * [Metrics of research impact in astronomy: Predicting later impact from metrics measured 10-15 years after the PhD](https://arxiv.org/abs/2110.14115) ([pdf](https://arxiv.org/pdf/2110.14115.pdf)): “This paper calibrates how metrics derivable from the SAO/NASA Astrophysics Data System can be used to estimate the future impact of astronomy research careers and thereby to inform decisions on resource allocation such as job hires and tenure decisions. ”
