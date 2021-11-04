@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [11月](#11月)
-    - [2日 周二](#2日-周二)&emsp;&emsp;        [1日 周一](#1日-周一)
+    - [4日 周四](#4日-周四)&emsp;&emsp;        [2日 周二](#2日-周二)&emsp;&emsp;      [1日 周一](#1日-周一)
   - [10月](#10月)
     - [28日 周四](#28日-周四)&emsp;&emsp;      [27日 周三](#27日-周三)
     - [26日 周二](#26日-周二)&emsp;&emsp;      [25日 周一](#25日-周一)&emsp;&emsp;    [22日 周五](#22日-周五)&emsp;&emsp;   [20日 周三](#20日-周三) 
@@ -45,7 +45,7 @@
     - [23日 周二](#23日-周二)&emsp;&emsp;   [22日 周一](#22日-周一)&emsp;&emsp;   [19日 周五](#19日-周五)&emsp;&emsp;   [18日 周四](#18日-周四)
     - [17日 周三](#17日-周三)&emsp;&emsp;   [16日 周二](#16日-周二)&emsp;&emsp;   [15日 周一](#15日-周一)&emsp;&emsp;   [11日 周四](#11日-周四)
     - [10日 周三](#10日-周三)&emsp;&emsp;   [9日 周二](#9日-周二)&emsp;&emsp;     [8日 周一](#8日-周一)&emsp;&emsp;     [5日 周五](#5日-周五)
-    - [4日 周四](#4日-周四)&emsp;&emsp;     [3日 周三](#3日-周三)&emsp;&emsp;     [2日 周二](#2日-周二-1)&emsp;&emsp;     [1日 周一](#1日-周一-2)
+    - [4日 周四](#4日-周四-1)&emsp;&emsp;     [3日 周三](#3日-周三)&emsp;&emsp;     [2日 周二](#2日-周二-1)&emsp;&emsp;     [1日 周一](#1日-周一-2)
   - [2月](#2月)
     - [26日 周五](#26日-周五-1)&emsp;&emsp;   [24日 周三](#24日-周三-1)&emsp;&emsp;   [22日 周一](#22日-周一-1)
     - [19日 周五](#19日-周五-1)&emsp;&emsp;   [18日 周四](#18日-周四-1)&emsp;&emsp;   [17日 周三](#17日-周三-1)&emsp;&emsp;  [16日 周二](#16日-周二-1)
@@ -62,8 +62,11 @@
 
 # 2021年
 ## 11月
-### 3日 周三
+### 5日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 4日 周四
+* [Identification of single spectral lines in large spectroscopic surveys using UMLAUT: an Unsupervised Machine Learning Algorithm based on Unbiased Topology](https://arxiv.org/abs/2111.01807) ([pdf](https://arxiv.org/pdf/2111.01807.pdf)): “ We developed a freely available unsupervised machine-learning algorithm based on unbiased topology (UMLAUT) that can be used in a very wide variety of contexts, including the identification of single emission lines. To this purpose, the algorithm combines different sources of information, such as the apparent magnitude, size and color of the emitting source, and the equivalent width and wavelength of the detected line.”
 
 ### 2日 周二
 * [Brief Review of Recent Advances in Understanding Dark Matter and Dark Energy](https://arxiv.org/abs/2111.00363) ([pdf](https://arxiv.org/pdf/2111.00363.pdf)): “in section devoted to particle dark matter we overview recent publications on sterile neutrinos, self-interacting dark matter, dibarions, dark matter from primordial bubbles, primordial black holes as dark matter, axions escaping from neutron stars, and dark and usual matter interacting via the fifth dimension...overview the second flavor of hydrogen atoms...modified Newtonian dynamics and modifications of the strong equivalence principles. We also consider exotic compact objects, primordial black holes, and retardation effects.Finally, we review recent studies on the cause of dark energy effects”
