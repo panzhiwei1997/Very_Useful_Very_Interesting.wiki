@@ -62,10 +62,11 @@
 
 # 2021年
 ## 11月
-### 5日 周五
+### 8日 周一
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
 ### 5日 周五
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+* [prose: A Python framework for modular astronomical images processing](https://arxiv.org/abs/2111.02814) ([pdf](https://arxiv.org/pdf/2111.02814.pdf)): “To reduce and analyze astronomical images, astronomers can rely on a wide range of libraries providing low-level implementations of legacy algorithms. However, combining these routines into robust and functional pipelines requires a major effort which often ends up in instrument-specific and poorly maintainable tools, yielding products that suffer from a low-level of reproducibility and portability. In this context, we present prose, a Python framework to build modular and maintainable image processing pipelines.”
 
 ### 4日 周四
 * [Identification of single spectral lines in large spectroscopic surveys using UMLAUT: an Unsupervised Machine Learning Algorithm based on Unbiased Topology](https://arxiv.org/abs/2111.01807) ([pdf](https://arxiv.org/pdf/2111.01807.pdf)): “ We developed a freely available unsupervised machine-learning algorithm based on unbiased topology (UMLAUT) that can be used in a very wide variety of contexts, including the identification of single emission lines. To this purpose, the algorithm combines different sources of information, such as the apparent magnitude, size and color of the emitting source, and the equivalent width and wavelength of the detected line.”
