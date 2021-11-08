@@ -6,6 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [11月](#11月)
+    - [8日 周一](#8日-周一)
     - [5日 周五](#5日-周五)&emsp;&emsp;        [4日 周四](#4日-周四)&emsp;&emsp;      [2日 周二](#2日-周二)&emsp;&emsp;     [1日 周一](#1日-周一)
   - [10月](#10月)
     - [28日 周四](#28日-周四)&emsp;&emsp;      [27日 周三](#27日-周三)
@@ -44,7 +45,7 @@
     - [29日 周一](#29日-周一)&emsp;&emsp;   [26日 周五](#26日-周五)&emsp;&emsp;   [24日 周三](#24日-周三)
     - [23日 周二](#23日-周二)&emsp;&emsp;   [22日 周一](#22日-周一)&emsp;&emsp;   [19日 周五](#19日-周五)&emsp;&emsp;   [18日 周四](#18日-周四)
     - [17日 周三](#17日-周三)&emsp;&emsp;   [16日 周二](#16日-周二)&emsp;&emsp;   [15日 周一](#15日-周一)&emsp;&emsp;   [11日 周四](#11日-周四)
-    - [10日 周三](#10日-周三)&emsp;&emsp;   [9日 周二](#9日-周二)&emsp;&emsp;     [8日 周一](#8日-周一)&emsp;&emsp;     [5日 周五](#5日-周五-2)
+    - [10日 周三](#10日-周三)&emsp;&emsp;   [9日 周二](#9日-周二)&emsp;&emsp;     [8日 周一](#8日-周一-1)&emsp;&emsp;     [5日 周五](#5日-周五-2)
     - [4日 周四](#4日-周四-1)&emsp;&emsp;     [3日 周三](#3日-周三)&emsp;&emsp;     [2日 周二](#2日-周二-1)&emsp;&emsp;     [1日 周一](#1日-周一-2)
   - [2月](#2月)
     - [26日 周五](#26日-周五-1)&emsp;&emsp;   [24日 周三](#24日-周三-1)&emsp;&emsp;   [22日 周一](#22日-周一-1)
@@ -62,8 +63,11 @@
 
 # 2021年
 ## 11月
-### 8日 周一
+### 9日 周二
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 8日 周一
+* [The Relation between Morphological Asymmetry and Nuclear Activity in Low-redshift Galaxies](https://arxiv.org/abs/2111.03558) ([pdf](https://arxiv.org/pdf/2111.03558.pdf)): "The AGNs, comprising 245 type 1 and 4514 type 2 objects, are compared with 4537 star-forming galaxies matched in redshift and stellar mass...The level of AGN activity does not correlate with asymmetry, not even among the major merger candidates."
 
 ### 5日 周五
 * [prose: A Python framework for modular astronomical images processing](https://arxiv.org/abs/2111.02814) ([pdf](https://arxiv.org/pdf/2111.02814.pdf)): “To reduce and analyze astronomical images, astronomers can rely on a wide range of libraries providing low-level implementations of legacy algorithms. However, combining these routines into robust and functional pipelines requires a major effort which often ends up in instrument-specific and poorly maintainable tools, yielding products that suffer from a low-level of reproducibility and portability. In this context, we present prose, a Python framework to build modular and maintainable image processing pipelines.”
