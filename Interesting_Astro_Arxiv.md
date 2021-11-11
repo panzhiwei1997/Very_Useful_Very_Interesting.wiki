@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [11月](#11月)
-    - [8日 周一](#8日-周一)
+    - [11日 周四](#11日-周四)&emsp;&emsp;      [8日 周一](#8日-周一)
     - [5日 周五](#5日-周五)&emsp;&emsp;        [4日 周四](#4日-周四)&emsp;&emsp;      [2日 周二](#2日-周二)&emsp;&emsp;     [1日 周一](#1日-周一)
   - [10月](#10月)
     - [28日 周四](#28日-周四)&emsp;&emsp;      [27日 周三](#27日-周三)
@@ -44,7 +44,7 @@
   - [3月](#3月)
     - [29日 周一](#29日-周一)&emsp;&emsp;   [26日 周五](#26日-周五)&emsp;&emsp;   [24日 周三](#24日-周三)
     - [23日 周二](#23日-周二)&emsp;&emsp;   [22日 周一](#22日-周一)&emsp;&emsp;   [19日 周五](#19日-周五)&emsp;&emsp;   [18日 周四](#18日-周四)
-    - [17日 周三](#17日-周三)&emsp;&emsp;   [16日 周二](#16日-周二)&emsp;&emsp;   [15日 周一](#15日-周一)&emsp;&emsp;   [11日 周四](#11日-周四)
+    - [17日 周三](#17日-周三)&emsp;&emsp;   [16日 周二](#16日-周二)&emsp;&emsp;   [15日 周一](#15日-周一)&emsp;&emsp;   [11日 周四](#11日-周四-1)
     - [10日 周三](#10日-周三)&emsp;&emsp;   [9日 周二](#9日-周二)&emsp;&emsp;     [8日 周一](#8日-周一-1)&emsp;&emsp;     [5日 周五](#5日-周五-2)
     - [4日 周四](#4日-周四-1)&emsp;&emsp;     [3日 周三](#3日-周三)&emsp;&emsp;     [2日 周二](#2日-周二-1)&emsp;&emsp;     [1日 周一](#1日-周一-2)
   - [2月](#2月)
@@ -54,7 +54,7 @@
   - [1月](#1月)
     - [29日 周五](#29日-周五)&emsp;&emsp;   [27日 周三](#27日-周三-1)
     - [26日 周二](#26日-周二-1)&emsp;&emsp;   [19日 周二](#19日-周二-1)&emsp;&emsp;    [18日 周一](#18日-周一)&emsp;&emsp;    [15日 周五](#15日-周五)
-    - [14日 周四](#14日-周四-1)&emsp;&emsp;   [13日 周三](#13日-周三-1)&emsp;&emsp;    [12日 周二](#12日-周二)&emsp;&emsp;    [11日 周一](#11日-周一-1)
+    - [14日 周四](#14日-周四-1)&emsp;&emsp;   [13日 周三](#13日-周三-1)&emsp;&emsp;   [12日 周二](#12日-周二)&emsp;&emsp;    [11日 周一](#11日-周一-1)
     - [8日 周五](#8日-周五)&emsp;&emsp;     [7日 周四](#7日-周四)&emsp;&emsp;      [6日 周三](#6日-周三)&emsp;&emsp;      [5日 周二](#5日-周二)
 
 
@@ -63,8 +63,11 @@
 
 # 2021年
 ## 11月
-### 10日 周三
+### 12日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 11日 周四
+* [Conditions for direct black hole seed collapse near a radio-loud quasar 1 Gyr after the Big Bang](https://arxiv.org/abs/2111.05446) ([pdf](https://arxiv.org/pdf/2111.05446.pdf)): “...in the field at z~6-7, we show that the SDSS J0836+0054 field is among the densest structures known at these redshifts...We conclude that the environment of SDSS J0836+0054 resembles, at least qualitatively, the type of conditions that may have spurred the direct collapse of a massive black hole seed according to recent theory.”
 
 ### 8日 周一
 * [The Relation between Morphological Asymmetry and Nuclear Activity in Low-redshift Galaxies](https://arxiv.org/abs/2111.03558) ([pdf](https://arxiv.org/pdf/2111.03558.pdf)): "The AGNs, comprising 245 type 1 and 4514 type 2 objects, are compared with 4537 star-forming galaxies matched in redshift and stellar mass...The level of AGN activity does not correlate with asymmetry, not even among the major merger candidates."
