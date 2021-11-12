@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [11月](#11月)
-    - [11日 周四](#11日-周四)&emsp;&emsp;      [8日 周一](#8日-周一)
+    - [12日 周五](#12日-周五)&emsp;&emsp;      [11日 周四](#11日-周四)&emsp;&emsp;    [8日 周一](#8日-周一)
     - [5日 周五](#5日-周五)&emsp;&emsp;        [4日 周四](#4日-周四)&emsp;&emsp;      [2日 周二](#2日-周二)&emsp;&emsp;     [1日 周一](#1日-周一)
   - [10月](#10月)
     - [28日 周四](#28日-周四)&emsp;&emsp;      [27日 周三](#27日-周三)
@@ -63,8 +63,11 @@
 
 # 2021年
 ## 11月
-### 12日 周五
+### 15日 周一
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 12日 周五
+* [X-Ray Evidence Against the Hypothesis that the Hyper-Luminous z=6.3 Quasar J0100+2802 is Lensed](https://arxiv.org/abs/2111.05860) ([pdf](https://arxiv.org/pdf/2111.05860.pdf)): “The z=6.327 quasar SDSS J010013.02+280225.8 (hereafter J0100+2802) is believed to be powered by a black hole more massive than 1010 M⊙, making it the most massive black hole known in the first billion years of the Universe. However, recent high-resolution ALMA imaging shows four structures at the location of this quasar, potentially implying that it is lensed with a magnification of μ∼450 and thus its black hole is significantly less massive...we re-analyzed archival XMM-Newton observations...J0100+2802's X-ray flux is consistent with the no-lensing scenario.”
 
 ### 11日 周四
 * [Conditions for direct black hole seed collapse near a radio-loud quasar 1 Gyr after the Big Bang](https://arxiv.org/abs/2111.05446) ([pdf](https://arxiv.org/pdf/2111.05446.pdf)): “...in the field at z~6-7, we show that the SDSS J0836+0054 field is among the densest structures known at these redshifts...We conclude that the environment of SDSS J0836+0054 resembles, at least qualitatively, the type of conditions that may have spurred the direct collapse of a massive black hole seed according to recent theory.”
