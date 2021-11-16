@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [11月](#11月)
-    - [12日 周五](#12日-周五)&emsp;&emsp;      [11日 周四](#11日-周四)&emsp;&emsp;    [8日 周一](#8日-周一)
+    - [16日 周二](#16日-周二)&emsp;&emsp;      [12日 周五](#12日-周五)&emsp;&emsp;    [11日 周四](#11日-周四)&emsp;&emsp;   [8日 周一](#8日-周一)
     - [5日 周五](#5日-周五)&emsp;&emsp;        [4日 周四](#4日-周四)&emsp;&emsp;      [2日 周二](#2日-周二)&emsp;&emsp;     [1日 周一](#1日-周一)
   - [10月](#10月)
     - [28日 周四](#28日-周四)&emsp;&emsp;      [27日 周三](#27日-周三)
@@ -44,7 +44,7 @@
   - [3月](#3月)
     - [29日 周一](#29日-周一)&emsp;&emsp;   [26日 周五](#26日-周五)&emsp;&emsp;   [24日 周三](#24日-周三)
     - [23日 周二](#23日-周二)&emsp;&emsp;   [22日 周一](#22日-周一)&emsp;&emsp;   [19日 周五](#19日-周五)&emsp;&emsp;   [18日 周四](#18日-周四)
-    - [17日 周三](#17日-周三)&emsp;&emsp;   [16日 周二](#16日-周二)&emsp;&emsp;   [15日 周一](#15日-周一)&emsp;&emsp;   [11日 周四](#11日-周四-1)
+    - [17日 周三](#17日-周三)&emsp;&emsp;   [16日 周二](#16日-周二-2)&emsp;&emsp;   [15日 周一](#15日-周一)&emsp;&emsp;   [11日 周四](#11日-周四-1)
     - [10日 周三](#10日-周三)&emsp;&emsp;   [9日 周二](#9日-周二)&emsp;&emsp;     [8日 周一](#8日-周一-1)&emsp;&emsp;     [5日 周五](#5日-周五-2)
     - [4日 周四](#4日-周四-1)&emsp;&emsp;     [3日 周三](#3日-周三)&emsp;&emsp;     [2日 周二](#2日-周二-1)&emsp;&emsp;     [1日 周一](#1日-周一-2)
   - [2月](#2月)
@@ -63,8 +63,11 @@
 
 # 2021年
 ## 11月
-### 16日 周二
+### 17日 周三
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 16日 周二
+* [Extreme Variability Quasars in Their Various States. I: The sample selection and composite SDSS spectra](https://arxiv.org/abs/2111.07057) ([pdf](https://arxiv.org/pdf/2111.07057.pdf)): "we construct the largest-ever sample of 14,012 EVQs using photometric data spanning over > 15 years from SDSS and Pan-STARRS1...We find EVQs exhibit clearly bluer (redder) SDSS spectra during bright (dim) states, consistent with the "bluer-when-brighter" trend widely seen in normal quasars.We further find the line EWs of broad MgII, CIV and OIII (but not broad Hb which is yet puzzling) gradually decrease from dim state to bright state, similar to the so-called intrinsic Baldwin effect commonly seen in normal AGNs...Our findings support the hypothesis that EVQs are in the tail of a broad distribution of quasar properties, but not a distinct population."
 
 ### 12日 周五
 * [X-Ray Evidence Against the Hypothesis that the Hyper-Luminous z=6.3 Quasar J0100+2802 is Lensed](https://arxiv.org/abs/2111.05860) ([pdf](https://arxiv.org/pdf/2111.05860.pdf)): “The z=6.327 quasar SDSS J010013.02+280225.8 (hereafter J0100+2802) is believed to be powered by a black hole more massive than 1010 M⊙, making it the most massive black hole known in the first billion years of the Universe. However, recent high-resolution ALMA imaging shows four structures at the location of this quasar, potentially implying that it is lensed with a magnification of μ∼450 and thus its black hole is significantly less massive...we re-analyzed archival XMM-Newton observations...J0100+2802's X-ray flux is consistent with the no-lensing scenario.”
