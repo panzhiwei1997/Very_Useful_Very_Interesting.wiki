@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [11月](#11月)
-    - [22日 周一](#22日-周一)&emsp;&emsp;      [19日 周五](#19日-周五)&emsp;&emsp; 
+    - [25日 周四](#25日-周四)&emsp;&emsp;      [22日 周一](#22日-周一)&emsp;&emsp;    [19日 周五](#19日-周五)&emsp;&emsp; 
     - [16日 周二](#16日-周二)&emsp;&emsp;      [12日 周五](#12日-周五)&emsp;&emsp;    [11日 周四](#11日-周四)&emsp;&emsp;   [8日 周一](#8日-周一)
     - [5日 周五](#5日-周五)&emsp;&emsp;        [4日 周四](#4日-周四)&emsp;&emsp;      [2日 周二](#2日-周二)&emsp;&emsp;     [1日 周一](#1日-周一)
   - [10月](#10月)
@@ -64,8 +64,11 @@
 
 # 2021年
 ## 11月
-### 25日 周四
+### 26日 周五
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 25日 周四
+* [Citation method, please? A case study in astrophysics](https://arxiv.org/abs/2111.12574) ([pdf](https://arxiv.org/pdf/2111.12574.pdf)): “only 41% of the 135 code sites examined for use of these files had citation information in any form available. The lack of such information creates an obstacle for article authors to provide credit to software creators, thus hindering citation of and recognition for computational contributions to research and the scientists who develop and maintain software.”
 
 ### 22日 周一
 * [Stellar populations in local AGNs: evidence for enhanced star formation in the inner 100pc](https://arxiv.org/abs/2111.10036 ([pdf](https://arxiv.org/pdf/2111.10036.pdf)): “we analyzed the inner 500×500pc of a sample of 14 Seyfert galaxies using GMOS and MUSE integral field spectroscopy... AGN phenomenon is usually related to a recent star formation episode in the circumnuclear region.”
