@@ -70,6 +70,9 @@
 ### 25日 周四
 * [Citation method, please? A case study in astrophysics](https://arxiv.org/abs/2111.12574) ([pdf](https://arxiv.org/pdf/2111.12574.pdf)): “only 41% of the 135 code sites examined for use of these files had citation information in any form available. The lack of such information creates an obstacle for article authors to provide credit to software creators, thus hindering citation of and recognition for computational contributions to research and the scientists who develop and maintain software.”
 
+* [Bias in apparent dispersion measure due to de-magnification of plasma lensing on background radio sources](https://arxiv.org/abs/2111.12216)([pdf](https://arxiv.org/pdf/2111.12216)):
+plasma 也可以产生“透镜”效应啊
+
 ### 22日 周一
 * [Stellar populations in local AGNs: evidence for enhanced star formation in the inner 100pc](https://arxiv.org/abs/2111.10036 ([pdf](https://arxiv.org/pdf/2111.10036.pdf)): “we analyzed the inner 500×500pc of a sample of 14 Seyfert galaxies using GMOS and MUSE integral field spectroscopy... AGN phenomenon is usually related to a recent star formation episode in the circumnuclear region.”
 
