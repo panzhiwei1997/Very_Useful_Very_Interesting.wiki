@@ -64,8 +64,11 @@
 
 # 2021年
 ## 11月
-### 29日 周一
+### 30日 周二
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 29日 周一
+* [A Uniformly Selected, Southern-Sky 6dF, Optical AGN Catalog](https://arxiv.org/abs/2111.13217) ([pdf](https://arxiv.org/pdf/2111.13217.pdf)): “We have constructed a catalog of active galactic nuclei (AGNs) with z<0.13, based on optical spectroscopy, from the parent sample of galaxies in the 6dF galaxy survey (Final Release of 6dFGS), a census of the Southern hemisphere...Our AGN catalog consists of 3109 broad line AGNs and 12,156 narrow line AGNs...”
 
 ### 25日 周四
 * [Citation method, please? A case study in astrophysics](https://arxiv.org/abs/2111.12574) ([pdf](https://arxiv.org/pdf/2111.12574.pdf)): “only 41% of the 135 code sites examined for use of these files had citation information in any form available. The lack of such information creates an obstacle for article authors to provide credit to software creators, thus hindering citation of and recognition for computational contributions to research and the scientists who develop and maintain software.”
