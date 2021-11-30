@@ -6,7 +6,8 @@
 # 目录
 - [2021年](#2021年)
   - [11月](#11月)
-    - [25日 周四](#25日-周四)&emsp;&emsp;      [22日 周一](#22日-周一)&emsp;&emsp;    [19日 周五](#19日-周五)&emsp;&emsp; 
+    - [30日 周二](#30日-周二)&emsp;&emsp;
+    - [29日 周一](#29日-周一)&emsp;&emsp;      [25日 周四](#25日-周四)&emsp;&emsp;    [22日 周一](#22日-周一)&emsp;&emsp;   [19日 周五](#19日-周五)
     - [16日 周二](#16日-周二)&emsp;&emsp;      [12日 周五](#12日-周五)&emsp;&emsp;    [11日 周四](#11日-周四)&emsp;&emsp;   [8日 周一](#8日-周一)
     - [5日 周五](#5日-周五)&emsp;&emsp;        [4日 周四](#4日-周四)&emsp;&emsp;      [2日 周二](#2日-周二)&emsp;&emsp;     [1日 周一](#1日-周一)
   - [10月](#10月)
@@ -43,7 +44,7 @@
     - [19日 周一](#19日-周一-1)&emsp;&emsp;   [16日 周五](#16日-周五-1)&emsp;&emsp;   [15日 周四](#15日-周四-1)&emsp;&emsp;  [13日 周二](#13日-周二-1)   
     - [7日 周三](#7日-周三-1)&emsp;&emsp;     [6日 周二](#6日-周二-1)&emsp;&emsp;     [2日 周五](#2日-周五-1)&emsp;&emsp;    [1日 周四](#1日-周四-1)
   - [3月](#3月)
-    - [29日 周一](#29日-周一)&emsp;&emsp;   [26日 周五](#26日-周五)&emsp;&emsp;   [24日 周三](#24日-周三)
+    - [29日 周一](#29日-周一-1)&emsp;&emsp;   [26日 周五](#26日-周五)&emsp;&emsp;   [24日 周三](#24日-周三)
     - [23日 周二](#23日-周二)&emsp;&emsp;   [22日 周一](#22日-周一-2)&emsp;&emsp;   [19日 周五](#19日-周五-2)&emsp;&emsp;   [18日 周四](#18日-周四)
     - [17日 周三](#17日-周三)&emsp;&emsp;   [16日 周二](#16日-周二-2)&emsp;&emsp;   [15日 周一](#15日-周一)&emsp;&emsp;   [11日 周四](#11日-周四-1)
     - [10日 周三](#10日-周三)&emsp;&emsp;   [9日 周二](#9日-周二)&emsp;&emsp;     [8日 周一](#8日-周一-1)&emsp;&emsp;     [5日 周五](#5日-周五-2)
@@ -70,18 +71,17 @@
 ## 11月
 ### 30日 周二
 * [HILIGT, Upper Limit Servers I -- Overview](https://arxiv.org/abs/2111.14238) ([pdf](https://arxiv.org/pdf/2111.14238.pdf)): “HILIGT is a web-based interface which polls individual servers written for XMM-Newton, INTEGRAL and other missions, to find the fluxes, or upper limits, from all observations made of a given target. These measurements are displayed as a table or a time series plot, which may be downloaded in a variety of formats. HILIGT currently works with data from X-ray and Gamma-ray observatories.” [Website](http://xmmuls.esac.esa.int/hiligt/)
+* [A novel black hole mass scaling using coronal lines in active galaxies](https://arxiv.org/abs/2111.14513) ([pdf](https://arxiv.org/pdf/2111.14513.pdf)): “we find a novel BH-mass scaling relation of the form log(MBH)=(6.40±0.17)−(1.99±0.37)× log ([Si VI]/Brγbroad), over the BH mass interval, 106−108 M⊙. The current sample consists of 21 Type-1 AGNs with the overall dispersion in our scaling relation at 0.47 dex, one that emulates the well-established M-σ relation which shows a dispersion ∼0.44 dex.”
 
 ### 29日 周一
 * [A Uniformly Selected, Southern-Sky 6dF, Optical AGN Catalog](https://arxiv.org/abs/2111.13217) ([pdf](https://arxiv.org/pdf/2111.13217.pdf)): “We have constructed a catalog of active galactic nuclei (AGNs) with z<0.13, based on optical spectroscopy, from the parent sample of galaxies in the 6dF galaxy survey (Final Release of 6dFGS), a census of the Southern hemisphere...Our AGN catalog consists of 3109 broad line AGNs and 12,156 narrow line AGNs...”
 
 ### 25日 周四
 * [Citation method, please? A case study in astrophysics](https://arxiv.org/abs/2111.12574) ([pdf](https://arxiv.org/pdf/2111.12574.pdf)): “only 41% of the 135 code sites examined for use of these files had citation information in any form available. The lack of such information creates an obstacle for article authors to provide credit to software creators, thus hindering citation of and recognition for computational contributions to research and the scientists who develop and maintain software.”
-
-* [Bias in apparent dispersion measure due to de-magnification of plasma lensing on background radio sources](https://arxiv.org/abs/2111.12216)([pdf](https://arxiv.org/pdf/2111.12216)):
-plasma 也可以产生“透镜”效应啊
+* [Bias in apparent dispersion measure due to de-magnification of plasma lensing on background radio sources](https://arxiv.org/abs/2111.12216)([pdf](https://arxiv.org/pdf/2111.12216)):plasma 也可以产生“透镜”效应啊
 
 ### 22日 周一
-* [Stellar populations in local AGNs: evidence for enhanced star formation in the inner 100pc](https://arxiv.org/abs/2111.10036 ([pdf](https://arxiv.org/pdf/2111.10036.pdf)): “we analyzed the inner 500×500pc of a sample of 14 Seyfert galaxies using GMOS and MUSE integral field spectroscopy... AGN phenomenon is usually related to a recent star formation episode in the circumnuclear region.”
+* [Stellar populations in local AGNs: evidence for enhanced star formation in the inner 100pc](https://arxiv.org/abs/2111.10036) ([pdf](https://arxiv.org/pdf/2111.10036.pdf)): “we analyzed the inner 500×500pc of a sample of 14 Seyfert galaxies using GMOS and MUSE integral field spectroscopy... AGN phenomenon is usually related to a recent star formation episode in the circumnuclear region.”
 
 ### 19日 周五
 * [Evidence for the connection between star formation rate and evolutionary phases of quasars](https://arxiv.org/abs/2111.09594) ([pdf](https://arxiv.org/pdf/2111.09594.pdf)): “We find that SFR decreases from LoBAL to HiBAL quasars, and then increases from HiBAL to non-BAL quasars. Assuming that the sequence of LoBAL to HiBAL to non-BAL represents evolution, our results are consistent with a quenching and subsequent rebound of star formation in quasar host galaxies...Our result suggests that the quasar outflow has a negative global feedback on galaxy evolution.”
