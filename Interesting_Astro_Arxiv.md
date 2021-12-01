@@ -65,8 +65,11 @@
 
 # 2021年
 ## 12月
-### 1日 周三
+### 2日 周四
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 1日 周三
+* [NGC5846-UDG1: A galaxy formed mostly by star formation in massive, extremely dense clumps of gas](https://arxiv.org/abs/2111.14851) ([pdf](https://arxiv.org/pdf/2111.14851.pdf)): “It has been shown that ultra-diffuse galaxies (UDGs) have higher specific frequencies of globular clusters on average than other dwarf galaxies with similar luminosities...We find that NGC5846-UDG1 hosts 54±9 globular clusters, three to four times more than any previously known galaxy with a similar luminosity...the most extreme conditions during early galaxy formation promoted star formation in massive and dense clumps, in contrast to the dispersed star formation observed in galaxies today.”
 
 ## 11月
 ### 30日 周二
