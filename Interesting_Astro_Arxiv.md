@@ -5,6 +5,8 @@
 
 # 目录
 - [2021年](#2021年)
+  - [12月](#12月)
+    - [1日 周三](#1日-周三)&emsp;&emsp;
   - [11月](#11月)
     - [30日 周二](#30日-周二)&emsp;&emsp;
     - [29日 周一](#29日-周一)&emsp;&emsp;      [25日 周四](#25日-周四)&emsp;&emsp;    [22日 周一](#22日-周一)&emsp;&emsp;   [19日 周五](#19日-周五)
@@ -71,7 +73,8 @@
 ### 1日 周三
 * [NGC5846-UDG1: A galaxy formed mostly by star formation in massive, extremely dense clumps of gas](https://arxiv.org/abs/2111.14851) ([pdf](https://arxiv.org/pdf/2111.14851.pdf)): “It has been shown that ultra-diffuse galaxies (UDGs) have higher specific frequencies of globular clusters on average than other dwarf galaxies with similar luminosities...We find that NGC5846-UDG1 hosts 54±9 globular clusters, three to four times more than any previously known galaxy with a similar luminosity...the most extreme conditions during early galaxy formation promoted star formation in massive and dense clumps, in contrast to the dispersed star formation observed in galaxies today.”
 * [First direct dynamical detection of a dual supermassive black hole system at sub-kiloparsec separation](https://arxiv.org/abs/2111.14854) ([pdf](https://arxiv.org/pdf/2111.14854.pdf)): "We used the high spatial resolution mode of the integral-field spectrograph MUSE on the VLT in adaptive optics mode to resolve the stellar kinematics within the sphere of influence of both putative black holes. We combined the kinematic data with an HST-based mass model and used Jeans models to measure their SMBH mass. We report the discovery of a dual SMBH system in NGC7727. We detect a SMBH in the photometric center of the galaxy in Nucleus 1, with a mass of MSMBH=1.54+0.18−0.15×108M⊙. In the second nucleus, which is 500pc offset from the main nucleus, we also find a clear signal for a SMBH with a mass of MBH=6.33+3.32−1.40×106M⊙."
-
+* [Reconstructing AGN X-ray spectral parameter distributions with Bayesian methods I: Spectral analysis](https://arxiv.org/abs/2111.14925) ([pdf](https://arxiv.org/pdf/2111.14925.pdf)): “X-ray spectra of active galactic nuclei (AGN) consist of several different emission and absorption components. To determine the spectral parameters, these components are often fitted manually with models chosen on a case-by-case basis. However, this approach has two problems. First, it becomes very hard for a survey with a large number of sources. Second, in the case of low signal-to-noise ratio (S/N), there is a tendency to adopt an overly simplistic model, biasing the parameters and making their uncertainties unrealistic. We develop here a Bayesian method to automatically fit AGN X-ray spectra obtained by XMM-Newton with a consistent and physically motivated model.”
+* [A New Iron Emission Template for Active Galactic Nuclei. I. Optical Template for the Hβ region](https://arxiv.org/abs/2111.15118) ([pdf](https://arxiv.org/pdf/2111.15118.pdf)): “We present a new empirical template for iron emission in active galactic nuclei (AGN) covering the 4000−5600 A range. The new template is based on a spectrum of the narrow-line Seyfert 1 galaxy Mrk 493 obtained with the Hubble Space Telescope...The new template generally provides the best fit (lowest χ2) compared to other widely used monolithic empirical templates...Our comparison tests show that the choice of iron template can introduce a systematic bias in measurements of the Hβ line width, which consequently impacts single-epoch black hole mass estimates by ∼0.1 dex on average and possibly up to ∼0.3−0.5 dex individually.”
 
 ## 11月
 ### 30日 周二
