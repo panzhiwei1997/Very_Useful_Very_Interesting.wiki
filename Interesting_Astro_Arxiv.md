@@ -70,6 +70,8 @@
 
 ### 1日 周三
 * [NGC5846-UDG1: A galaxy formed mostly by star formation in massive, extremely dense clumps of gas](https://arxiv.org/abs/2111.14851) ([pdf](https://arxiv.org/pdf/2111.14851.pdf)): “It has been shown that ultra-diffuse galaxies (UDGs) have higher specific frequencies of globular clusters on average than other dwarf galaxies with similar luminosities...We find that NGC5846-UDG1 hosts 54±9 globular clusters, three to four times more than any previously known galaxy with a similar luminosity...the most extreme conditions during early galaxy formation promoted star formation in massive and dense clumps, in contrast to the dispersed star formation observed in galaxies today.”
+* [First direct dynamical detection of a dual supermassive black hole system at sub-kiloparsec separation](https://arxiv.org/abs/2111.14854) ([pdf](https://arxiv.org/pdf/2111.14854.pdf)): "We used the high spatial resolution mode of the integral-field spectrograph MUSE on the VLT in adaptive optics mode to resolve the stellar kinematics within the sphere of influence of both putative black holes. We combined the kinematic data with an HST-based mass model and used Jeans models to measure their SMBH mass. We report the discovery of a dual SMBH system in NGC7727. We detect a SMBH in the photometric center of the galaxy in Nucleus 1, with a mass of MSMBH=1.54+0.18−0.15×108M⊙. In the second nucleus, which is 500pc offset from the main nucleus, we also find a clear signal for a SMBH with a mass of MBH=6.33+3.32−1.40×106M⊙."
+
 
 ## 11月
 ### 30日 周二
