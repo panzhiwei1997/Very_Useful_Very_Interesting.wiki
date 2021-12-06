@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [12月](#12月)
-    - [1日 周三](#1日-周三)&emsp;&emsp;
+    - [6日 周一](#6日-周一)&emsp;&emsp;        [1日 周三](#1日-周三)&emsp;&emsp;
   - [11月](#11月)
     - [30日 周二](#30日-周二)&emsp;&emsp;
     - [29日 周一](#29日-周一)&emsp;&emsp;      [25日 周四](#25日-周四)&emsp;&emsp;    [22日 周一](#22日-周一)&emsp;&emsp;   [19日 周五](#19日-周五)
@@ -20,7 +20,7 @@
     - [30日 周四](#30日-周四)&emsp;&emsp;      [28日 周二](#28日-周二)&emsp;&emsp;  
     - [27日 周一](#27日-周一)&emsp;&emsp;      [24日 周五](#24日-周五)&emsp;&emsp;    [23日 周四](#23日-周四)&emsp;&emsp;   [17日 周五](#17日-周五)
     - [16日 周四](#16日-周四)&emsp;&emsp;      [15日 周三](#15日-周三)&emsp;&emsp;    [14日 周二](#14日-周二)&emsp;&emsp;   [13日 周一](#13日-周一)
-    - [9日 周四](#9日-周四)&emsp;&emsp;        [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)&emsp;&emsp;     [2日 周四](#2日-周四)
+    - [9日 周四](#9日-周四)&emsp;&emsp;        [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一-1)&emsp;&emsp;     [2日 周四](#2日-周四)
   - [8月](#8月) 
     - [31日 周二](#31日-周二)&emsp;&emsp;      [25日 周三](#25日-周三)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;   [17日 周二](#17日-周二)     
     - [13日 周五](#13日-周五)&emsp;&emsp;      [11日 周三](#11日-周三)&emsp;&emsp;    [10日 周二](#10日-周二)&emsp;&emsp;   [3日 周二](#3日-周二)
@@ -67,8 +67,11 @@
 
 # 2021年
 ## 12月
-### 6日 周一
+### 7日 周二
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 6日 周一
+* [The Seventeenth Data Release of the Sloan Digital Sky Surveys: Complete Release of MaNGA, MaStar and APOGEE-2 Data](https://arxiv.org/abs/2112.02026) ([pdf](https://arxiv.org/pdf/2112.02026.pdf)): “the fifth and final release from the fourth phase (SDSS-IV)...SDSS continues into its fifth phase with observations already underway for the Milky Way Mapper (MWM), Local Volume Mapper (LVM) and Black Hole Mapper (BHM) surveys.”
 
 ### 1日 周三
 * [NGC5846-UDG1: A galaxy formed mostly by star formation in massive, extremely dense clumps of gas](https://arxiv.org/abs/2111.14851) ([pdf](https://arxiv.org/pdf/2111.14851.pdf)): “It has been shown that ultra-diffuse galaxies (UDGs) have higher specific frequencies of globular clusters on average than other dwarf galaxies with similar luminosities...We find that NGC5846-UDG1 hosts 54±9 globular clusters, three to four times more than any previously known galaxy with a similar luminosity...the most extreme conditions during early galaxy formation promoted star formation in massive and dense clumps, in contrast to the dispersed star formation observed in galaxies today.”
