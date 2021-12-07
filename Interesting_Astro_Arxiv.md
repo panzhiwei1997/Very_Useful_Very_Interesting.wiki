@@ -67,8 +67,11 @@
 
 # 2021年
 ## 12月
-### 7日 周二
+### 8日 周三
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 7日 周二
+* [Revisiting the Lensed Fraction of High-Redshift Quasars](https://arxiv.org/abs/2112.02821) ([pdf](https://arxiv.org/pdf/2112.02821.pdf)): “The observed lensed fraction of high-redshift quasars (∼0.2%) is significantly lower than previous theoretical predictions (≳4%). We revisit the lensed fraction of high-redshift quasars predicted by theoretical models, where we adopt recent measurements of galaxy velocity dispersion functions (VDFs) and explore a wide range of quasar luminosity function (QLF) parameters...For ordinary QLF parameters and the depth of current high-redshift quasar surveys (mz≲22), our model suggests a multiply-imaged fraction of Fmulti∼0.4%−0.8%. The predicted lensed fraction is ∼1%−6% for the brightest zs∼6 quasars (mz≲19)...there are ∼15 lensed quasars at zs>5.5 detectable over the sky.” 理论和观测的分歧被缓和了但没有被解决。
 
 ### 6日 周一
 * [The Seventeenth Data Release of the Sloan Digital Sky Surveys: Complete Release of MaNGA, MaStar and APOGEE-2 Data](https://arxiv.org/abs/2112.02026) ([pdf](https://arxiv.org/pdf/2112.02026.pdf)): “the fifth and final release from the fourth phase (SDSS-IV)...SDSS continues into its fifth phase with observations already underway for the Milky Way Mapper (MWM), Local Volume Mapper (LVM) and Black Hole Mapper (BHM) surveys.”
