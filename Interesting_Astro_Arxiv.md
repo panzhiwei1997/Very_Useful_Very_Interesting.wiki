@@ -6,7 +6,7 @@
 # 目录
 - [2021年](#2021年)
   - [12月](#12月)
-    - [6日 周一](#6日-周一)&emsp;&emsp;        [1日 周三](#1日-周三)&emsp;&emsp;
+    - [8日 周三](#8日-周三)&emsp;&emsp;        [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)&emsp;&emsp;     [1日 周三](#1日-周三)
   - [11月](#11月)
     - [30日 周二](#30日-周二)&emsp;&emsp;
     - [29日 周一](#29日-周一)&emsp;&emsp;      [25日 周四](#25日-周四)&emsp;&emsp;    [22日 周一](#22日-周一)&emsp;&emsp;   [19日 周五](#19日-周五)
@@ -20,7 +20,7 @@
     - [30日 周四](#30日-周四)&emsp;&emsp;      [28日 周二](#28日-周二)&emsp;&emsp;  
     - [27日 周一](#27日-周一)&emsp;&emsp;      [24日 周五](#24日-周五)&emsp;&emsp;    [23日 周四](#23日-周四)&emsp;&emsp;   [17日 周五](#17日-周五)
     - [16日 周四](#16日-周四)&emsp;&emsp;      [15日 周三](#15日-周三)&emsp;&emsp;    [14日 周二](#14日-周二)&emsp;&emsp;   [13日 周一](#13日-周一)
-    - [9日 周四](#9日-周四)&emsp;&emsp;        [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一-1)&emsp;&emsp;     [2日 周四](#2日-周四)
+    - [9日 周四](#9日-周四)&emsp;&emsp;        [7日 周二](#7日-周二-1)&emsp;&emsp;      [6日 周一](#6日-周一-1)&emsp;&emsp;     [2日 周四](#2日-周四)
   - [8月](#8月) 
     - [31日 周二](#31日-周二)&emsp;&emsp;      [25日 周三](#25日-周三)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;   [17日 周二](#17日-周二)     
     - [13日 周五](#13日-周五)&emsp;&emsp;      [11日 周三](#11日-周三)&emsp;&emsp;    [10日 周二](#10日-周二)&emsp;&emsp;   [3日 周二](#3日-周二)
@@ -67,8 +67,26 @@
 
 # 2021年
 ## 12月
-### 8日 周三
+### 9日 周四
 * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
+### 8日 周三
+* [Galaxy and Mass Assembly (GAMA): The Weak Environmental Dependence of Quasar Activity at 0.1<z<0.35](https://arxiv.org/abs/2112.03285) ([pdf](https://arxiv.org/pdf/2112.03285.pdf)): “Possibly interesting, subtle environmental effect.” ——Luis
+* [Star formation in outer rings of S0 galaxies. IV. NGC 254 -- a double-ringed S0 with gas counter-rotation](https://arxiv.org/abs/2112.03289) ([pdf](https://arxiv.org/pdf/2112.03289.pdf)): 
+
+ > Luis: "what is the integrated line profile of an outer H I ring?  How many can be selected from ALFALFA?"
+
+ > JW: "I think the HI spectra with the lowest kappa at a given M*, r90/r50, MHI/M* and inclination in Niankun's sample could be viewed as candidates having outer rings"
+
+ > Luis: "Yup.  Would be interesting to look into more closely at some point."
+
+ > JW: "Yes, it will be a very interesting sample. We could think about it in two directions. In the direction of identifying candidates, we can think how to add multi-wavelength information to increase the success rate of selecting ring candidates. In the direction of  formation and evolution of ring galaxies, we can think how to combine with multi-wavelength information to get a coherent story. Particularly, combining MaNGA data and HI spectra. And properties of the external environment."
+
+ > NKY: "Yes, its H I spectrum should show a deep central trough if viewed edge-on, probably like this one from Huchtmeier 1997. This kind of peculiar galaxies could help us catch the process/scenario of gas accrection from the external environment. It is indeed quite interesting!"
+
+* [Milli-Hertz Gravitational Wave Background Produced by Quasi-Periodic Eruptions](https://arxiv.org/abs/2112.03408) ([pdf](https://arxiv.org/pdf/2112.03408.pdf)): "We consider two specific models in which the QPEs are made of either stellar-mass objects moving on circular orbits around massive black holes (MBHs) or white dwarfs (WDs) on eccentric orbits around MBHs. We find that in either case each QPE is too weak to be resolvable by LISA. However, if QPEs are made of eccentric WD-MBH binaries, they radiate GWs in a wide range of frequencies. The broad spectra overlap to form a background which, between 0.003−0.02 Hz." (KIAA)
+
+
 
 ### 7日 周二
 * [Revisiting the Lensed Fraction of High-Redshift Quasars](https://arxiv.org/abs/2112.02821) ([pdf](https://arxiv.org/pdf/2112.02821.pdf)): “The observed lensed fraction of high-redshift quasars (∼0.2%) is significantly lower than previous theoretical predictions (≳4%). We revisit the lensed fraction of high-redshift quasars predicted by theoretical models, where we adopt recent measurements of galaxy velocity dispersion functions (VDFs) and explore a wide range of quasar luminosity function (QLF) parameters...For ordinary QLF parameters and the depth of current high-redshift quasar surveys (mz≲22), our model suggests a multiply-imaged fraction of Fmulti∼0.4%−0.8%. The predicted lensed fraction is ∼1%−6% for the brightest zs∼6 quasars (mz≲19)...there are ∼15 lensed quasars at zs>5.5 detectable over the sky.” 理论和观测的分歧被缓和了但没有被解决。
