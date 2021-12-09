@@ -67,6 +67,9 @@
 
 # 2021年
 ## 12月
+### 10日 周五
+* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+
 ### 9日 周四
 * [The galaxy starburst/main-sequence bimodality over five decades in stellar mass at z ~ 3-6.5](https://arxiv.org/abs/2112.03935) ([pdf](https://arxiv.org/pdf/2112.03935.pdf)): “We study the relation between stellar mass (M*) and star formation rate (SFR) for star-forming galaxies over approximately five decades in stellar mass (5.5 <~ log10(M*/Msun) <~ 10.5) at z ~ 3-6.5...starbursts constitute at least 20% of all star-forming galaxies with M* >~ 10^9 Msun at these redshifts and reach a peak of 40% at z=4-5. More importantly, 60% to 90% of the total SFR budget at these redshifts is contained in starburst galaxies, indicating that the starburst mode of star-formation is dominant at high redshifts.”
 * [Photometric Redshifts from SDSS Images with an Interpretable Deep Capsule Network](https://arxiv.org/abs/2112.03939) ([pdf](https://arxiv.org/pdf/2112.03939.pdf)): “Capsule networks are a new type of neural network architecture that is better suited for identifying morphological features of the input images than traditional convolutional neural networks. We use a deep capsule network trained on the ugriz images, spectroscopic redshifts, and Galaxy Zoo spiral/elliptical classifications of ∼400,000 SDSS galaxies to do photometric redshift estimation.”  
@@ -74,6 +77,8 @@
  
  >一个胶囊网络是由胶囊而不是由神经元构成。一个胶囊是一小群神经元，它们可以学习在一个图片的一定区域内检查一个特定的对象（比如，一个矩形）。它的输出是一个向量（例如，一个8维的向量）。每个向量的长度代表了物体是否存在的估计概率[1]，它的方向（例如在8维空间里）记录了物体的姿态参数（比如，精确的位置、旋转等）。如果物体有稍微的变化（比如，移动、旋转、尺寸变化等），胶囊将也会输出一个长度相同但是方向稍微变化的向量。因此胶囊是等变的。"
 
+* [The bimodality in MZR in SDSS-MaNGA galaxy pairs](https://arxiv.org/abs/2112.04113) ([pdf](https://arxiv.org/pdf/2112.04113.pdf)): Galaxy pairs with closer separation showed a tendency to display metallicity dilution, whereas galaxy pairs with greater separation showed a metallicity enrichment. 
+* [NIR jets from a clustered region of massive star formation: Morphology and composition in the IRAS 18264-1152 region](https://arxiv.org/abs/2112.04463) ([pdf](https://arxiv.org/pdf/2112.04463.pdf)): They observe H2 NIR jets via K-band in the SINFONI and KMOS fields of view, and identify several outflows driven by young sources from a forming cluster of young, massive stars. The geometry of the outflows suggests that stars can form in a relatively ordered manner in this cluster.
 
 ### 8日 周三
 * [Galaxy and Mass Assembly (GAMA): The Weak Environmental Dependence of Quasar Activity at 0.1<z<0.35](https://arxiv.org/abs/2112.03285) ([pdf](https://arxiv.org/pdf/2112.03285.pdf)): “Possibly interesting, subtle environmental effect.” ——Luis
