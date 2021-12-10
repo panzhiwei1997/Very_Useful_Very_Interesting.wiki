@@ -69,7 +69,7 @@
 # 2021年
 ## 12月
 ### 10日 周五
-* [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
+* [A population of luminous globular clusters and stripped nuclei with elevated mass to light ratios around NGC 5128](https://arxiv.org/abs/2112.04504) ([pdf](https://arxiv.org/pdf/2112.04504.pdf)): “Something silghtly different. After 17 years, good to know that [this little-known paper] (https://iopscience.iop.org/article/10.1086/421458) is not fully forgotten.” ——Luis
 
 ### 9日 周四
 * [The galaxy starburst/main-sequence bimodality over five decades in stellar mass at z ~ 3-6.5](https://arxiv.org/abs/2112.03935) ([pdf](https://arxiv.org/pdf/2112.03935.pdf)): “We study the relation between stellar mass (M*) and star formation rate (SFR) for star-forming galaxies over approximately five decades in stellar mass (5.5 <~ log10(M*/Msun) <~ 10.5) at z ~ 3-6.5...starbursts constitute at least 20% of all star-forming galaxies with M* >~ 10^9 Msun at these redshifts and reach a peak of 40% at z=4-5. More importantly, 60% to 90% of the total SFR budget at these redshifts is contained in starburst galaxies, indicating that the starburst mode of star-formation is dominant at high redshifts.”
