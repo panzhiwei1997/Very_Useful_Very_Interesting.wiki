@@ -1,5 +1,5 @@
-# 大家可以在这里分享当天有趣的arxiv文章，并给出一两句话介绍（推荐理由或文章结论等），中英皆可，自己的话与文章原话皆可。
-# Everyone can freely share interesting arxivs and give a short introduction (copy of abstract or own words) or a comment. Chinese is OK. Welcome for your contributions!
+# 大家可以在这里分享当天你觉得有趣或者重要的arxiv文章，并给出一两句话介绍（推荐理由或文章结论等），中英皆可，自己的话与文章原话皆可。
+# Everyone can freely share interesting or important arxivs based on your feeling and give a short introduction (copy of abstract or own words) or a comment. Chinese is OK. Welcome for your contributions!
 格式为: * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
 
 format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
@@ -69,8 +69,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2021年
 ## 12月
-### 13日 周一
+### 14日 周二
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 13日 周一
+* [Large-scale dark matter simulations](https://arxiv.org/abs/2112.05165) ([pdf](https://arxiv.org/pdf/2112.05165.pdf)): Review. "the field of collisionless numerical simulations for the large-scale structure of the Universe."
+* [Performance Enhancement of Tree-based Friends-of-friend Galaxy-finder for High-resolution Simulations of Galaxy Formation](https://arxiv.org/abs/2112.05269) ([pdf](https://arxiv.org/pdf/2112.05269.pdf)): "Cosmological simulations are useful tools for studying the evolution of galaxies, and it is critical to accurately identify galaxies and their halos from raw simulation data. The friends-of-friend (FoF) algorithm has been widely adopted for this purpose because of its simplicity and expandability to higher dimensions. However, it is cost-inefficient when applied to high-resolution simulations...To overcome these issues, we have developed several implementations that can be readily applied to any tree-based FoF code."
 
 ### 10日 周五
 * [A population of luminous globular clusters and stripped nuclei with elevated mass to light ratios around NGC 5128](https://arxiv.org/abs/2112.04504) ([pdf](https://arxiv.org/pdf/2112.04504.pdf)): “Something silghtly different. After 17 years, good to know that [this little-known paper](https://iopscience.iop.org/article/10.1086/421458) is not fully forgotten.” ——Luis
