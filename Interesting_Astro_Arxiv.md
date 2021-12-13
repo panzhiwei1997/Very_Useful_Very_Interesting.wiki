@@ -1,6 +1,7 @@
 # 大家可以在这里分享当天有趣的arxiv文章，并给出一两句话介绍（推荐理由或文章结论等），中英皆可，自己的话与文章原话皆可。
+# Everyone can freely share interesting arxivs and give a short introduction (copy of abstract or own words) or a comment. Chinese is OK. Welcome for your contributions!
 格式为: * [文章题目](arxiv链接) ([pdf](pdf链接)): 文章介绍
-
+format: * [title](arxiv link) ([pdf](pdf link)): Intro or comment or discussion.
 
 
 # 目录
@@ -68,6 +69,9 @@
 
 # 2021年
 ## 12月
+### 13日 周一
+* [title](arxiv link) ([pdf](pdf link)): Intro or comment or discussion.
+
 ### 10日 周五
 * [A population of luminous globular clusters and stripped nuclei with elevated mass to light ratios around NGC 5128](https://arxiv.org/abs/2112.04504) ([pdf](https://arxiv.org/pdf/2112.04504.pdf)): “Something silghtly different. After 17 years, good to know that [this little-known paper](https://iopscience.iop.org/article/10.1086/421458) is not fully forgotten.” ——Luis
 
