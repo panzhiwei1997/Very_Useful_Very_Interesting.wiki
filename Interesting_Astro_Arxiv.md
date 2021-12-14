@@ -69,8 +69,15 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2021年
 ## 12月
-### 14日 周二
+### 15日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 14日 周二
+* [Deep Extragalactic VIsible Legacy Survey (DEVILS): Evolution of the σSFR-M⋆ relation and implications for self-regulated star formation](https://arxiv.org/abs/2112.06279) ([pdf](https://arxiv.org/pdf/2112.06279.pdf)): “We find that σSFR-M⋆ shows the characteristic 'U-shape' at intermediate stellar masses from 0.1<z<0.7...the stellar mass that the minimum σSFR occurs evolves linearly with redshift, moving to higher stellar masses with increasing lookback time and traces the turnover in the star-forming sequence.This minimum σSFR point is also found to occur at a fixed specific star-formation rate (sSFR) at all epochs (sSFR~10−9.6yr−1).The physical interpretation of this is that there exists a maximum sSFR at which galaxies can internally self-regulate on the tight sequence of star-formation. At higher sSFRs, stochastic stellar processes begin to cause galaxies to be pushed both above and below the star-forming sequence leading to increased SFR dispersion. As the Universe evolves, a higher fraction of galaxies will drop below this sSFR threshold, causing the dispersion of the low-stellar mass end of the star-forming sequence to decrease with time.”
+<img width="900" height="300" src="https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/Astro_Arxiv_image/sigma_SFR_M_star.jpg"/>
+
+* [Changing-look event in NGC 3516: continuum or obscuration variability?](https://arxiv.org/abs/2112.06297) ([pdf](https://arxiv.org/pdf/2112.06297.pdf)): "We investigate whether this variability is driven by obscuration or the intrinsic continuum. We find that the new low-flux spectrum of NGC 3516, and its variability, do not require any new or variable obscuration, and instead can be explained by changes in the ionizing SED that result in lowering of the ionization of the warm-absorber outflows. This in turn induces enhanced X-ray absorption by the warm-absorber outflows, mimicking the presence of new obscuring gas."
+
 
 ### 13日 周一
 * [Large-scale dark matter simulations](https://arxiv.org/abs/2112.05165) ([pdf](https://arxiv.org/pdf/2112.05165.pdf)): Review. "the field of collisionless numerical simulations for the large-scale structure of the Universe."
