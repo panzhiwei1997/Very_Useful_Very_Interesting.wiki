@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2021年](#2021年)
   - [12月](#12月)
-    - [10日 周五](#10日-周五)&emsp;&emsp;      [9日 周四](#9日-周四)&emsp;&emsp;  
+    - [14日 周二](#14日-周二)&emsp;&emsp;      [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)&emsp;&emsp;   [9日 周四](#9日-周四)
     - [8日 周三](#8日-周三)&emsp;&emsp;        [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)&emsp;&emsp;     [1日 周三](#1日-周三)
   - [11月](#11月)
     - [30日 周二](#30日-周二)&emsp;&emsp;
@@ -21,7 +21,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
   - [9月](#9月) 
     - [30日 周四](#30日-周四)&emsp;&emsp;      [28日 周二](#28日-周二)&emsp;&emsp;  
     - [27日 周一](#27日-周一)&emsp;&emsp;      [24日 周五](#24日-周五)&emsp;&emsp;    [23日 周四](#23日-周四)&emsp;&emsp;   [17日 周五](#17日-周五)
-    - [16日 周四](#16日-周四)&emsp;&emsp;      [15日 周三](#15日-周三)&emsp;&emsp;    [14日 周二](#14日-周二)&emsp;&emsp;   [13日 周一](#13日-周一)
+    - [16日 周四](#16日-周四)&emsp;&emsp;      [15日 周三](#15日-周三)&emsp;&emsp;    [14日 周二](#14日-周二-1)&emsp;&emsp;   [13日 周一](#13日-周一-1)
     - [9日 周四](#9日-周四)&emsp;&emsp;        [7日 周二](#7日-周二-1)&emsp;&emsp;      [6日 周一](#6日-周一-1)&emsp;&emsp;     [2日 周四](#2日-周四)
   - [8月](#8月) 
     - [31日 周二](#31日-周二)&emsp;&emsp;      [25日 周三](#25日-周三)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;   [17日 周二](#17日-周二)     
@@ -77,7 +77,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 <img width="900" height="300" src="https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/Astro_Arxiv_image/sigma_SFR_M_star.jpg"/>
 
 * [Changing-look event in NGC 3516: continuum or obscuration variability?](https://arxiv.org/abs/2112.06297) ([pdf](https://arxiv.org/pdf/2112.06297.pdf)): "We investigate whether this variability is driven by obscuration or the intrinsic continuum. We find that the new low-flux spectrum of NGC 3516, and its variability, do not require any new or variable obscuration, and instead can be explained by changes in the ionizing SED that result in lowering of the ionization of the warm-absorber outflows. This in turn induces enhanced X-ray absorption by the warm-absorber outflows, mimicking the presence of new obscuring gas."
-
+* [Deep Extragalactic VIsible Legacy Survey (DEVILS): Identification of AGN through SED Fitting and the Evolution of the Bolometric AGN Luminosity Function](https://arxiv.org/abs/2112.06366) ([pdf](https://arxiv.org/pdf/2112.06366.pdf)): Tool. “Using the SED fitting code ProSpect with an incorporated AGN component, we fit the far ultraviolet to far-infrared SEDs of ∼494,00 galaxies in the D10-COSMOS field and ∼230,000 galaxies from the GAMA survey. By combining an AGN component with a flexible star formation and metallicity implementation, we obtain estimates for the AGN luminosities, stellar masses, star formation histories, and metallicity histories for each of our galaxies. We find that ProSpect can identify AGN components in 91 per cent of galaxies pre-selected as containing AGN.”
+* [WALLABY Pre-Pilot Survey: The effects of tidal interaction on radial distribution of color in galaxies of the Eridanus supergroup](https://arxiv.org/abs/2112.06564) ([pdf](https://arxiv.org/pdf/2112.06564.pdf)): Intro or comment or discussion.
 
 ### 13日 周一
 * [Large-scale dark matter simulations](https://arxiv.org/abs/2112.05165) ([pdf](https://arxiv.org/pdf/2112.05165.pdf)): Review. "the field of collisionless numerical simulations for the large-scale structure of the Universe."
