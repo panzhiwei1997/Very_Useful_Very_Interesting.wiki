@@ -7,6 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2021年](#2021年)
   - [12月](#12月)
+    - [15日 周三](#15日-周三)&emsp;&emsp;  
     - [14日 周二](#14日-周二)&emsp;&emsp;      [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)&emsp;&emsp;   [9日 周四](#9日-周四)
     - [8日 周三](#8日-周三)&emsp;&emsp;        [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)&emsp;&emsp;     [1日 周三](#1日-周三)
   - [11月](#11月)
@@ -21,7 +22,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
   - [9月](#9月) 
     - [30日 周四](#30日-周四)&emsp;&emsp;      [28日 周二](#28日-周二)&emsp;&emsp;  
     - [27日 周一](#27日-周一)&emsp;&emsp;      [24日 周五](#24日-周五)&emsp;&emsp;    [23日 周四](#23日-周四)&emsp;&emsp;   [17日 周五](#17日-周五)
-    - [16日 周四](#16日-周四)&emsp;&emsp;      [15日 周三](#15日-周三)&emsp;&emsp;    [14日 周二](#14日-周二-1)&emsp;&emsp;   [13日 周一](#13日-周一-1)
+    - [16日 周四](#16日-周四)&emsp;&emsp;      [15日 周三](#15日-周三-1)&emsp;&emsp;   [14日 周二](#14日-周二-1)&emsp;&emsp;   [13日 周一](#13日-周一-1)
     - [9日 周四](#9日-周四)&emsp;&emsp;        [7日 周二](#7日-周二-1)&emsp;&emsp;      [6日 周一](#6日-周一-1)&emsp;&emsp;     [2日 周四](#2日-周四)
   - [8月](#8月) 
     - [31日 周二](#31日-周二)&emsp;&emsp;      [25日 周三](#25日-周三)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;   [17日 周二](#17日-周二)     
@@ -69,8 +70,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2021年
 ## 12月
-### 15日 周三
+### 16日 周四
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 15日 周三
+* [A Systematic Analysis of Stellar Populations in the Host Galaxies of Changing-look AGNs](https://arxiv.org/abs/2112.07284) ([pdf](https://arxiv.org/pdf/2112.07284.pdf)): （KIAA） Waiting for Junjie's summary...
+* [Exploring the High-Redshift Universe with ALMA](https://arxiv.org/abs/2112.07452) ([pdf](https://arxiv.org/ftp/arxiv/papers/2112/2112.07452.pdf)): Little review.
 
 ### 14日 周二
 * [Deep Extragalactic VIsible Legacy Survey (DEVILS): Evolution of the σSFR-M⋆ relation and implications for self-regulated star formation](https://arxiv.org/abs/2112.06279) ([pdf](https://arxiv.org/pdf/2112.06279.pdf)): “We find that σSFR-M⋆ shows the characteristic 'U-shape' at intermediate stellar masses from 0.1<z<0.7...the stellar mass that the minimum σSFR occurs evolves linearly with redshift, moving to higher stellar masses with increasing lookback time and traces the turnover in the star-forming sequence.This minimum σSFR point is also found to occur at a fixed specific star-formation rate (sSFR) at all epochs (sSFR~10−9.6yr−1).The physical interpretation of this is that there exists a maximum sSFR at which galaxies can internally self-regulate on the tight sequence of star-formation. At higher sSFRs, stochastic stellar processes begin to cause galaxies to be pushed both above and below the star-forming sequence leading to increased SFR dispersion. As the Universe evolves, a higher fraction of galaxies will drop below this sSFR threshold, causing the dispersion of the low-stellar mass end of the star-forming sequence to decrease with time.”
