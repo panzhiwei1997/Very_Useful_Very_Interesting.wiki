@@ -74,7 +74,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 ### 15日 周三
-* [A Systematic Analysis of Stellar Populations in the Host Galaxies of Changing-look AGNs](https://arxiv.org/abs/2112.07284) ([pdf](https://arxiv.org/pdf/2112.07284.pdf)): （KIAA） Waiting for Junjie's summary...
+* [A Systematic Analysis of Stellar Populations in the Host Galaxies of Changing-look AGNs](https://arxiv.org/abs/2112.07284) ([pdf](https://arxiv.org/pdf/2112.07284.pdf)): "The "Changing-look" active galactic nuclei (CL-AGNs) provide us an unprecedented chance to directly investigate the host galaxy properties with minimal contamination from the luminous central engine during the ``turn-off" state". In this work, for the first time, we systematically characterize the stellar populations and star formation histories (SFHs) of host galaxies for 26 turn-off CL-AGNs. We find that the stellar populations of CL-AGNs are similar to that of normal AGNs, and the CL-AGNs with recent star formations (SF) tend to have higher Eddington ratio. Compared with previous studies, our analysis suggests that there may be a correlation between the CL-AGN host galaxy properties and their CL phenomena. 
+
 * [Exploring the High-Redshift Universe with ALMA](https://arxiv.org/abs/2112.07452) ([pdf](https://arxiv.org/ftp/arxiv/papers/2112/2112.07452.pdf)): Little review.
 
 ### 14日 周二
