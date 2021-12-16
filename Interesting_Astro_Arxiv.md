@@ -7,62 +7,62 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2021年](#2021年)
   - [12月](#12月)
-    - [15日 周三](#15日-周三)&emsp;&emsp;  
-    - [14日 周二](#14日-周二)&emsp;&emsp;      [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)&emsp;&emsp;   [9日 周四](#9日-周四)
-    - [8日 周三](#8日-周三)&emsp;&emsp;        [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)&emsp;&emsp;     [1日 周三](#1日-周三)
+    - [16日 周四](#16日-周四)&emsp;&emsp;     [15日 周三](#15日-周三)&emsp;&emsp;  
+    - [14日 周二](#14日-周二)&emsp;&emsp;     [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)&emsp;&emsp;     [9日 周四](#9日-周四)
+    - [8日 周三](#8日-周三)&emsp;&emsp;       [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)&emsp;&emsp;       [1日 周三](#1日-周三)
   - [11月](#11月)
     - [30日 周二](#30日-周二)&emsp;&emsp;
-    - [29日 周一](#29日-周一)&emsp;&emsp;      [25日 周四](#25日-周四)&emsp;&emsp;    [22日 周一](#22日-周一)&emsp;&emsp;   [19日 周五](#19日-周五)
-    - [16日 周二](#16日-周二)&emsp;&emsp;      [12日 周五](#12日-周五)&emsp;&emsp;    [11日 周四](#11日-周四)&emsp;&emsp;   [8日 周一](#8日-周一)
-    - [5日 周五](#5日-周五)&emsp;&emsp;        [4日 周四](#4日-周四)&emsp;&emsp;      [2日 周二](#2日-周二)&emsp;&emsp;     [1日 周一](#1日-周一)
+    - [29日 周一](#29日-周一)&emsp;&emsp;     [25日 周四](#25日-周四)&emsp;&emsp;    [22日 周一](#22日-周一)&emsp;&emsp;     [19日 周五](#19日-周五)
+    - [16日 周二](#16日-周二)&emsp;&emsp;     [12日 周五](#12日-周五)&emsp;&emsp;    [11日 周四](#11日-周四)&emsp;&emsp;     [8日 周一](#8日-周一)
+    - [5日 周五](#5日-周五)&emsp;&emsp;       [4日 周四](#4日-周四)&emsp;&emsp;      [2日 周二](#2日-周二)&emsp;&emsp;       [1日 周一](#1日-周一)
   - [10月](#10月)
-    - [28日 周四](#28日-周四)&emsp;&emsp;      [27日 周三](#27日-周三)
-    - [26日 周二](#26日-周二)&emsp;&emsp;      [25日 周一](#25日-周一)&emsp;&emsp;    [22日 周五](#22日-周五)&emsp;&emsp;   [20日 周三](#20日-周三) 
-    - [19日 周二](#19日-周二)&emsp;&emsp;      [14日 周四](#14日-周四)&emsp;&emsp;    [13日 周三](#13日-周三)&emsp;&emsp;   [11日 周一](#11日-周一) 
+    - [28日 周四](#28日-周四)&emsp;&emsp;     [27日 周三](#27日-周三)
+    - [26日 周二](#26日-周二)&emsp;&emsp;     [25日 周一](#25日-周一)&emsp;&emsp;    [22日 周五](#22日-周五)&emsp;&emsp;     [20日 周三](#20日-周三) 
+    - [19日 周二](#19日-周二)&emsp;&emsp;     [14日 周四](#14日-周四)&emsp;&emsp;    [13日 周三](#13日-周三)&emsp;&emsp;     [11日 周一](#11日-周一) 
   - [9月](#9月) 
-    - [30日 周四](#30日-周四)&emsp;&emsp;      [28日 周二](#28日-周二)&emsp;&emsp;  
-    - [27日 周一](#27日-周一)&emsp;&emsp;      [24日 周五](#24日-周五)&emsp;&emsp;    [23日 周四](#23日-周四)&emsp;&emsp;   [17日 周五](#17日-周五)
-    - [16日 周四](#16日-周四)&emsp;&emsp;      [15日 周三](#15日-周三-1)&emsp;&emsp;   [14日 周二](#14日-周二-1)&emsp;&emsp;   [13日 周一](#13日-周一-1)
-    - [9日 周四](#9日-周四)&emsp;&emsp;        [7日 周二](#7日-周二-1)&emsp;&emsp;      [6日 周一](#6日-周一-1)&emsp;&emsp;     [2日 周四](#2日-周四)
+    - [30日 周四](#30日-周四)&emsp;&emsp;     [28日 周二](#28日-周二)&emsp;&emsp;  
+    - [27日 周一](#27日-周一)&emsp;&emsp;     [24日 周五](#24日-周五)&emsp;&emsp;    [23日 周四](#23日-周四)&emsp;&emsp;     [17日 周五](#17日-周五)
+    - [16日 周四](#16日-周四-1)&emsp;&emsp;   [15日 周三](#15日-周三-1)&emsp;&emsp;  [14日 周二](#14日-周二-1)&emsp;&emsp;   [13日 周一](#13日-周一-1)
+    - [9日 周四](#9日-周四)&emsp;&emsp;       [7日 周二](#7日-周二-1)&emsp;&emsp;    [6日 周一](#6日-周一-1)&emsp;&emsp;     [2日 周四](#2日-周四)
   - [8月](#8月) 
-    - [31日 周二](#31日-周二)&emsp;&emsp;      [25日 周三](#25日-周三)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;   [17日 周二](#17日-周二)     
-    - [13日 周五](#13日-周五)&emsp;&emsp;      [11日 周三](#11日-周三)&emsp;&emsp;    [10日 周二](#10日-周二)&emsp;&emsp;   [3日 周二](#3日-周二)
+    - [31日 周二](#31日-周二)&emsp;&emsp;     [25日 周三](#25日-周三)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;     [17日 周二](#17日-周二)     
+    - [13日 周五](#13日-周五)&emsp;&emsp;     [11日 周三](#11日-周三)&emsp;&emsp;    [10日 周二](#10日-周二)&emsp;&emsp;     [3日 周二](#3日-周二)
   - [7月](#7月) 
-    - [27日 周二](#27日-周二)&emsp;&emsp;      [23日 周五](#23日-周五)
-    - [22日 周四](#22日-周四)&emsp;&emsp;      [20日 周二](#20日-周二)&emsp;&emsp;    [19日 周一](#19日-周一)&emsp;&emsp;   [14日 周三](#14日-周三)
-    - [12日 周一](#12日-周一)&emsp;&emsp;      [9日 周五](#9日-周五)&emsp;&emsp;      [8日 周四](#8日-周四)&emsp;&emsp;     [7日 周三](#7日-周三)
+    - [27日 周二](#27日-周二)&emsp;&emsp;     [23日 周五](#23日-周五)
+    - [22日 周四](#22日-周四)&emsp;&emsp;     [20日 周二](#20日-周二)&emsp;&emsp;    [19日 周一](#19日-周一)&emsp;&emsp;     [14日 周三](#14日-周三)
+    - [12日 周一](#12日-周一)&emsp;&emsp;     [9日 周五](#9日-周五)&emsp;&emsp;      [8日 周四](#8日-周四)&emsp;&emsp;       [7日 周三](#7日-周三)
   - [6月](#6月)
-    - [30日 周三](#30日-周三)&emsp;&emsp;      [29日 周二](#29日-周二)
-    - [28日 周一](#28日-周一)&emsp;&emsp;      [25日 周五](#25日-周五)&emsp;&emsp;    [24日 周四](#24日-周四)&emsp;&emsp;   [23日 周三](#23日-周三)
-    - [22日 周二](#22日-周二)&emsp;&emsp;      [21日 周一](#21日-周一)&emsp;&emsp;    [18日 周五](#18日-周五)&emsp;&emsp;   [17日 周四](#17日-周四)
-    - [16日 周三](#16日-周三)&emsp;&emsp;      [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一)&emsp;&emsp;   [11日 周五](#11日-周五)
-    - [10日 周四](#10日-周四)&emsp;&emsp;      [9日 周三](#9日-周三)&emsp;&emsp;      [8日 周二](#8日-周二)&emsp;&emsp;     [7日 周一](#7日-周一)
-    - [4日 周五](#4日-周五)&emsp;&emsp;        [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三)&emsp;&emsp;     [1日 周二](#1日-周二)
+    - [30日 周三](#30日-周三)&emsp;&emsp;     [29日 周二](#29日-周二)
+    - [28日 周一](#28日-周一)&emsp;&emsp;     [25日 周五](#25日-周五)&emsp;&emsp;    [24日 周四](#24日-周四)&emsp;&emsp;     [23日 周三](#23日-周三)
+    - [22日 周二](#22日-周二)&emsp;&emsp;     [21日 周一](#21日-周一)&emsp;&emsp;    [18日 周五](#18日-周五)&emsp;&emsp;     [17日 周四](#17日-周四)
+    - [16日 周三](#16日-周三)&emsp;&emsp;     [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一)&emsp;&emsp;     [11日 周五](#11日-周五)
+    - [10日 周四](#10日-周四)&emsp;&emsp;     [9日 周三](#9日-周三)&emsp;&emsp;      [8日 周二](#8日-周二)&emsp;&emsp;       [7日 周一](#7日-周一)
+    - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三)&emsp;&emsp;       [1日 周二](#1日-周二)
   - [5月](#5月)
-    - [31日 周一](#31日-周一)&emsp;&emsp;      [28日 周五](#28日-周五)&emsp;&emsp;    [27日 周四](#27日-周四)&emsp;&emsp;   [26日 周三](#26日-周三)
-    - [25日 周二](#25日-周二)&emsp;&emsp;      [24日 周一](#24日-周一)&emsp;&emsp;    [21日 周五](#21日-周五)&emsp;&emsp;   [20日 周四](#20日-周四)
-    - [19日 周三](#19日-周三)&emsp;&emsp;      [17日 周一](#17日-周一)&emsp;&emsp;    [14日 周五](#14日-周五)&emsp;&emsp;   [12日 周三](#12日-周三)
-    - [11日 周二](#11日-周二)&emsp;&emsp;      [10日 周一](#10日-周一)&emsp;&emsp;    [7日 周五](#7日-周五)&emsp;&emsp;     [3日 周一](#3日-周一)
+    - [31日 周一](#31日-周一)&emsp;&emsp;     [28日 周五](#28日-周五)&emsp;&emsp;    [27日 周四](#27日-周四)&emsp;&emsp;     [26日 周三](#26日-周三)
+    - [25日 周二](#25日-周二)&emsp;&emsp;     [24日 周一](#24日-周一)&emsp;&emsp;    [21日 周五](#21日-周五)&emsp;&emsp;     [20日 周四](#20日-周四)
+    - [19日 周三](#19日-周三)&emsp;&emsp;     [17日 周一](#17日-周一)&emsp;&emsp;    [14日 周五](#14日-周五)&emsp;&emsp;     [12日 周三](#12日-周三)
+    - [11日 周二](#11日-周二)&emsp;&emsp;     [10日 周一](#10日-周一)&emsp;&emsp;    [7日 周五](#7日-周五)&emsp;&emsp;       [3日 周一](#3日-周一)
   - [4月](#4月)
-    - [30日 周五](#30日-周五)&emsp;&emsp;   [27日 周二](#27日-周二-1)&emsp;&emsp;    
-    - [26日 周一](#26日-周一)&emsp;&emsp;   [23日 周五](#23日-周五-1)&emsp;&emsp;   [22日 周四](#22日-周四-1)&emsp;&emsp;  [21日 周三](#21日-周三-1) 
-    - [19日 周一](#19日-周一-1)&emsp;&emsp;   [16日 周五](#16日-周五-1)&emsp;&emsp;   [15日 周四](#15日-周四-1)&emsp;&emsp;  [13日 周二](#13日-周二-1)   
-    - [7日 周三](#7日-周三-1)&emsp;&emsp;     [6日 周二](#6日-周二-1)&emsp;&emsp;     [2日 周五](#2日-周五-1)&emsp;&emsp;    [1日 周四](#1日-周四-1)
+    - [30日 周五](#30日-周五)&emsp;&emsp;     [27日 周二](#27日-周二-1)&emsp;&emsp;    
+    - [26日 周一](#26日-周一)&emsp;&emsp;     [23日 周五](#23日-周五-1)&emsp;&emsp;  [22日 周四](#22日-周四-1)&emsp;&emsp;   [21日 周三](#21日-周三-1) 
+    - [19日 周一](#19日-周一-1)&emsp;&emsp;   [16日 周五](#16日-周五-1)&emsp;&emsp;  [15日 周四](#15日-周四-1)&emsp;&emsp;   [13日 周二](#13日-周二-1)   
+    - [7日 周三](#7日-周三-1)&emsp;&emsp;     [6日 周二](#6日-周二-1)&emsp;&emsp;    [2日 周五](#2日-周五-1)&emsp;&emsp;     [1日 周四](#1日-周四-1)
   - [3月](#3月)
-    - [29日 周一](#29日-周一-1)&emsp;&emsp;   [26日 周五](#26日-周五)&emsp;&emsp;   [24日 周三](#24日-周三)
-    - [23日 周二](#23日-周二)&emsp;&emsp;   [22日 周一](#22日-周一-2)&emsp;&emsp;   [19日 周五](#19日-周五-2)&emsp;&emsp;   [18日 周四](#18日-周四)
-    - [17日 周三](#17日-周三)&emsp;&emsp;   [16日 周二](#16日-周二-2)&emsp;&emsp;   [15日 周一](#15日-周一)&emsp;&emsp;   [11日 周四](#11日-周四-1)
-    - [10日 周三](#10日-周三)&emsp;&emsp;   [9日 周二](#9日-周二)&emsp;&emsp;     [8日 周一](#8日-周一-1)&emsp;&emsp;     [5日 周五](#5日-周五-2)
-    - [4日 周四](#4日-周四-1)&emsp;&emsp;     [3日 周三](#3日-周三)&emsp;&emsp;     [2日 周二](#2日-周二-1)&emsp;&emsp;     [1日 周一](#1日-周一-2)
+    - [29日 周一](#29日-周一-1)&emsp;&emsp;   [26日 周五](#26日-周五)&emsp;&emsp;    [24日 周三](#24日-周三)
+    - [23日 周二](#23日-周二)&emsp;&emsp;     [22日 周一](#22日-周一-2)&emsp;&emsp;  [19日 周五](#19日-周五-2)&emsp;&emsp;   [18日 周四](#18日-周四)
+    - [17日 周三](#17日-周三)&emsp;&emsp;     [16日 周二](#16日-周二-2)&emsp;&emsp;  [15日 周一](#15日-周一)&emsp;&emsp;     [11日 周四](#11日-周四-1)
+    - [10日 周三](#10日-周三)&emsp;&emsp;     [9日 周二](#9日-周二)&emsp;&emsp;      [8日 周一](#8日-周一-1)&emsp;&emsp;     [5日 周五](#5日-周五-2)
+    - [4日 周四](#4日-周四-1)&emsp;&emsp;     [3日 周三](#3日-周三)&emsp;&emsp;      [2日 周二](#2日-周二-1)&emsp;&emsp;     [1日 周一](#1日-周一-2)
   - [2月](#2月)
-    - [26日 周五](#26日-周五-1)&emsp;&emsp;   [24日 周三](#24日-周三-1)&emsp;&emsp;   [22日 周一](#22日-周一-1)
-    - [19日 周五](#19日-周五-1)&emsp;&emsp;   [18日 周四](#18日-周四-1)&emsp;&emsp;   [17日 周三](#17日-周三-1)&emsp;&emsp;  [16日 周二](#16日-周二-1)
-    - [10日 周三](#10日-周三-1)&emsp;&emsp;   [5日 周五](#5日-周五-1)&emsp;&emsp;     [3日 周三](#3日-周三-1)&emsp;&emsp;    [1日 周一](#1日-周一-1)
+    - [26日 周五](#26日-周五-1)&emsp;&emsp;   [24日 周三](#24日-周三-1)&emsp;&emsp;  [22日 周一](#22日-周一-1)
+    - [19日 周五](#19日-周五-1)&emsp;&emsp;   [18日 周四](#18日-周四-1)&emsp;&emsp;  [17日 周三](#17日-周三-1)&emsp;&emsp;   [16日 周二](#16日-周二-1)
+    - [10日 周三](#10日-周三-1)&emsp;&emsp;   [5日 周五](#5日-周五-1)&emsp;&emsp;    [3日 周三](#3日-周三-1)&emsp;&emsp;     [1日 周一](#1日-周一-1)
   - [1月](#1月)
-    - [29日 周五](#29日-周五)&emsp;&emsp;   [27日 周三](#27日-周三-1)
-    - [26日 周二](#26日-周二-1)&emsp;&emsp;   [19日 周二](#19日-周二-1)&emsp;&emsp;    [18日 周一](#18日-周一)&emsp;&emsp;    [15日 周五](#15日-周五)
-    - [14日 周四](#14日-周四-1)&emsp;&emsp;   [13日 周三](#13日-周三-1)&emsp;&emsp;   [12日 周二](#12日-周二)&emsp;&emsp;    [11日 周一](#11日-周一-1)
-    - [8日 周五](#8日-周五)&emsp;&emsp;     [7日 周四](#7日-周四)&emsp;&emsp;      [6日 周三](#6日-周三)&emsp;&emsp;      [5日 周二](#5日-周二)
+    - [29日 周五](#29日-周五)&emsp;&emsp;     [27日 周三](#27日-周三-1)
+    - [26日 周二](#26日-周二-1)&emsp;&emsp;   [19日 周二](#19日-周二-1)&emsp;&emsp;  [18日 周一](#18日-周一)&emsp;&emsp;     [15日 周五](#15日-周五)
+    - [14日 周四](#14日-周四-1)&emsp;&emsp;   [13日 周三](#13日-周三-1)&emsp;&emsp;  [12日 周二](#12日-周二)&emsp;&emsp;     [11日 周一](#11日-周一-1)
+    - [8日 周五](#8日-周五)&emsp;&emsp;       [7日 周四](#7日-周四)&emsp;&emsp;      [6日 周三](#6日-周三)&emsp;&emsp;       [5日 周二](#5日-周二)
 
 
 
@@ -70,8 +70,16 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2021年
 ## 12月
-### 16日 周四
+### 17日 周五
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 16日 周四
+* [On the quenching of star formation in observed and simulated central galaxies: Evidence for the role of integrated AGN feedback](https://arxiv.org/abs/2112.07672) ([pdf](https://arxiv.org/pdf/2112.07672.pdf)): “Our machine learning (ML) classification reveals supermassive black hole mass (MBH) as the most predictive parameter in determining whether a galaxy is star forming or quenched at redshift z=0 in all three simulations...In simulations we demonstrate that it is the integrated power output of the AGN, rather than its instantaneous activity, which causes galaxies to quench...We find that both gas fractions (fgas) and star formation efficiencies (SFEs) decrease upon transition to quiescence in the observations but SFE is more predictive than fgas in the ML passive/star-forming classification.”
+* [On the formation of massive quiescent galaxies with diverse morphologies in the TNG50 simulation](https://arxiv.org/abs/2112.07679) ([pdf](https://arxiv.org/pdf/2112.07679.pdf)): "Using the TNG50 simulation, we explore the quenching and the morphological evolution of the 102 massive quiescent galaxies in the mass range of 10.5<log(Mstellar/M⊙)<11.5 selected at z=0...We show that galaxies tend to be quenched more rapidly if they: (i) are satellites in massive halos, (ii) have lower star-forming gas fractions, or (iii) inject a larger amount of black hole kinetic feedback energy...we conclude that quiescent discs are mainly disc galaxies that are recently and slowly quenched. Approximately half of the quiescent ellipticals at z=0 are rapidly quenched at higher redshifts while still disc-like...The other half of quiescent ellipticals with the most random motion-dominated kinematics build up large spheroidal components before quenching primarily by mergers, or in some cases, misaligned gas accretion. However, the mergers that contribute to morphological transformation do not immediately quench galaxies "
+* [Metallicity in Quasar Broad Line Regions at Redshift ∼ 6](https://arxiv.org/abs/2112.07799) ([pdf](https://arxiv.org/pdf/2112.07799.pdf)): "Here we present a study of BLR metallicities in 33 quasars at redshift 5.7<z<6.4...BLR gas had been highly metal-enriched at z∼6....no evidence of redshift evolution in quasar BLR metallicities...supporting rapid nuclear star formation at z∼6."
+* [The Magellan M2FS Spectroscopic Survey of High-z Galaxies: Lyα Emitters at z≈6.6 and the Evolution of Lyα Luminosity Function over z≈5.7−6.6](https://arxiv.org/abs/2112.07800) ([pdf](https://arxiv.org/pdf/2112.07800.pdf)): "The sample consists of 36 LAEs selected by the narrow-band (NB921) technique over nearly 2 deg2 in the sky...We detect a density bump at the bright end of the Ly{\alpha} LF that is significantly above the best-fit Schechter function, suggesting that very luminous galaxies tend to reside in overdense regions that have formed large ionized bubbles around them."
+* [Quasar UV Luminosity Function at 3.5<z<5.0 from SDSS Deep Imaging Data](https://arxiv.org/abs/2112.07801) ([pdf](https://arxiv.org/pdf/2112.07801.pdf)): “We present a well-designed sample of more than 1000 type 1 quasars at 3.5<z<5 and derive UV quasar luminosity functions (QLFs) in this redshift range. These quasars were selected using the Sloan Digital Sky Survey (SDSS) imaging data in SDSS Stripe 82 and overlap regions with repeat imaging observations...The evolution of the QLFs from z∼5 to 3.5 can be described by a pure density evolution model (∝10kz) and the parameter k is similar to that at 5<z<7, suggesting a nearly uniform evolution of the quasar density at z=3.5−7.”
+
 
 ### 15日 周三
 * [A Systematic Analysis of Stellar Populations in the Host Galaxies of Changing-look AGNs](https://arxiv.org/abs/2112.07284) ([pdf](https://arxiv.org/pdf/2112.07284.pdf)): "The "Changing-look" active galactic nuclei (CL-AGNs) provide us an unprecedented chance to directly investigate the host galaxy properties with minimal contamination from the luminous central engine during the ``turn-off" state". In this work, for the first time, we systematically characterize the stellar populations and star formation histories (SFHs) of host galaxies for 26 turn-off CL-AGNs. We find that the stellar populations of CL-AGNs are similar to that of normal AGNs, and the CL-AGNs with recent star formations (SF) tend to have higher Eddington ratio. Compared with previous studies, our analysis suggests that there may be a correlation between the CL-AGN host galaxy properties and their CL phenomena. ——Junjie 
