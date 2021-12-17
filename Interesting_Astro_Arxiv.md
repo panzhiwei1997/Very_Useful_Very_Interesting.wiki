@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2021年](#2021年)
   - [12月](#12月)
-    - [16日 周四](#16日-周四)&emsp;&emsp;     [15日 周三](#15日-周三)&emsp;&emsp;  
+    - [17日 周五](#17日-周五)&emsp;&emsp;     [16日 周四](#16日-周四)&emsp;&emsp;    [15日 周三](#15日-周三)&emsp;&emsp;  
     - [14日 周二](#14日-周二)&emsp;&emsp;     [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)&emsp;&emsp;     [9日 周四](#9日-周四)
     - [8日 周三](#8日-周三)&emsp;&emsp;       [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)&emsp;&emsp;       [1日 周三](#1日-周三)
   - [11月](#11月)
@@ -70,8 +70,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2021年
 ## 12月
-### 17日 周五
+### 20日 周一
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 17日 周五
+* [Extracting Photometric Redshift from Galaxy Flux and Image Data using Neural Networks in the CSST Survey](https://arxiv.org/abs/2112.08690) ([pdf](https://arxiv.org/pdf/2112.08690.pdf)): “We generate mock galaxy images based on the observational images from the Advanced Camera for Surveys of Hubble Space Telescope (HST-ACS) and COSMOS catalogs, considering the CSST instrumental effects. Galaxy flux data are then measured directly from these images by aperture photometry. The Multi-Layer Perceptrons (MLP) and Convolutional Neural Network (CNN) are constructed to predict photo-z from fluxes and images, respectively. We also propose to use an efficient hybrid network, which combines MLP and CNN, by employing transfer learning techniques to investigate the improvement of the result with both flux and image data included...high efficiency as sigma_NMAD = 0.020 and eta = 0.90%.”
 
 ### 16日 周四
 * [On the quenching of star formation in observed and simulated central galaxies: Evidence for the role of integrated AGN feedback](https://arxiv.org/abs/2112.07672) ([pdf](https://arxiv.org/pdf/2112.07672.pdf)): “Our machine learning (ML) classification reveals supermassive black hole mass (MBH) as the most predictive parameter in determining whether a galaxy is star forming or quenched at redshift z=0 in all three simulations...In simulations we demonstrate that it is the integrated power output of the AGN, rather than its instantaneous activity, which causes galaxies to quench...We find that both gas fractions (fgas) and star formation efficiencies (SFEs) decrease upon transition to quiescence in the observations but SFE is more predictive than fgas in the ML passive/star-forming classification.”
