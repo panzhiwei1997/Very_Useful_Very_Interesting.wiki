@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2021年](#2021年)
   - [12月](#12月)
-    - [17日 周五](#17日-周五)&emsp;&emsp;     [16日 周四](#16日-周四)&emsp;&emsp;    [15日 周三](#15日-周三)&emsp;&emsp;  
+    - [20日 周一](#20日-周一)&emsp;&emsp;     [17日 周五](#17日-周五)&emsp;&emsp;    [16日 周四](#16日-周四)&emsp;&emsp;     [15日 周三](#15日-周三)
     - [14日 周二](#14日-周二)&emsp;&emsp;     [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)&emsp;&emsp;     [9日 周四](#9日-周四)
     - [8日 周三](#8日-周三)&emsp;&emsp;       [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)&emsp;&emsp;       [1日 周三](#1日-周三)
   - [11月](#11月)
@@ -70,8 +70,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2021年
 ## 12月
-### 20日 周一
+### 21日 周二
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 20日 周一
+* [A comparative study of the physical properties for a representative sample of Narrow and Broad-line Seyfert galaxies](https://arxiv.org/abs/2112.09150) ([pdf](https://arxiv.org/pdf/2112.09150.pdf)): Looks pretty run-of-the-mill, but maybe there is something useful in it.    ——Luis
+* [Temperature Discrepancy with Photoionization Models of the Narrow Line Region](https://arxiv.org/abs/2112.09510) ([pdf](https://arxiv.org/pdf/2112.09510.pdf)): A highly technical paper that those with interests in AGN SEDs might appreciate.     ——Luis
 
 ### 17日 周五
 * [Extracting Photometric Redshift from Galaxy Flux and Image Data using Neural Networks in the CSST Survey](https://arxiv.org/abs/2112.08690) ([pdf](https://arxiv.org/pdf/2112.08690.pdf)): “We generate mock galaxy images based on the observational images from the Advanced Camera for Surveys of Hubble Space Telescope (HST-ACS) and COSMOS catalogs, considering the CSST instrumental effects. Galaxy flux data are then measured directly from these images by aperture photometry. The Multi-Layer Perceptrons (MLP) and Convolutional Neural Network (CNN) are constructed to predict photo-z from fluxes and images, respectively. We also propose to use an efficient hybrid network, which combines MLP and CNN, by employing transfer learning techniques to investigate the improvement of the result with both flux and image data included...high efficiency as sigma_NMAD = 0.020 and eta = 0.90%.”
