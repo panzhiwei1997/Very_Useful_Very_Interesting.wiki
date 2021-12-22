@@ -7,6 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2021年](#2021年)
   - [12月](#12月)
+    - [22日 周三](#22日-周三)
     - [20日 周一](#20日-周一)&emsp;&emsp;     [17日 周五](#17日-周五)&emsp;&emsp;    [16日 周四](#16日-周四)&emsp;&emsp;     [15日 周三](#15日-周三)
     - [14日 周二](#14日-周二)&emsp;&emsp;     [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)&emsp;&emsp;     [9日 周四](#9日-周四)
     - [8日 周三](#8日-周三)&emsp;&emsp;       [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)&emsp;&emsp;       [1日 周三](#1日-周三)
@@ -70,8 +71,15 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2021年
 ## 12月
-### 21日 周二
+### 23日 周四
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 22日 周三
+* [The initial mass function of stars and the star-formation rates of galaxies](https://arxiv.org/abs/2112.10788) ([pdf](https://arxiv.org/pdf/2112.10788.pdf)): This is Chapter 2 in the book "Star-formation Rates of Galaxies", edited by Veronique Buat and Andreas Zezas, published in April 2021 by Cambridge University Press [ISBN: 9781107184169]. 
+* [SDSS-IV MaNGA: Cannibalism Caught in the Act -- on the Frequency of Occurrence of Multiple Cores in Brightest Cluster Galaxies](https://arxiv.org/abs/2112.10805) ([pdf](https://arxiv.org/pdf/2112.10805.pdf)): “We attempt to resolve the discrepancy by measuring the frequency of BCGs with multiple-cores, which serve as a proxy of the merger rates in the central region... Using 79 BCGs at z=0.06−0.15...we obtain a multiple-core fraction of 0.11±0.04 at z≈0.1 within a 18 kpc radius from the center, which is comparable to the value of 0.08±0.04 derived from mock observations of 218 simulated BCGs from IllustrisTNG.”
+ > An interesting usage of IFU data.   ——Luis
+* [SDSS-IV MaNGA: Understanding Ionized Gas Turbulence using Integral Field Spectroscopy of 4500 Star-Forming Disk Galaxies](https://arxiv.org/abs/2112.11281) ([pdf](https://arxiv.org/pdf/2112.11281.pdf)): “We use the final MaNGA data release DR17 to study the correlation between ionized gas velocity dispersion and galactic star formation rate, finding a tight correlation in which sigma_Ha from galactic HII regions increases significantly from ~ 18-30 km/s broadly in keeping with previous studies....we investigate these correlations in greater detail using multiple emission lines and determine that the observed correlation of sigma_Ha with local star formation rate surface density is driven entirely by the global relation of increasing velocity dispersion at higher total SFR...Our results are most consistent with theoretical models in which turbulence in modern galactic disks is driven primarily by star formation feedback.”
+ > Quite interesting too.   ——Luis
 
 ### 20日 周一
 * [A comparative study of the physical properties for a representative sample of Narrow and Broad-line Seyfert galaxies](https://arxiv.org/abs/2112.09150) ([pdf](https://arxiv.org/pdf/2112.09150.pdf)): Looks pretty run-of-the-mill, but maybe there is something useful in it.    ——Luis
