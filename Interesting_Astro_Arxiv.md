@@ -75,6 +75,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 * [Thermal imaging of dust hiding the black hole in the Active Galaxy NGC 1068](https://arxiv.org/abs/2112.13694) ([pdf](https://arxiv.org/pdf/2112.13694.pdf)): 传统的type2AGN模型是一个thick, nearly edge-on torus hides the central engine，但是之前有文章的观测显示a ring-like emission feature which the authors advocated to be hot dust surrounding the black hole at the radius where the radiation from the central engine evaporates the dust. That ring is too thin and too far tilted from edge-on to hide the central engine, and ad hoc foreground extinction is needed to explain the type-2 classification. 这篇文章的工作支持传统模型。  （Nature）
 * [Central star formation in double-peak gas rich radio galaxies](https://arxiv.org/abs/2112.12796) ([pdf](https://arxiv.org/pdf/2112.12796.pdf)): “the observed DP galaxies are mostly the result of a recent merger that funnelled molecular gas towards the centre and triggered star formation there.”
  > Niankun: Double-peak galaxies are a type of galaxies where the emission lines of the central ionized gas have a double peak shape.
+
  > Luis: This was the most interesting one, actually. Pay attention the role of HST/CSST images.
 
 ### 22日 周三
