@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2021年](#2021年)
   - [12月](#12月)
-    - [22日 周三](#22日-周三)
+    - [28日 周二](#28日-周二)&emsp;&emsp;     [22日 周三](#22日-周三)
     - [20日 周一](#20日-周一)&emsp;&emsp;     [17日 周五](#17日-周五)&emsp;&emsp;    [16日 周四](#16日-周四)&emsp;&emsp;     [15日 周三](#15日-周三)
     - [14日 周二](#14日-周二)&emsp;&emsp;     [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)&emsp;&emsp;     [9日 周四](#9日-周四)
     - [8日 周三](#8日-周三)&emsp;&emsp;       [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)&emsp;&emsp;       [1日 周三](#1日-周三)
@@ -21,7 +21,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [26日 周二](#26日-周二)&emsp;&emsp;     [25日 周一](#25日-周一)&emsp;&emsp;    [22日 周五](#22日-周五)&emsp;&emsp;     [20日 周三](#20日-周三) 
     - [19日 周二](#19日-周二)&emsp;&emsp;     [14日 周四](#14日-周四)&emsp;&emsp;    [13日 周三](#13日-周三)&emsp;&emsp;     [11日 周一](#11日-周一) 
   - [9月](#9月) 
-    - [30日 周四](#30日-周四)&emsp;&emsp;     [28日 周二](#28日-周二)&emsp;&emsp;  
+    - [30日 周四](#30日-周四)&emsp;&emsp;     [28日 周二](#28日-周二-1)&emsp;&emsp;  
     - [27日 周一](#27日-周一)&emsp;&emsp;     [24日 周五](#24日-周五)&emsp;&emsp;    [23日 周四](#23日-周四)&emsp;&emsp;     [17日 周五](#17日-周五)
     - [16日 周四](#16日-周四-1)&emsp;&emsp;   [15日 周三](#15日-周三-1)&emsp;&emsp;  [14日 周二](#14日-周二-1)&emsp;&emsp;   [13日 周一](#13日-周一-1)
     - [9日 周四](#9日-周四)&emsp;&emsp;       [7日 周二](#7日-周二-1)&emsp;&emsp;    [6日 周一](#6日-周一-1)&emsp;&emsp;     [2日 周四](#2日-周四)
@@ -71,8 +71,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2021年
 ## 12月
-### 23日 周四
-* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+### 28日 周二
+* [Thermal imaging of dust hiding the black hole in the Active Galaxy NGC 1068](https://arxiv.org/abs/2112.13694) ([pdf](https://arxiv.org/pdf/2112.13694.pdf)): 传统的type2AGN模型是一个thick, nearly edge-on torus hides the central engine，但是之前有文章的观测显示a ring-like emission feature which the authors advocated to be hot dust surrounding the black hole at the radius where the radiation from the central engine evaporates the dust. That ring is too thin and too far tilted from edge-on to hide the central engine, and ad hoc foreground extinction is needed to explain the type-2 classification. 这篇文章的工作支持传统模型。  （Nature）
+* [Central star formation in double-peak gas rich radio galaxies](https://arxiv.org/abs/2112.12796) ([pdf](https://arxiv.org/pdf/2112.12796.pdf)): “the observed DP galaxies are mostly the result of a recent merger that funnelled molecular gas towards the centre and triggered star formation there.”
+ > Niankun: Double-peak galaxies are a type of galaxies where the emission lines of the central ionized gas have a double peak shape.
+ > Luis: This was the most interesting one, actually. Pay attention the role of HST/CSST images.
 
 ### 22日 周三
 * [The initial mass function of stars and the star-formation rates of galaxies](https://arxiv.org/abs/2112.10788) ([pdf](https://arxiv.org/pdf/2112.10788.pdf)): This is Chapter 2 in the book "Star-formation Rates of Galaxies", edited by Veronique Buat and Andreas Zezas, published in April 2021 by Cambridge University Press [ISBN: 9781107184169]. 
