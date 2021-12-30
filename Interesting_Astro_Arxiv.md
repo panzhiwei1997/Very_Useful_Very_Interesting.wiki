@@ -78,6 +78,10 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
  > Luis: This was the most interesting one, actually. Pay attention the role of HST/CSST images.
 
+ > Bitao: For those galaxies with double peaks in their central sdss spectrum, why it has to be two separate kinematic components that indicate mergers? Couldn't it just be a single rotating component of ionized gas? if galaxies are compact with fast rising rotation curve, I can imagine a central gas component with high rotation velocity. Seems the paper does not discuss this possibility.
+
+ > Niankun: Good point! In the introduction, they say the double-peaked feature is always associated with post-coalescence mergers, and list some references. They aldo admit that they cannot exclude a rotating gaseous disk as the origin of the double-peaked features. This may be the most important caveat in their paper. We could discuss this paper in details during the Galaxy Club of this week.
+
 ### 22日 周三
 * [The initial mass function of stars and the star-formation rates of galaxies](https://arxiv.org/abs/2112.10788) ([pdf](https://arxiv.org/pdf/2112.10788.pdf)): This is Chapter 2 in the book "Star-formation Rates of Galaxies", edited by Veronique Buat and Andreas Zezas, published in April 2021 by Cambridge University Press [ISBN: 9781107184169]. 
 * [SDSS-IV MaNGA: Cannibalism Caught in the Act -- on the Frequency of Occurrence of Multiple Cores in Brightest Cluster Galaxies](https://arxiv.org/abs/2112.10805) ([pdf](https://arxiv.org/pdf/2112.10805.pdf)): “We attempt to resolve the discrepancy by measuring the frequency of BCGs with multiple-cores, which serve as a proxy of the merger rates in the central region... Using 79 BCGs at z=0.06−0.15...we obtain a multiple-core fraction of 0.11±0.04 at z≈0.1 within a 18 kpc radius from the center, which is comparable to the value of 0.08±0.04 derived from mock observations of 218 simulated BCGs from IllustrisTNG.”
