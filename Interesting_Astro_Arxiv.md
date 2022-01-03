@@ -72,7 +72,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 1月
-### 3日 周二一
+### 3日 周一
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2021年
