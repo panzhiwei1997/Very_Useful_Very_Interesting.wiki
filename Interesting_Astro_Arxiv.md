@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [1月](#1月)
-    - [3日 周一](#3日-周一)
+    - [4日 周二](#4日-周二)
 
 - [2021年](#2021年)
   - [12月](#12月)
@@ -47,7 +47,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [31日 周一](#31日-周一)&emsp;&emsp;     [28日 周五](#28日-周五)&emsp;&emsp;    [27日 周四](#27日-周四)&emsp;&emsp;     [26日 周三](#26日-周三)
     - [25日 周二](#25日-周二)&emsp;&emsp;     [24日 周一](#24日-周一)&emsp;&emsp;    [21日 周五](#21日-周五)&emsp;&emsp;     [20日 周四](#20日-周四)
     - [19日 周三](#19日-周三)&emsp;&emsp;     [17日 周一](#17日-周一)&emsp;&emsp;    [14日 周五](#14日-周五)&emsp;&emsp;     [12日 周三](#12日-周三)
-    - [11日 周二](#11日-周二)&emsp;&emsp;     [10日 周一](#10日-周一)&emsp;&emsp;    [7日 周五](#7日-周五)&emsp;&emsp;       [3日 周一](#3日-周一-1)
+    - [11日 周二](#11日-周二)&emsp;&emsp;     [10日 周一](#10日-周一)&emsp;&emsp;    [7日 周五](#7日-周五)&emsp;&emsp;       [3日 周一](#3日-周一)
   - [4月](#4月)
     - [30日 周五](#30日-周五)&emsp;&emsp;     [27日 周二](#27日-周二-1)&emsp;&emsp;    
     - [26日 周一](#26日-周一)&emsp;&emsp;     [23日 周五](#23日-周五-1)&emsp;&emsp;  [22日 周四](#22日-周四-1)&emsp;&emsp;   [21日 周三](#21日-周三-1) 
@@ -72,7 +72,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 1月
-### 3日 周一
+### 4日 周二
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2021年
