@@ -6,8 +6,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
 - [2022年](#2022年)
-  - [1月](#1月)
-    - [5日 周三](#5日-周三)
+  - [1月](#1月) 
+    - [7日 周五](#7日-周五)&emsp;&emsp;       [5日 周三](#5日-周三)
 
 - [2021年](#2021年)
   - [12月](#12月)
@@ -47,7 +47,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [31日 周一](#31日-周一)&emsp;&emsp;     [28日 周五](#28日-周五)&emsp;&emsp;    [27日 周四](#27日-周四)&emsp;&emsp;     [26日 周三](#26日-周三)
     - [25日 周二](#25日-周二)&emsp;&emsp;     [24日 周一](#24日-周一)&emsp;&emsp;    [21日 周五](#21日-周五)&emsp;&emsp;     [20日 周四](#20日-周四)
     - [19日 周三](#19日-周三)&emsp;&emsp;     [17日 周一](#17日-周一)&emsp;&emsp;    [14日 周五](#14日-周五)&emsp;&emsp;     [12日 周三](#12日-周三)
-    - [11日 周二](#11日-周二)&emsp;&emsp;     [10日 周一](#10日-周一)&emsp;&emsp;    [7日 周五](#7日-周五)&emsp;&emsp;       [3日 周一](#3日-周一)
+    - [11日 周二](#11日-周二)&emsp;&emsp;     [10日 周一](#10日-周一)&emsp;&emsp;    [7日 周五](#7日-周五-1)&emsp;&emsp;       [3日 周一](#3日-周一)
   - [4月](#4月)
     - [30日 周五](#30日-周五)&emsp;&emsp;     [27日 周二](#27日-周二-1)&emsp;&emsp;    
     - [26日 周一](#26日-周一)&emsp;&emsp;     [23日 周五](#23日-周五-1)&emsp;&emsp;  [22日 周四](#22日-周四-1)&emsp;&emsp;   [21日 周三](#21日-周三-1) 
@@ -72,6 +72,9 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 1月
+### 7日 周五
+* [The Nobel prizes in physics for astrophysics and gravitation and the Nobel prize for black holes: Past, present, and future](https://arxiv.org/abs/2112.14346) ([pdf](https://arxiv.org/pdf/2112.14346.pdf)): History of BH-related Novel prizes in the past and future.
+
 ### 5日 周三
 * [Are the Newly-Discovered z∼13 Drop-out Sources Starburst Galaxies or Quasars?](https://arxiv.org/abs/2201.00823) ([pdf](https://arxiv.org/pdf/2201.00823.pdf)): "The detection of two z∼13 galaxy candidates...If powered by star formation, the observed ultraviolet (UV) luminosities and number densities can be jointly explained if: (i) these galaxies are extreme star-formers with star formation rates 5−25× higher than those expected....The quasar hypothesis is also plausible, with the UV luminosity produced by black holes of ∼108M⊙ accreting at or slightly above the Eddington rate (fEdd∼1.0)."  Need future spectroscopic confirmation.
 * [Optical spectroscopic observations of intermediate-mass black holes and their host galaxies: the MBH−σ∗ relation](https://arxiv.org/abs/2201.01078) ([pdf](https://arxiv.org/pdf/2201.01078.pdf)): “Using Big Data analysis, we identified 305 IMBH candidates for IMBH and 1623 candidates of `light-weight' SMBHs (2∗105Modot<MBH<106M⊙). For 35 host galaxies from this combined sample with the X-ray-confirmed active galactic nuclei (AGN) we collected and analyzed optical spectroscopic observations.These data do not follow the correlation with MBH established by larger SMBHs.”
