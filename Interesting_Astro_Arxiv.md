@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [1月](#1月) 
-    - [7日 周五](#7日-周五)&emsp;&emsp;       [5日 周三](#5日-周三)
+    - [10日 周一](#10日-周一)&emsp;&emsp;       [7日 周五](#7日-周五)&emsp;&emsp;       [5日 周三](#5日-周三)
 
 - [2021年](#2021年)
   - [12月](#12月)
@@ -47,7 +47,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [31日 周一](#31日-周一)&emsp;&emsp;     [28日 周五](#28日-周五)&emsp;&emsp;    [27日 周四](#27日-周四)&emsp;&emsp;     [26日 周三](#26日-周三)
     - [25日 周二](#25日-周二)&emsp;&emsp;     [24日 周一](#24日-周一)&emsp;&emsp;    [21日 周五](#21日-周五)&emsp;&emsp;     [20日 周四](#20日-周四)
     - [19日 周三](#19日-周三)&emsp;&emsp;     [17日 周一](#17日-周一)&emsp;&emsp;    [14日 周五](#14日-周五)&emsp;&emsp;     [12日 周三](#12日-周三)
-    - [11日 周二](#11日-周二)&emsp;&emsp;     [10日 周一](#10日-周一)&emsp;&emsp;    [7日 周五](#7日-周五-1)&emsp;&emsp;       [3日 周一](#3日-周一)
+    - [11日 周二](#11日-周二)&emsp;&emsp;     [10日 周一](#10日-周一-1)&emsp;&emsp;    [7日 周五](#7日-周五-1)&emsp;&emsp;       [3日 周一](#3日-周一)
   - [4月](#4月)
     - [30日 周五](#30日-周五)&emsp;&emsp;     [27日 周二](#27日-周二-1)&emsp;&emsp;    
     - [26日 周一](#26日-周一)&emsp;&emsp;     [23日 周五](#23日-周五-1)&emsp;&emsp;  [22日 周四](#22日-周四-1)&emsp;&emsp;   [21日 周三](#21日-周三-1) 
@@ -72,6 +72,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 1月
+### 11日 周二
+* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 10日 周一
+* [What drives galaxy quenching? A deep connection between galaxy kinematics and quenching in the local Universe](https://arxiv.org/abs/2201.02484) ([pdf](https://arxiv.org/pdf/2201.02484.pdf)): “We develop a 2D inclined rotating disc model, which we apply to the stellar velocity maps of 1862 galaxies taken from the MaNGA survey (SDSS public Data Release 15). We use a random forest classifier to identify the kinematic parameters...it is the absolute level of velocity dispersion (a property that relates primarily to a galaxy's bulge/spheroidal component) that is most important for separating star forming and quenched galaxies... By invoking the tight relationship between black hole mass and velocity dispersion, and noting that black hole mass traces the total energy released by AGN, we argue that these data support a scenario in which quenching occurs by preventive feedback from AGN.”
+
 ### 7日 周五
 * [The Nobel prizes in physics for astrophysics and gravitation and the Nobel prize for black holes: Past, present, and future](https://arxiv.org/abs/2112.14346) ([pdf](https://arxiv.org/pdf/2112.14346.pdf)): History of BH-related Novel prizes in the past and future.
 
