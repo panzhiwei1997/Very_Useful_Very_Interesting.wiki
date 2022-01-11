@@ -78,6 +78,15 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 ### 11日 周二
 * [The age gradients of galaxies in EAGLE: outside-in quenching as the origin of young bulges in cluster galaxies](https://arxiv.org/abs/2201.03137) ([pdf](https://arxiv.org/pdf/2201.03137.pdf)): “field galaxies continue to develop negative age gradients (younger discs), while cluster galaxies instead develop positive age gradients (younger bulges).”  inside-out quenching & outside-in quenching
 * [Deep Learning in Searching the Spectroscopic Redshift of Quasars](https://arxiv.org/abs/2201.03393) ([pdf](https://arxiv.org/pdf/2201.03393.pdf)): “we here construct a 1--dimensional convolutional neural network (CNN) with a residual neural network (ResNet) structure to estimate the redshift of quasars in Sloan Digital Sky Survey IV (SDSS-IV) catalog from DR16 quasar-only (DR16Q) of eBOSS on a broad range of signal-to-noise ratios, named \code{FNet}.” 97% accuracy.
+* [GOODS-ALMA 2.0: Starbursts in the main sequence reveal compact star formation regulating galaxy evolution prequenching](https://arxiv.org/abs/2201.02633) ([pdf](https://arxiv.org/pdf/2201.02633.pdf)): 
+ > Luis: This paper reminds me of an interesting point: SFGs that have high SFEs do not necessarily have high sSFRs.  Which parameter best describes the starburst mode?  At a deeper level, what is the microphysics behind it? 
+
+ > Yingjie: I guess one of the difficulties is the X_CO or gas-to-dust mass ratio. To mention one simulation paper, https://arxiv.org/abs/2111.05349
+the gas-to-dust mass ratio can extend > 4 orders of magnitude
+
+ > Luis: sure, that can be one factor.  But in principle there is no reason that sSFR and SFE must be equivalent.
+
+ > Yingjie: Agreed. sSFR = SFE * (gas to mass ratio), hence gas fraction does matter.
 
 ### 10日 周一
 * [What drives galaxy quenching? A deep connection between galaxy kinematics and quenching in the local Universe](https://arxiv.org/abs/2201.02484) ([pdf](https://arxiv.org/pdf/2201.02484.pdf)): “We develop a 2D inclined rotating disc model, which we apply to the stellar velocity maps of 1862 galaxies taken from the MaNGA survey (SDSS public Data Release 15). We use a random forest classifier to identify the kinematic parameters...it is the absolute level of velocity dispersion (a property that relates primarily to a galaxy's bulge/spheroidal component) that is most important for separating star forming and quenched galaxies... By invoking the tight relationship between black hole mass and velocity dispersion, and noting that black hole mass traces the total energy released by AGN, we argue that these data support a scenario in which quenching occurs by preventive feedback from AGN.”
