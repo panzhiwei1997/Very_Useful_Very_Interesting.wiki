@@ -7,6 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [1月](#1月) 
+    - [13日 周四](#13日-周四)&emsp;&emsp;
     - [11日 周二](#11日-周二)&emsp;&emsp;     [10日 周一](#10日-周一)&emsp;&emsp;    [7日 周五](#7日-周五)&emsp;&emsp;       [5日 周三](#5日-周三)
 
 - [2021年](#2021年)
@@ -72,8 +73,13 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 1月
-### 12日 周三
+### 14日 周五
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 13日 周四
+* [Fundamental differences in the properties of red and blue quasars: measuring the reddening and accretion properties with X-shooter](https://arxiv.org/abs/2201.04139) ([pdf](https://arxiv.org/pdf/2201.04139.pdf)): “we use X-shooter data, providing spectral coverage from ∼3000−25000 Ang, of a sample of 40 red and blue luminous quasars at 1.45<z<1.65 to explore the connections between the radio, emission-line, and accretion-disc properties...dust reddening can fully explain the observed colours for the majority of the red quasars in our sample...a simple thin accretion-disc model can describe the continua of both the blue and red quasars...the radio emission is more closely connected to circumnuclear/ISM opacity rather than accretion disc or outflow differences.
+”
+* [Spectroastrometry and Reverberation Mapping: the Mass and Geometric Distance of the Supermassive Black Hole in the Quasar 3C 273](https://arxiv.org/abs/2201.04470) ([pdf](https://arxiv.org/pdf/2201.04470.pdf)): " We construct a suite of dynamical models with different geometric configurations and apply a Bayesian approach to obtain the parameter inferences. Overall the obtained masses and distances are insensitive to specific BLR configurations but more or less depend on parameterizations of the vertical distributions."
 
 ### 11日 周二
 * [The age gradients of galaxies in EAGLE: outside-in quenching as the origin of young bulges in cluster galaxies](https://arxiv.org/abs/2201.03137) ([pdf](https://arxiv.org/pdf/2201.03137.pdf)): “field galaxies continue to develop negative age gradients (younger discs), while cluster galaxies instead develop positive age gradients (younger bulges).”  inside-out quenching & outside-in quenching
