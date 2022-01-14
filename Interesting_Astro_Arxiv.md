@@ -73,8 +73,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 1月
-### 14日 周五
+### 17日 周一
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 14日 周五
+* [The Fundamental Planes of Black Hole Activity for Radio-Loud and Radio-Quiet Quasars](https://arxiv.org/abs/2201.04666) ([pdf](https://arxiv.org/pdf/2201.04666.pdf)): “A fundamental plane of accretion activity is fit to a sample of radio-loud and radio-quiet quasars and we find a dichotomy between radio-loud and radio-quiet sources...Our results suggest that the average radio-quiet quasar emission is consistent with advection dominated accretion, while a combination of jet and disc emission dominates in radio-loud quasars...we utilize the fundamental plane as a black hole mass estimation method”
 
 ### 13日 周四
 * [Fundamental differences in the properties of red and blue quasars: measuring the reddening and accretion properties with X-shooter](https://arxiv.org/abs/2201.04139) ([pdf](https://arxiv.org/pdf/2201.04139.pdf)): “we use X-shooter data, providing spectral coverage from ∼3000−25000 Ang, of a sample of 40 red and blue luminous quasars at 1.45<z<1.65 to explore the connections between the radio, emission-line, and accretion-disc properties...dust reddening can fully explain the observed colours for the majority of the red quasars in our sample...a simple thin accretion-disc model can describe the continua of both the blue and red quasars...the radio emission is more closely connected to circumnuclear/ISM opacity rather than accretion disc or outflow differences.
