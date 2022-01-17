@@ -73,8 +73,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 1月
-### 17日 周一
+### 18日 周二
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 17日 周一
+* [Impact of the SpaceX Starlink Satellites on the Zwicky Transient Facility Survey Observations](https://arxiv.org/abs/2201.05343) ([pdf](https://arxiv.org/pdf/2201.05343.pdf)): “the number of affected images is increasing with time as SpaceX deploys more and more satellites. Twilight observations are particularly affected - a fraction of streaked images taken during twilight has increased from less than 0.5% in late 2019 to 18% in 2021 August. We estimate that once the size of the Starlink constellation reaches 10,000, essentially all ZTF images taken during twilight may be affected...the current science operations of ZTF are not yet strongly affected.”
+* [BASS XXX: Distribution Functions of DR2 Eddington-ratios, Black Hole Masses, and X-ray Luminosities](https://arxiv.org/abs/2201.05603) ([pdf](https://arxiv.org/pdf/2201.05603.pdf)): "We find that after accounting for all observational biases, the intrinsic ERDF of Type 2 AGN is significantly skewed towards lower Eddington ratios than the intrinsic ERDF of Type 1 AGN. This result supports the radiation-regulated unification scenario, in which radiation pressure dictates the geometry of the dusty obscuring structure around an AGN...the ERDF (shape) is mass independent."
 
 ### 14日 周五
 * [The Fundamental Planes of Black Hole Activity for Radio-Loud and Radio-Quiet Quasars](https://arxiv.org/abs/2201.04666) ([pdf](https://arxiv.org/pdf/2201.04666.pdf)): “A fundamental plane of accretion activity is fit to a sample of radio-loud and radio-quiet quasars and we find a dichotomy between radio-loud and radio-quiet sources...Our results suggest that the average radio-quiet quasar emission is consistent with advection dominated accretion, while a combination of jet and disc emission dominates in radio-loud quasars...we utilize the fundamental plane as a black hole mass estimation method”
