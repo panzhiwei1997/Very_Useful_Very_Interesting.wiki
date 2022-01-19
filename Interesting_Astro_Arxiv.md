@@ -73,8 +73,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 1月
-### 18日 周二
+### 20日 周四
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 19日 周三
+* [ALMA 200 pc imaging of a z~7 quasar reveals a compact, disk-like host galaxy](https://arxiv.org/abs/2201.06396) ([pdf](https://arxiv.org/pdf/2201.06396.pdf)): “At low redshift, it is well known that extreme supermassive black holes (MBH ≥ 1010), are always hosted by large elliptical galaxies (Kormendy & Ho 2013). At high redshift, there is growing evidence for disk host galaxies, even for the most extreme black holes (e.g., Neeleman et al. 2021). J2348–3054 represents the most distant such example to date, as well as the clearest example based on resolved galaxy dynamics......Kinematic modeling of the [C II] line shows that the dynamical
+mass at large radii is consistent with the gas mass, leaving little room for a significant mass contribution by stars and/or dark matter......using standard assumptions that the dust is heated by star formation, leads to an extremely high central SFR.”
 
 ### 17日 周一
 * [Impact of the SpaceX Starlink Satellites on the Zwicky Transient Facility Survey Observations](https://arxiv.org/abs/2201.05343) ([pdf](https://arxiv.org/pdf/2201.05343.pdf)): “the number of affected images is increasing with time as SpaceX deploys more and more satellites. Twilight observations are particularly affected - a fraction of streaked images taken during twilight has increased from less than 0.5% in late 2019 to 18% in 2021 August. We estimate that once the size of the Starlink constellation reaches 10,000, essentially all ZTF images taken during twilight may be affected...the current science operations of ZTF are not yet strongly affected.”
