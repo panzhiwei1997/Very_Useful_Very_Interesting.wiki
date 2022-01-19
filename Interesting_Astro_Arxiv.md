@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [1月](#1月) 
-    - [17日 周一](#17日-周一)&emsp;&emsp;     [14日 周五](#14日-周五)&emsp;&emsp;    [13日 周四](#13日-周四)&emsp;&emsp;
+    - [19日 周三](#19日-周三)&emsp;&emsp;     [17日 周一](#17日-周一)&emsp;&emsp;    [14日 周五](#14日-周五)&emsp;&emsp;     [13日 周四](#13日-周四)
     - [11日 周二](#11日-周二)&emsp;&emsp;     [10日 周一](#10日-周一)&emsp;&emsp;    [7日 周五](#7日-周五)&emsp;&emsp;       [5日 周三](#5日-周三)
 
 - [2021年](#2021年)
@@ -47,8 +47,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
   - [5月](#5月)
     - [31日 周一](#31日-周一)&emsp;&emsp;     [28日 周五](#28日-周五)&emsp;&emsp;    [27日 周四](#27日-周四)&emsp;&emsp;     [26日 周三](#26日-周三)
     - [25日 周二](#25日-周二)&emsp;&emsp;     [24日 周一](#24日-周一)&emsp;&emsp;    [21日 周五](#21日-周五)&emsp;&emsp;     [20日 周四](#20日-周四)
-    - [19日 周三](#19日-周三)&emsp;&emsp;     [17日 周一](#17日-周一-1)&emsp;&emsp;    [14日 周五](#14日-周五-1)&emsp;&emsp;     [12日 周三](#12日-周三)
-    - [11日 周二](#11日-周二-1)&emsp;&emsp;     [10日 周一](#10日-周一-1)&emsp;&emsp;    [7日 周五](#7日-周五-1)&emsp;&emsp;       [3日 周一](#3日-周一)
+    - [19日 周三](#19日-周三-1)&emsp;&emsp;   [17日 周一](#17日-周一-1)&emsp;&emsp;  [14日 周五](#14日-周五-1)&emsp;&emsp;   [12日 周三](#12日-周三)
+    - [11日 周二](#11日-周二-1)&emsp;&emsp;   [10日 周一](#10日-周一-1)&emsp;&emsp;  [7日 周五](#7日-周五-1)&emsp;&emsp;     [3日 周一](#3日-周一)
   - [4月](#4月)
     - [30日 周五](#30日-周五)&emsp;&emsp;     [27日 周二](#27日-周二-1)&emsp;&emsp;    
     - [26日 周一](#26日-周一)&emsp;&emsp;     [23日 周五](#23日-周五-1)&emsp;&emsp;  [22日 周四](#22日-周四-1)&emsp;&emsp;   [21日 周三](#21日-周三-1) 
@@ -77,8 +77,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 ### 19日 周三
-* [ALMA 200 pc imaging of a z~7 quasar reveals a compact, disk-like host galaxy](https://arxiv.org/abs/2201.06396) ([pdf](https://arxiv.org/pdf/2201.06396.pdf)): “At low redshift, it is well known that extreme supermassive black holes (MBH ≥ 1010), are always hosted by large elliptical galaxies (Kormendy & Ho 2013). At high redshift, there is growing evidence for disk host galaxies, even for the most extreme black holes (e.g., Neeleman et al. 2021). J2348–3054 represents the most distant such example to date, as well as the clearest example based on resolved galaxy dynamics......Kinematic modeling of the [C II] line shows that the dynamical
-mass at large radii is consistent with the gas mass, leaving little room for a significant mass contribution by stars and/or dark matter......using standard assumptions that the dust is heated by star formation, leads to an extremely high central SFR.”
+* [ALMA 200 pc imaging of a z~7 quasar reveals a compact, disk-like host galaxy](https://arxiv.org/abs/2201.06396) ([pdf](https://arxiv.org/pdf/2201.06396.pdf)): “At low redshift, it is well known that extreme supermassive black holes (MBH ≥ 1010), are always hosted by large elliptical galaxies (Kormendy & Ho 2013). At high redshift, there is growing evidence for disk host galaxies, even for the most extreme black holes (e.g., Neeleman et al. 2021). J2348–3054 represents the most distant such example to date, as well as the clearest example based on resolved galaxy dynamics......Kinematic modeling of the [C II] line shows that the dynamical mass at large radii is consistent with the gas mass, leaving little room for a significant mass contribution by stars and/or dark matter......using standard assumptions that the dust is heated by star formation, leads to an extremely high central SFR.” 
+ > Luis: z~7 QSO host galaxy is a compact, gravitationally unstable disk. Amazing!
 
 ### 17日 周一
 * [Impact of the SpaceX Starlink Satellites on the Zwicky Transient Facility Survey Observations](https://arxiv.org/abs/2201.05343) ([pdf](https://arxiv.org/pdf/2201.05343.pdf)): “the number of affected images is increasing with time as SpaceX deploys more and more satellites. Twilight observations are particularly affected - a fraction of streaked images taken during twilight has increased from less than 0.5% in late 2019 to 18% in 2021 August. We estimate that once the size of the Starlink constellation reaches 10,000, essentially all ZTF images taken during twilight may be affected...the current science operations of ZTF are not yet strongly affected.”
