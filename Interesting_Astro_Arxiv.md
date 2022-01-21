@@ -47,7 +47,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三)&emsp;&emsp;       [1日 周二](#1日-周二)
   - [5月](#5月)
     - [31日 周一](#31日-周一)&emsp;&emsp;     [28日 周五](#28日-周五)&emsp;&emsp;    [27日 周四](#27日-周四)&emsp;&emsp;     [26日 周三](#26日-周三)
-    - [25日 周二](#25日-周二)&emsp;&emsp;     [24日 周一](#24日-周一)&emsp;&emsp;    [21日 周五](#21日-周五)&emsp;&emsp;     [20日 周四](#20日-周四-1)
+    - [25日 周二](#25日-周二)&emsp;&emsp;     [24日 周一](#24日-周一)&emsp;&emsp;    [21日 周五](#21日-周五-1)&emsp;&emsp;     [20日 周四](#20日-周四-1)
     - [19日 周三](#19日-周三-1)&emsp;&emsp;   [17日 周一](#17日-周一-1)&emsp;&emsp;  [14日 周五](#14日-周五-1)&emsp;&emsp;   [12日 周三](#12日-周三)
     - [11日 周二](#11日-周二-1)&emsp;&emsp;   [10日 周一](#10日-周一-1)&emsp;&emsp;  [7日 周五](#7日-周五-1)&emsp;&emsp;     [3日 周一](#3日-周一)
   - [4月](#4月)
@@ -78,7 +78,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 ### 21日 周五
-* [title](https://arxiv.org/abs/2201.07803) ([pdf](https://arxiv.org/pdf/2201.07803.pdf): Host dark matter halos of z=1-2 eBOSS quasars: no optical color dependence in clustering signals. ("The observed optical colors of quasars are generally interpreted in one of two frameworks: unified models which attribute color to random orientation of the accretion disk along the line-of-sight, and evolutionary models which invoke connections between quasar systems and their environments.")
+* [Host Dark Matter Halos of SDSS Red and Blue Quasars: No Significant Difference in Large-scale Environment](https://arxiv.org/abs/2201.07803) ([pdf](https://arxiv.org/pdf/2201.07803.pdf): Host dark matter halos of z=1-2 eBOSS quasars: no optical color dependence in clustering signals. ("The observed optical colors of quasars are generally interpreted in one of two frameworks: unified models which attribute color to random orientation of the accretion disk along the line-of-sight, and evolutionary models which invoke connections between quasar systems and their environments.")
 
 ### 20日 周四
 * [Gas Phase Metallicities of Local Ultra-Luminous Infrared Galaxies Follow Normal Star-Forming Galaxies](https://arxiv.org/abs/2201.07478) ([pdf](https://arxiv.org/pdf/2201.07478.pdf)): “Optical spectroscopic measurements appear to show that the gas-phase metallicities of local ultra-luminous infrared galaxies (ULIRGs) are significantly lower than those of normal star-forming galaxies. This difference has resulted in the claim that ULIRGs are fueled by metal-poor gas accretion from the outskirts\cite{Mannucci10}. Here we report on a new set of gas-phase metallicity measurements making use of the far-infrared spectral lines......we find that local ULIRGs lie on the mass-metallicity relation of star-forming galaxies and have metallicities comparable to other galaxies with similar stellar masses and star formation rates. The lack of a departure suggests that ULIRGs follow the same mass assembly mechanism as luminous star-forming galaxies and ∼0.3 dex under-abundance in metallicities derived from optical lines is a result of heavily obscured metal-rich gas which has a negligible effect when using the FIR line diagnostics.”
