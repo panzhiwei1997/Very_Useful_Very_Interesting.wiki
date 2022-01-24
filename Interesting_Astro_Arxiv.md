@@ -74,8 +74,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 1月
-### 24日 周一
+### 25日 周二
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 24日 周一
+* [The Evolution of AGN Activity in Brightest Cluster Galaxies](https://arxiv.org/abs/2201.08398) ([pdf](https://arxiv.org/pdf/2201.08398.pdf)): “The best-fit redshift trend of the AGN-hosting BCG fraction has the form (1+z)^(4.1+/-1.0). One way to explain this result is that member galaxies at high redshift tend to have more cold gas. While BCGs in nearby galaxy clusters grow mostly by dry mergers with cluster members, leading to no increase in AGN activity, BCGs at high redshift could primarily merge with gas-rich satellites, providing fuel for feeding AGNs. ”
 
 ### 21日 周五
 * [Host Dark Matter Halos of SDSS Red and Blue Quasars: No Significant Difference in Large-scale Environment](https://arxiv.org/abs/2201.07803) ([pdf](https://arxiv.org/pdf/2201.07803.pdf): Host dark matter halos of z=1-2 eBOSS quasars: no optical color dependence in clustering signals. ("The observed optical colors of quasars are generally interpreted in one of two frameworks: unified models which attribute color to random orientation of the accretion disk along the line-of-sight, and evolutionary models which invoke connections between quasar systems and their environments.")
