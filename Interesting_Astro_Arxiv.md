@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [1月](#1月) 
-    - [21日 周五](#21日-周五)&emsp;&emsp;     [20日 周四](#20日-周四)
+    - [26日 周三](#26日-周三)&emsp;&emsp;     [24日 周一](#24日-周一)&emsp;&emsp;    [21日 周五](#21日-周五)&emsp;&emsp;     [20日 周四](#20日-周四)
     - [19日 周三](#19日-周三)&emsp;&emsp;     [17日 周一](#17日-周一)&emsp;&emsp;    [14日 周五](#14日-周五)&emsp;&emsp;     [13日 周四](#13日-周四)
     - [11日 周二](#11日-周二)&emsp;&emsp;     [10日 周一](#10日-周一)&emsp;&emsp;    [7日 周五](#7日-周五)&emsp;&emsp;       [5日 周三](#5日-周三)
 
@@ -46,8 +46,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [10日 周四](#10日-周四)&emsp;&emsp;     [9日 周三](#9日-周三)&emsp;&emsp;      [8日 周二](#8日-周二)&emsp;&emsp;       [7日 周一](#7日-周一)
     - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三)&emsp;&emsp;       [1日 周二](#1日-周二)
   - [5月](#5月)
-    - [31日 周一](#31日-周一)&emsp;&emsp;     [28日 周五](#28日-周五)&emsp;&emsp;    [27日 周四](#27日-周四)&emsp;&emsp;     [26日 周三](#26日-周三)
-    - [25日 周二](#25日-周二)&emsp;&emsp;     [24日 周一](#24日-周一)&emsp;&emsp;    [21日 周五](#21日-周五-1)&emsp;&emsp;     [20日 周四](#20日-周四-1)
+    - [31日 周一](#31日-周一)&emsp;&emsp;     [28日 周五](#28日-周五)&emsp;&emsp;    [27日 周四](#27日-周四)&emsp;&emsp;     [26日 周三](#26日-周三-1)
+    - [25日 周二](#25日-周二)&emsp;&emsp;     [24日 周一](#24日-周一-1)&emsp;&emsp;  [21日 周五](#21日-周五-1)&emsp;&emsp;   [20日 周四](#20日-周四-1)
     - [19日 周三](#19日-周三-1)&emsp;&emsp;   [17日 周一](#17日-周一-1)&emsp;&emsp;  [14日 周五](#14日-周五-1)&emsp;&emsp;   [12日 周三](#12日-周三)
     - [11日 周二](#11日-周二-1)&emsp;&emsp;   [10日 周一](#10日-周一-1)&emsp;&emsp;  [7日 周五](#7日-周五-1)&emsp;&emsp;     [3日 周一](#3日-周一)
   - [4月](#4月)
@@ -74,8 +74,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 1月
-### 25日 周二
+### 27日 周四
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 26日 周三
+* [Co-evolution of massive black holes and their host galaxies at high redshift: discrepancies from six cosmological simulations and the key role of JWST](https://arxiv.org/abs/2201.09892) ([pdf](https://arxiv.org/pdf/2201.09892.pdf)): “the Illustris, TNG100, TNG300, Horizon-AGN, EAGLE, and SIMBA large-scale cosmological simulations do not agree on whether BHs at z>4 are overmassive or undermassive at fixed galaxy stellar mass with respect to the M_BH-M_star scaling relation at z=0 (BH mass offsets)......a population of faint quasars with L_bol= 10^45-10^46 erg/s observed by JWST can provide key constraints on the assembly of BHs at high redshift. ”
+* [Fraction of broad absorption line quasars in different radio morphologies](https://arxiv.org/abs/2201.09901) ([pdf](https://arxiv.org/pdf/2201.09901.pdf)): "present the distribution of BAL quasars as a function of quasar orientation by using the radio core-dominance as an orientation indicator.......Our analysis suggests that BAL quasars are more likely to be found in viewing angles close to the equatorial plane of the quasar."
 
 ### 24日 周一
 * [The Evolution of AGN Activity in Brightest Cluster Galaxies](https://arxiv.org/abs/2201.08398) ([pdf](https://arxiv.org/pdf/2201.08398.pdf)): “The best-fit redshift trend of the AGN-hosting BCG fraction has the form (1+z)^(4.1+/-1.0). One way to explain this result is that member galaxies at high redshift tend to have more cold gas. While BCGs in nearby galaxy clusters grow mostly by dry mergers with cluster members, leading to no increase in AGN activity, BCGs at high redshift could primarily merge with gas-rich satellites, providing fuel for feeding AGNs. ”
