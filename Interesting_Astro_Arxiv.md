@@ -7,6 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [1月](#1月) 
+    - [28日 周五](#28日-周五)&emsp;&emsp; 
     - [26日 周三](#26日-周三)&emsp;&emsp;     [24日 周一](#24日-周一)&emsp;&emsp;    [21日 周五](#21日-周五)&emsp;&emsp;     [20日 周四](#20日-周四)
     - [19日 周三](#19日-周三)&emsp;&emsp;     [17日 周一](#17日-周一)&emsp;&emsp;    [14日 周五](#14日-周五)&emsp;&emsp;     [13日 周四](#13日-周四)
     - [11日 周二](#11日-周二)&emsp;&emsp;     [10日 周一](#10日-周一)&emsp;&emsp;    [7日 周五](#7日-周五)&emsp;&emsp;       [5日 周三](#5日-周三)
@@ -46,7 +47,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [10日 周四](#10日-周四)&emsp;&emsp;     [9日 周三](#9日-周三)&emsp;&emsp;      [8日 周二](#8日-周二)&emsp;&emsp;       [7日 周一](#7日-周一)
     - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三)&emsp;&emsp;       [1日 周二](#1日-周二)
   - [5月](#5月)
-    - [31日 周一](#31日-周一)&emsp;&emsp;     [28日 周五](#28日-周五)&emsp;&emsp;    [27日 周四](#27日-周四)&emsp;&emsp;     [26日 周三](#26日-周三-1)
+    - [31日 周一](#31日-周一)&emsp;&emsp;     [28日 周五](#28日-周五-1)&emsp;&emsp;  [27日 周四](#27日-周四)&emsp;&emsp;     [26日 周三](#26日-周三-1)
     - [25日 周二](#25日-周二)&emsp;&emsp;     [24日 周一](#24日-周一-1)&emsp;&emsp;  [21日 周五](#21日-周五-1)&emsp;&emsp;   [20日 周四](#20日-周四-1)
     - [19日 周三](#19日-周三-1)&emsp;&emsp;   [17日 周一](#17日-周一-1)&emsp;&emsp;  [14日 周五](#14日-周五-1)&emsp;&emsp;   [12日 周三](#12日-周三)
     - [11日 周二](#11日-周二-1)&emsp;&emsp;   [10日 周一](#10日-周一-1)&emsp;&emsp;  [7日 周五](#7日-周五-1)&emsp;&emsp;     [3日 周一](#3日-周一)
@@ -74,8 +75,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 1月
-### 27日 周四
+### 31日 周一
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 28日 周五
+* [Exploring the Connection between UV/Optical Variations and Radio Emission in Radio-Quiet Quasars: Clues on Radio Emission Origin](https://arxiv.org/abs/2201.11529) ([pdf](https://arxiv.org/pdf/2201.11529.pdf)): “we find more variable RQQs, which are known to be X-ray relatively brighter, show tentatively weaker radio emission, contrary to the linear X-ray/radio correlation if the radio emission is from or driven by the corona......Alternatively, the radio emission could be due to star formation in the host galaxies.”
 
 ### 26日 周三
 * [Co-evolution of massive black holes and their host galaxies at high redshift: discrepancies from six cosmological simulations and the key role of JWST](https://arxiv.org/abs/2201.09892) ([pdf](https://arxiv.org/pdf/2201.09892.pdf)): “the Illustris, TNG100, TNG300, Horizon-AGN, EAGLE, and SIMBA large-scale cosmological simulations do not agree on whether BHs at z>4 are overmassive or undermassive at fixed galaxy stellar mass with respect to the M_BH-M_star scaling relation at z=0 (BH mass offsets)......a population of faint quasars with L_bol= 10^45-10^46 erg/s observed by JWST can provide key constraints on the assembly of BHs at high redshift. ”
