@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [2月](#2月) 
-    - [7日 周一](#7日-周一)&emsp;&emsp; 
+    - [8日 周二](#8日-周二)&emsp;&emsp;       [7日 周一](#7日-周一)&emsp;&emsp; 
 
   - [1月](#1月) 
     - [28日 周五](#28日-周五)&emsp;&emsp; 
@@ -79,7 +79,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 2022年
 ## 1月
 ### 8日 周二
-* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+* [Astraeus VI: Hierarchical assembly of AGN and their large-scale effect during the Epoch of Reionization](https://arxiv.org/abs/2202.02337) ([pdf](https://arxiv.org/pdf/2202.02337.pdf)): “We find that in all the models yielding a reasonable AGN luminosity function, galaxies dominate overwhelmingly the ionizing budget during the Epoch of Reionization, with AGN accounting for 1-10% of the ionizing budget at z=6 and starting to play a role only below z < 5.”
 
 ### 7日 周一
 * [A nearby galaxy perspective on interstellar dust properties and their evolution](https://arxiv.org/abs/2202.01868) ([pdf](https://arxiv.org/pdf/2202.01868.pdf)): “a wide review of interstellar dust properties and some of the modern techniques”.
