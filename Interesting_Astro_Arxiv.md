@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [2月](#2月) 
-    - [9日 周三](#9日-周三)&emsp;&emsp;      [8日 周二](#8日-周二)&emsp;&emsp;       [7日 周一](#7日-周一)&emsp;&emsp; 
+    - [10日 周四](#10日-周四)&emsp;&emsp;     [9日 周三](#9日-周三)&emsp;&emsp;      [8日 周二](#8日-周二)&emsp;&emsp;       [7日 周一](#7日-周一)
 
   - [1月](#1月) 
     - [28日 周五](#28日-周五)&emsp;&emsp; 
@@ -47,7 +47,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [28日 周一](#28日-周一)&emsp;&emsp;     [25日 周五](#25日-周五)&emsp;&emsp;    [24日 周四](#24日-周四)&emsp;&emsp;     [23日 周三](#23日-周三)
     - [22日 周二](#22日-周二)&emsp;&emsp;     [21日 周一](#21日-周一)&emsp;&emsp;    [18日 周五](#18日-周五)&emsp;&emsp;     [17日 周四](#17日-周四)
     - [16日 周三](#16日-周三)&emsp;&emsp;     [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一)&emsp;&emsp;     [11日 周五](#11日-周五)
-    - [10日 周四](#10日-周四)&emsp;&emsp;     [9日 周三](#9日-周三-1)&emsp;&emsp;      [8日 周二](#8日-周二)&emsp;&emsp;       [7日 周一](#7日-周一-1)
+    - [10日 周四](#10日-周四-1)&emsp;&emsp;   [9日 周三](#9日-周三-1)&emsp;&emsp;    [8日 周二](#8日-周二)&emsp;&emsp;       [7日 周一](#7日-周一-1)
     - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三)&emsp;&emsp;       [1日 周二](#1日-周二)
   - [5月](#5月)
     - [31日 周一](#31日-周一)&emsp;&emsp;     [28日 周五](#28日-周五-1)&emsp;&emsp;  [27日 周四](#27日-周四)&emsp;&emsp;     [26日 周三](#26日-周三-1)
@@ -77,9 +77,13 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 
 # 2022年
-## 1月
-### 10日 周四
+## 2月
+### 11日 周五
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 10日 周四
+* [Quenching of Massive Disk Galaxies in The Illustris-TNG Simulation](https://arxiv.org/abs/2202.04315) ([pdf](https://arxiv.org/pdf/2202.04315.pdf)): “The usually proposed quenching mechanisms, such as bar quenching and environment quenching, seem not suitable for those bulge-less quenched disks in low-density environment......It is found that these galaxies contain less gas and harbor giant supermassive black holes(SMBHs) (above 108M⊙) than their star forming counterparts......We conclude that kinetic AGN feedback in massive red/quenched disk galaxy is the dominant quenching mechanism.”
+* [Can a Single Population Account for the Discriminant Properties in Fast Radio Bursts?](https://arxiv.org/abs/2202.04422) ([pdf](https://arxiv.org/pdf/2202.04422.pdf)): “we perform a statistical analysis using the first Canadian Hydrogen Intensity Mapping Experiment Fast Radio Burst (CHIME/FRB) catalog and identify a few discriminant properties between repeating and non-repeating FRBs.....” They are two populations.
 
 ### 9日 周三
 * [The evolution of the heaviest super-massive black-holes in jetted AGNs](https://arxiv.org/abs/2202.03444) ([pdf](https://arxiv.org/pdf/2202.03444.pdf)): “the space density has a peak at z∼3, which is significantly larger than the value observed in the total AGN population with similar optical/UV luminosities (z∼2.2), but not as extreme as the value previously inferred from X-ray selected blazars (z≳4)...we find a marginal decrease in the jetted fraction at high redshifts (by a factor of ∼2).All these evidences point toward a different evolutionary path in the jetted AGNs compared to the total AGN population.”
