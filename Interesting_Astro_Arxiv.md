@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [2月](#2月) 
-    - [14日 周一](#14日-周一) 
+    - [15日 周二](#15日-周二)&emsp;&emsp;     [14日 周一](#14日-周一) 
     - [10日 周四](#10日-周四)&emsp;&emsp;     [9日 周三](#9日-周三)&emsp;&emsp;      [8日 周二](#8日-周二)&emsp;&emsp;       [7日 周一](#7日-周一)
 
   - [1月](#1月) 
@@ -79,8 +79,14 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 2月
-### 15日 周二
+### 16日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 15日 周二
+* [Strong spiral arms drive secular growth of pseudo bulges in disk galaxies](https://arxiv.org/abs/2202.06932) ([pdf](https://arxiv.org/pdf/2202.06932.pdf)): “We show that galaxies with stronger spiral arms not only tend to have more intense central specific star formation rate (sSFR), larger Balmer absorption line index, and lower 4000-\AA\ break strength, but also have enhanced central sSFR relative to sSFR measured for the whole galaxy. This link is independent of redshift, stellar mass, surface density, and concentration......We explain our results in a picture where spiral arms transport cold gas inward to trigger continuous central star formation, which facilitates the build-up of pseudo bulges.” 
+
+* [Spatially resolved evidence of the impact of quasar driven outflows on recent star formation : The case of Mrk 34](https://arxiv.org/abs/2202.06788) ([pdf](https://arxiv.org/pdf/2202.06788.pdf)): "Our analysis suggests that Mrk 34 is an example of quasar driven outflows simultaneously producing both `positive' and `preventive' feedback, further demonstrating the complex nature of the relationship between quasars and their host galaxies."
+
 
 ### 14日 周一
 * [The discovery of a radio galaxy of at least 5 Mpc](https://arxiv.org/abs/2202.05427) ([pdf](https://arxiv.org/pdf/2202.05427.pdf)): “We discover what is in projection the largest known structure of galactic origin: a giant radio galaxy with a projected proper length of 4.99±0.04 Mpc. The source, named Alcyoneus”
