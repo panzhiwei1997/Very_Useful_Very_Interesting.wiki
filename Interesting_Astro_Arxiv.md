@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [2月](#2月) 
-    - [15日 周二](#15日-周二)&emsp;&emsp;     [14日 周一](#14日-周一) 
+    - [17日 周四](#17日-周四)&emsp;&emsp;     [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一) 
     - [10日 周四](#10日-周四)&emsp;&emsp;     [9日 周三](#9日-周三)&emsp;&emsp;      [8日 周二](#8日-周二)&emsp;&emsp;       [7日 周一](#7日-周一)
 
   - [1月](#1月) 
@@ -46,7 +46,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
   - [6月](#6月)
     - [30日 周三](#30日-周三)&emsp;&emsp;     [29日 周二](#29日-周二)
     - [28日 周一](#28日-周一)&emsp;&emsp;     [25日 周五](#25日-周五)&emsp;&emsp;    [24日 周四](#24日-周四)&emsp;&emsp;     [23日 周三](#23日-周三)
-    - [22日 周二](#22日-周二)&emsp;&emsp;     [21日 周一](#21日-周一)&emsp;&emsp;    [18日 周五](#18日-周五)&emsp;&emsp;     [17日 周四](#17日-周四)
+    - [22日 周二](#22日-周二)&emsp;&emsp;     [21日 周一](#21日-周一)&emsp;&emsp;    [18日 周五](#18日-周五)&emsp;&emsp;     [17日 周四](#17日-周四-1)
     - [16日 周三](#16日-周三)&emsp;&emsp;     [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一-1)&emsp;&emsp;   [11日 周五](#11日-周五)
     - [10日 周四](#10日-周四-1)&emsp;&emsp;   [9日 周三](#9日-周三-1)&emsp;&emsp;    [8日 周二](#8日-周二)&emsp;&emsp;       [7日 周一](#7日-周一-1)
     - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三)&emsp;&emsp;       [1日 周二](#1日-周二)
@@ -79,8 +79,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 2月
-### 16日 周三
+### 18日 周五
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 17日 周四
+* [PyFIT3D and pyPipe3D -- The new version of the Integral Field Spectroscopy data analysis pipeline](https://arxiv.org/abs/2202.08027) ([pdf](https://arxiv.org/pdf/2202.08027.pdf)): “We present a new version of the FIT3D and Pipe3D codes, two packages to derive properties of the stellar populations and the ionized emission lines from optical spectroscopy and integral field spectroscopy data respectively. The new codes have been fully transcribed to Python from the original Perl and C versions”
 
 ### 15日 周二
 * [Strong spiral arms drive secular growth of pseudo bulges in disk galaxies](https://arxiv.org/abs/2202.06932) ([pdf](https://arxiv.org/pdf/2202.06932.pdf)): “We show that galaxies with stronger spiral arms not only tend to have more intense central specific star formation rate (sSFR), larger Balmer absorption line index, and lower 4000-\AA\ break strength, but also have enhanced central sSFR relative to sSFR measured for the whole galaxy. This link is independent of redshift, stellar mass, surface density, and concentration......We explain our results in a picture where spiral arms transport cold gas inward to trigger continuous central star formation, which facilitates the build-up of pseudo bulges.” 
