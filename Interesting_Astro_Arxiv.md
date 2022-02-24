@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [2月](#2月) 
-    - [17日 周四](#17日-周四)&emsp;&emsp;     [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一) 
+    - [22日 周二](#22日-周二)&emsp;&emsp;     [17日 周四](#17日-周四)&emsp;&emsp;     [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一) 
     - [10日 周四](#10日-周四)&emsp;&emsp;     [9日 周三](#9日-周三)&emsp;&emsp;      [8日 周二](#8日-周二)&emsp;&emsp;       [7日 周一](#7日-周一)
 
   - [1月](#1月) 
@@ -46,7 +46,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
   - [6月](#6月)
     - [30日 周三](#30日-周三)&emsp;&emsp;     [29日 周二](#29日-周二)
     - [28日 周一](#28日-周一)&emsp;&emsp;     [25日 周五](#25日-周五)&emsp;&emsp;    [24日 周四](#24日-周四)&emsp;&emsp;     [23日 周三](#23日-周三)
-    - [22日 周二](#22日-周二)&emsp;&emsp;     [21日 周一](#21日-周一)&emsp;&emsp;    [18日 周五](#18日-周五)&emsp;&emsp;     [17日 周四](#17日-周四-1)
+    - [22日 周二](#22日-周二-1)&emsp;&emsp;   [21日 周一](#21日-周一)&emsp;&emsp;    [18日 周五](#18日-周五)&emsp;&emsp;     [17日 周四](#17日-周四-1)
     - [16日 周三](#16日-周三)&emsp;&emsp;     [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一-1)&emsp;&emsp;   [11日 周五](#11日-周五)
     - [10日 周四](#10日-周四-1)&emsp;&emsp;   [9日 周三](#9日-周三-1)&emsp;&emsp;    [8日 周二](#8日-周二)&emsp;&emsp;       [7日 周一](#7日-周一-1)
     - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三)&emsp;&emsp;       [1日 周二](#1日-周二)
@@ -79,8 +79,14 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 2月
-### 18日 周五
+### 24日 周四
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 23日 周三
+* [The SAMI Galaxy Survey: the difference between ionised gas and stellar velocity dispersions](https://arxiv.org/abs/2202.10469) ([pdf](https://arxiv.org/pdf/2202.10469.pdf)): “For star-forming galaxies, σ∗ tends to be larger than σgas, suggesting that stars are in general dynamically hotter than the ionised gas (asymmetric drift)...... the strongest correlation of Δσ is with beam smearing...... The second-strongest correlation is with the contribution of active galactic nuclei (AGN) (or evolved stars) to the ionised gas emission, implying the gas velocity dispersion is strongly affected by the power source.”
+
+### 22日 周二
+* [The Thirty Millimeter Telescope](https://arxiv.org/abs/2202.09962) ([pdf](https://arxiv.org/pdf/2202.09962.pdf)): “describe the design and operational performances of the telescope, photometric calibration methods, and our scientific goals. We show that the telescope has the ability to provide photometry with an uncertainty of less than 5\% for stars brighter than 7, 6.5, and 6~mag in the J, H, and Ks bands, respectively......The repeatability of the photometric measurements for the same star is better than 1\% for bright stars."  (Telescope)
 
 ### 17日 周四
 * [PyFIT3D and pyPipe3D -- The new version of the Integral Field Spectroscopy data analysis pipeline](https://arxiv.org/abs/2202.08027) ([pdf](https://arxiv.org/pdf/2202.08027.pdf)): “We present a new version of the FIT3D and Pipe3D codes, two packages to derive properties of the stellar populations and the ionized emission lines from optical spectroscopy and integral field spectroscopy data respectively. The new codes have been fully transcribed to Python from the original Perl and C versions”
