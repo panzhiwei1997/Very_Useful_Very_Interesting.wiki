@@ -7,8 +7,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [2月](#2月)
-    - [24日 周四](#24日-周四)&emsp;&emsp;     [23日 周三](#23日-周三)&emsp;&emsp;      
-    - [22日 周二](#22日-周二)&emsp;&emsp;     [17日 周四](#17日-周四)&emsp;&emsp;     [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一) 
+    - [25日 周五](#25日-周五)&emsp;&emsp;     [24日 周四](#24日-周四)&emsp;&emsp;    [23日 周三](#23日-周三)&emsp;&emsp;      
+    - [22日 周二](#22日-周二)&emsp;&emsp;     [17日 周四](#17日-周四)&emsp;&emsp;    [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一) 
     - [10日 周四](#10日-周四)&emsp;&emsp;     [9日 周三](#9日-周三)&emsp;&emsp;      [8日 周二](#8日-周二)&emsp;&emsp;       [7日 周一](#7日-周一)
 
   - [1月](#1月) 
@@ -46,7 +46,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [12日 周一](#12日-周一)&emsp;&emsp;     [9日 周五](#9日-周五)&emsp;&emsp;      [8日 周四](#8日-周四)&emsp;&emsp;       [7日 周三](#7日-周三)
   - [6月](#6月)
     - [30日 周三](#30日-周三)&emsp;&emsp;     [29日 周二](#29日-周二)
-    - [28日 周一](#28日-周一)&emsp;&emsp;     [25日 周五](#25日-周五)&emsp;&emsp;    [24日 周四](#24日-周四-1)&emsp;&emsp;   [23日 周三](#23日-周三-1)
+    - [28日 周一](#28日-周一)&emsp;&emsp;     [25日 周五](#25日-周五-1)&emsp;&emsp;  [24日 周四](#24日-周四-1)&emsp;&emsp;   [23日 周三](#23日-周三-1)
     - [22日 周二](#22日-周二-1)&emsp;&emsp;   [21日 周一](#21日-周一)&emsp;&emsp;    [18日 周五](#18日-周五)&emsp;&emsp;     [17日 周四](#17日-周四-1)
     - [16日 周三](#16日-周三)&emsp;&emsp;     [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一-1)&emsp;&emsp;   [11日 周五](#11日-周五)
     - [10日 周四](#10日-周四-1)&emsp;&emsp;   [9日 周三](#9日-周三-1)&emsp;&emsp;    [8日 周二](#8日-周二)&emsp;&emsp;       [7日 周一](#7日-周一-1)
@@ -80,8 +80,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 2月
-### 25日 周五
+### 28日 周一
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 25日 周五
+* [A 6.4yr optical quasi-periodic oscillations in SDSS J075217.84+193542.2: a new candidate for central binary black hole system](https://arxiv.org/abs/2202.11995) ([pdf](https://arxiv.org/pdf/2202.11995.pdf)): “A 6.4yr optical quasi-periodic oscillations (QPOs) is detected in the quasar SDSS J075217.84+193542.2 (=\obj) at a redshift 0.117, of which 13.6yr-long light curve from CSS and ASAS-SN directly described by a sinusoidal function with a periodicity 6.4yr......The optical QPOs strongly indicate a central binary black hole (BBH) system in \obj. The determined two broad Gaussian components in the broad Hα can lead to the BBH system with expected space separation about 0.02pc between the expected two central BHs with determined virial BH masses about 8.8×107M⊙ and 1.04×109M⊙.”
+* [Studying Aspects of the Early Universe with Primordial Black Holes](https://arxiv.org/abs/2202.12140) ([pdf](https://arxiv.org/pdf/2202.12140.pdf)): (phd thesis).
 
 ### 24日 周四
 * [Which galaxy property is the best gauge of the oxygen abundance?](https://arxiv.org/abs/2202.11651) ([pdf](https://arxiv.org/pdf/2202.11651.pdf)): “We corroborate that the stellar mass is the physical parameter that better traces the observed oxygen abundance (i.e., the mass-metallicity relation, MZR).”
