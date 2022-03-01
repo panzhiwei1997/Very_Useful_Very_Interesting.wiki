@@ -6,6 +6,9 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
 - [2022年](#2022年)
+  - [3月](#3月)
+    - [1日 周二](#1日-周二)&emsp;&emsp; 
+
   - [2月](#2月)
     - [25日 周五](#25日-周五)&emsp;&emsp;     [24日 周四](#24日-周四)&emsp;&emsp;    [23日 周三](#23日-周三)&emsp;&emsp;      
     - [22日 周二](#22日-周二)&emsp;&emsp;     [17日 周四](#17日-周四)&emsp;&emsp;    [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一) 
@@ -50,7 +53,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [22日 周二](#22日-周二-1)&emsp;&emsp;   [21日 周一](#21日-周一)&emsp;&emsp;    [18日 周五](#18日-周五)&emsp;&emsp;     [17日 周四](#17日-周四-1)
     - [16日 周三](#16日-周三)&emsp;&emsp;     [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一-1)&emsp;&emsp;   [11日 周五](#11日-周五)
     - [10日 周四](#10日-周四-1)&emsp;&emsp;   [9日 周三](#9日-周三-1)&emsp;&emsp;    [8日 周二](#8日-周二)&emsp;&emsp;       [7日 周一](#7日-周一-1)
-    - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三)&emsp;&emsp;       [1日 周二](#1日-周二)
+    - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三)&emsp;&emsp;       [1日 周二](#1日-周二-1)
   - [5月](#5月)
     - [31日 周一](#31日-周一)&emsp;&emsp;     [28日 周五](#28日-周五-1)&emsp;&emsp;  [27日 周四](#27日-周四)&emsp;&emsp;     [26日 周三](#26日-周三-1)
     - [25日 周二](#25日-周二)&emsp;&emsp;     [24日 周一](#24日-周一-1)&emsp;&emsp;  [21日 周五](#21日-周五-1)&emsp;&emsp;   [20日 周四](#20日-周四-1)
@@ -61,7 +64,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [26日 周一](#26日-周一)&emsp;&emsp;     [23日 周五](#23日-周五-1)&emsp;&emsp;  [22日 周四](#22日-周四-1)&emsp;&emsp;   [21日 周三](#21日-周三-1) 
     - [19日 周一](#19日-周一-1)&emsp;&emsp;   [16日 周五](#16日-周五-1)&emsp;&emsp;  [15日 周四](#15日-周四-1)&emsp;&emsp;   [13日 周二](#13日-周二-1)   
     - [7日 周三](#7日-周三-1)&emsp;&emsp;     [6日 周二](#6日-周二-1)&emsp;&emsp;    [2日 周五](#2日-周五-1)&emsp;&emsp;     [1日 周四](#1日-周四-1)
-  - [3月](#3月)
+  - [3月](#3月-1)
     - [29日 周一](#29日-周一-1)&emsp;&emsp;   [26日 周五](#26日-周五)&emsp;&emsp;    [24日 周三](#24日-周三)
     - [23日 周二](#23日-周二)&emsp;&emsp;     [22日 周一](#22日-周一-2)&emsp;&emsp;  [19日 周五](#19日-周五-2)&emsp;&emsp;   [18日 周四](#18日-周四)
     - [17日 周三](#17日-周三)&emsp;&emsp;     [16日 周二](#16日-周二-2)&emsp;&emsp;  [15日 周一](#15日-周一)&emsp;&emsp;     [11日 周四](#11日-周四-1)
@@ -79,10 +82,14 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 
 # 2022年
-## 2月
-### 28日 周一
+## 3月
+### 2日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
+### 1日 周二
+* [PetroFit: A Python Package for Computing Petrosian Radii and Fitting Galaxy Light Profiles](https://arxiv.org/abs/2202.13493) ([pdf](https://arxiv.org/pdf/2202.13493.pdf)): “It offers end-to-end tools for making accurate photometric measurements, estimating morphological properties, and fitting 2D models to galaxy images.”
+
+## 2月
 ### 25日 周五
 * [A 6.4yr optical quasi-periodic oscillations in SDSS J075217.84+193542.2: a new candidate for central binary black hole system](https://arxiv.org/abs/2202.11995) ([pdf](https://arxiv.org/pdf/2202.11995.pdf)): “A 6.4yr optical quasi-periodic oscillations (QPOs) is detected in the quasar SDSS J075217.84+193542.2 (=\obj) at a redshift 0.117, of which 13.6yr-long light curve from CSS and ASAS-SN directly described by a sinusoidal function with a periodicity 6.4yr......The optical QPOs strongly indicate a central binary black hole (BBH) system in \obj. The determined two broad Gaussian components in the broad Hα can lead to the BBH system with expected space separation about 0.02pc between the expected two central BHs with determined virial BH masses about 8.8×107M⊙ and 1.04×109M⊙.”
 * [Studying Aspects of the Early Universe with Primordial Black Holes](https://arxiv.org/abs/2202.12140) ([pdf](https://arxiv.org/pdf/2202.12140.pdf)): (phd thesis).
