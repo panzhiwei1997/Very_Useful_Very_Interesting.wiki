@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [3月](#3月)
-    - [2日 周三](#2日-周三)&emsp;&emsp;       [1日 周二](#1日-周二)&emsp;&emsp; 
+    - [3日 周四](#3日-周四)&emsp;&emsp;       [2日 周三](#2日-周三)&emsp;&emsp;       [1日 周二](#1日-周二)&emsp;&emsp; 
 
   - [2月](#2月)
     - [25日 周五](#25日-周五)&emsp;&emsp;     [24日 周四](#24日-周四)&emsp;&emsp;    [23日 周三](#23日-周三)&emsp;&emsp;      
@@ -53,7 +53,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [22日 周二](#22日-周二-1)&emsp;&emsp;   [21日 周一](#21日-周一)&emsp;&emsp;    [18日 周五](#18日-周五)&emsp;&emsp;     [17日 周四](#17日-周四-1)
     - [16日 周三](#16日-周三)&emsp;&emsp;     [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一-1)&emsp;&emsp;   [11日 周五](#11日-周五)
     - [10日 周四](#10日-周四-1)&emsp;&emsp;   [9日 周三](#9日-周三-1)&emsp;&emsp;    [8日 周二](#8日-周二)&emsp;&emsp;       [7日 周一](#7日-周一-1)
-    - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三-1)&emsp;&emsp;     [1日 周二](#1日-周二-1)
+    - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四-1)&emsp;&emsp;    [2日 周三](#2日-周三-1)&emsp;&emsp;     [1日 周二](#1日-周二-1)
   - [5月](#5月)
     - [31日 周一](#31日-周一)&emsp;&emsp;     [28日 周五](#28日-周五-1)&emsp;&emsp;  [27日 周四](#27日-周四)&emsp;&emsp;     [26日 周三](#26日-周三-1)
     - [25日 周二](#25日-周二)&emsp;&emsp;     [24日 周一](#24日-周一-1)&emsp;&emsp;  [21日 周五](#21日-周五-1)&emsp;&emsp;   [20日 周四](#20日-周四-1)
@@ -83,8 +83,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 3月
-### 3日 周四
+### 4日 周五
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 3日 周四
+* [The impact of AGN outflows on the surface habitability of terrestrial planets in the Milky Way](https://arxiv.org/abs/2203.00929) ([pdf](https://arxiv.org/pdf/2203.00929.pdf)): “AGN winds can heat atmospheres and drive atmospheric escape, as well as stimulate the formation of nitrogen oxides and thence cause ozone depletion. By developing simple models, we estimate the maximal distance up to which these deleterious effects are rendered significant for Earth-like planets in the Milky Way, and thereby demonstrate that this value may extend to ≲1 kpc. In the case of quasars hosting larger supermassive black holes, such effects could actually influence the AGN host galaxy as a whole.”
 
 ### 2日 周三
 * [Deep Extragalactic VIsible Legacy Survey (DEVILS): The emergence of bulges and decline of disk growth since z=1](https://arxiv.org/abs/2203.00185) ([pdf](https://arxiv.org/pdf/2203.00185.pdf)): “We find that the majority of stellar mass at all epochs lies in disk-like structures. The SMD in the disk population increases in z=1−0.35 and stabilizes/decreases to z=0.This decline is countered by a rapid rise of the SMD in pseudo-bulge population and a consistent growth of spheroidal structures (classical bulges and ellipticals) with significant stellar mass growth in z=1−0.35 and a somewhat flattened trend to z=0.”
