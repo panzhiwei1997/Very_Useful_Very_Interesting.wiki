@@ -7,12 +7,13 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [3月](#3月)
+    - [8日 周二](#8日-周二)&emsp;&emsp;
     - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三)&emsp;&emsp;      [1日 周二](#1日-周二)
 
   - [2月](#2月)
     - [25日 周五](#25日-周五)&emsp;&emsp;     [24日 周四](#24日-周四)&emsp;&emsp;    [23日 周三](#23日-周三)&emsp;&emsp;      
     - [22日 周二](#22日-周二)&emsp;&emsp;     [17日 周四](#17日-周四)&emsp;&emsp;    [15日 周二](#15日-周二)&emsp;&emsp;     [14日 周一](#14日-周一) 
-    - [10日 周四](#10日-周四)&emsp;&emsp;     [9日 周三](#9日-周三)&emsp;&emsp;      [8日 周二](#8日-周二)&emsp;&emsp;       [7日 周一](#7日-周一)
+    - [10日 周四](#10日-周四)&emsp;&emsp;     [9日 周三](#9日-周三)&emsp;&emsp;      [8日 周二](#8日-周二-2)&emsp;&emsp;     [7日 周一](#7日-周一)
 
   - [1月](#1月) 
     - [28日 周五](#28日-周五)&emsp;&emsp; 
@@ -52,7 +53,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [28日 周一](#28日-周一)&emsp;&emsp;     [25日 周五](#25日-周五-1)&emsp;&emsp;  [24日 周四](#24日-周四-1)&emsp;&emsp;   [23日 周三](#23日-周三-1)
     - [22日 周二](#22日-周二-1)&emsp;&emsp;   [21日 周一](#21日-周一)&emsp;&emsp;    [18日 周五](#18日-周五)&emsp;&emsp;     [17日 周四](#17日-周四-1)
     - [16日 周三](#16日-周三)&emsp;&emsp;     [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一-1)&emsp;&emsp;   [11日 周五](#11日-周五)
-    - [10日 周四](#10日-周四-1)&emsp;&emsp;   [9日 周三](#9日-周三-1)&emsp;&emsp;    [8日 周二](#8日-周二)&emsp;&emsp;       [7日 周一](#7日-周一-1)
+    - [10日 周四](#10日-周四-1)&emsp;&emsp;   [9日 周三](#9日-周三-1)&emsp;&emsp;    [8日 周二](#8日-周二-1)&emsp;&emsp;       [7日 周一](#7日-周一-1)
     - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四-1)&emsp;&emsp;    [2日 周三](#2日-周三-1)&emsp;&emsp;     [1日 周二](#1日-周二-1)
   - [5月](#5月)
     - [31日 周一](#31日-周一)&emsp;&emsp;     [28日 周五](#28日-周五-1)&emsp;&emsp;  [27日 周四](#27日-周四)&emsp;&emsp;     [26日 周三](#26日-周三-1)
@@ -83,8 +84,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 3月
-### 7日 周一
+### 9日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 8日 周二
+* [SQUAB I: The first release of Strange QUasar candidates with ABnormal astrometric characteristics from Gaia EDR3 and SDSS](https://arxiv.org/abs/2203.03197) ([pdf](https://arxiv.org/pdf/2203.03197.pdf)): Close quasar pair candidates selected with non-zero parallax & proper motion in GAIA and SDSS. “We obtain two catalogs containing 155 sources and 44 sources” 
+* [Varying fine-structure constant cosmography](https://arxiv.org/abs/2203.02781) ([pdf](https://arxiv.org/pdf/2203.02781.pdf)): interesting idea.
 
 ### 4日 周五
 * [WISDOM Project -- X. The morphology of the molecular ISM in galaxy centres and its dependence on galaxy structure](https://arxiv.org/abs/2203.01358) ([pdf](https://arxiv.org/pdf/2203.01358.pdf)): “We show that early-type galaxies tend to have smooth, regular molecular gas morphologies, while the ISM in spiral galaxy bulges is much more asymmetric and clumpy when observed at the same spatial scales......We find the effective stellar mass surface (or volume) density to be the strongest predictor of the morphology of the molecular gas, while star formation and bars maybe be important secondary drivers. We find that gas self-gravity is not the dominant process.”
