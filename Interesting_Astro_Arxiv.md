@@ -7,13 +7,13 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [3月](#3月)
-    - [8日 周二](#8日-周二)&emsp;&emsp;
+    - [9日 周三](#9日-周三)&emsp;&emsp;       [8日 周二](#8日-周二)&emsp;&emsp;
     - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三)&emsp;&emsp;      [1日 周二](#1日-周二)
 
   - [2月](#2月)
     - [25日 周五](#25日-周五)&emsp;&emsp;     [24日 周四](#24日-周四)&emsp;&emsp;    [23日 周三](#23日-周三)&emsp;&emsp;      
     - [22日 周二](#22日-周二)&emsp;&emsp;     [17日 周四](#17日-周四)&emsp;&emsp;    [15日 周二](#15日-周二)&emsp;&emsp;     [14日 周一](#14日-周一) 
-    - [10日 周四](#10日-周四)&emsp;&emsp;     [9日 周三](#9日-周三)&emsp;&emsp;      [8日 周二](#8日-周二-2)&emsp;&emsp;     [7日 周一](#7日-周一)
+    - [10日 周四](#10日-周四)&emsp;&emsp;     [9日 周三](#9日-周三-2)&emsp;&emsp;    [8日 周二](#8日-周二-2)&emsp;&emsp;     [7日 周一](#7日-周一)
 
   - [1月](#1月) 
     - [28日 周五](#28日-周五)&emsp;&emsp; 
@@ -84,8 +84,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 3月
-### 9日 周三
+### 10日 周四
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 9日 周三
+* [The 2175 ÅBump Features in FeLoBAL Quasars: One Indicator of MW-like Dust in the Nuclear Region of Quasar](https://arxiv.org/abs/2203.03789) ([pdf](https://arxiv.org/pdf/2203.03789.pdf)): “This type of dust grain is generally small, easily disrupted by high-energy photons and has difficulty surviving in the radiation field of the active galactic nucleus (AGN). However, due to the presence of absorption-line outflows, the 2175 Å~ bump feature in quasars, which should be rare, is seen many times in BAL quasars. The shielding effect of outflow clouds allows the MW-like dust grains to be assembled or extends the survival period in the quasar nuclear region.”
+* [Connecting Low- and High-Redshift Weak Emission-Line Quasars via HST Spectroscopy of Lyα Emission](https://arxiv.org/abs/2203.03817) ([pdf](https://arxiv.org/pdf/2203.03817.pdf)): "The ratio of EW[Lyα+NV] to EW[MgII] in our sample is generally small but varied, favoring a soft ionizing continuum scenario for WLQs, and we find a lack of correlation between EW[Lyα+NV] and the X-ray properties of our targets, consistent with a "slim-disk" shielding gas model."
 
 ### 8日 周二
 * [SQUAB I: The first release of Strange QUasar candidates with ABnormal astrometric characteristics from Gaia EDR3 and SDSS](https://arxiv.org/abs/2203.03197) ([pdf](https://arxiv.org/pdf/2203.03197.pdf)): Close quasar pair candidates selected with non-zero parallax & proper motion in GAIA and SDSS. “We obtain two catalogs containing 155 sources and 44 sources” 
