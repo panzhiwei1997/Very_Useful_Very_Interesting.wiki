@@ -7,13 +7,13 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [3月](#3月)
-    - [9日 周三](#9日-周三)&emsp;&emsp;       [8日 周二](#8日-周二)&emsp;&emsp;
+    - [10日 周四](#10日-周四)&emsp;&emsp;     [9日 周三](#9日-周三)&emsp;&emsp;       [8日 周二](#8日-周二)&emsp;&emsp;
     - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三)&emsp;&emsp;      [1日 周二](#1日-周二)
 
   - [2月](#2月)
     - [25日 周五](#25日-周五)&emsp;&emsp;     [24日 周四](#24日-周四)&emsp;&emsp;    [23日 周三](#23日-周三)&emsp;&emsp;      
     - [22日 周二](#22日-周二)&emsp;&emsp;     [17日 周四](#17日-周四)&emsp;&emsp;    [15日 周二](#15日-周二)&emsp;&emsp;     [14日 周一](#14日-周一) 
-    - [10日 周四](#10日-周四)&emsp;&emsp;     [9日 周三](#9日-周三-1)&emsp;&emsp;    [8日 周二](#8日-周二-1)&emsp;&emsp;     [7日 周一](#7日-周一)
+    - [10日 周四](#10日-周四-1)&emsp;&emsp;   [9日 周三](#9日-周三-1)&emsp;&emsp;    [8日 周二](#8日-周二-1)&emsp;&emsp;     [7日 周一](#7日-周一)
 
   - [1月](#1月) 
     - [28日 周五](#28日-周五)&emsp;&emsp; 
@@ -53,7 +53,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [28日 周一](#28日-周一)&emsp;&emsp;     [25日 周五](#25日-周五-1)&emsp;&emsp;  [24日 周四](#24日-周四-1)&emsp;&emsp;   [23日 周三](#23日-周三-1)
     - [22日 周二](#22日-周二-1)&emsp;&emsp;   [21日 周一](#21日-周一)&emsp;&emsp;    [18日 周五](#18日-周五)&emsp;&emsp;     [17日 周四](#17日-周四-1)
     - [16日 周三](#16日-周三)&emsp;&emsp;     [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一-1)&emsp;&emsp;   [11日 周五](#11日-周五)
-    - [10日 周四](#10日-周四-1)&emsp;&emsp;   [9日 周三](#9日-周三-2)&emsp;&emsp;    [8日 周二](#8日-周二-2)&emsp;&emsp;       [7日 周一](#7日-周一-1)
+    - [10日 周四](#10日-周四-2)&emsp;&emsp;   [9日 周三](#9日-周三-2)&emsp;&emsp;    [8日 周二](#8日-周二-2)&emsp;&emsp;       [7日 周一](#7日-周一-1)
     - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四-1)&emsp;&emsp;    [2日 周三](#2日-周三-1)&emsp;&emsp;     [1日 周二](#1日-周二-1)
   - [5月](#5月)
     - [31日 周一](#31日-周一)&emsp;&emsp;     [28日 周五](#28日-周五-1)&emsp;&emsp;  [27日 周四](#27日-周四)&emsp;&emsp;     [26日 周三](#26日-周三-1)
@@ -84,8 +84,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 3月
-### 10日 周四
+### 11日 周五
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 10日 周四
+* [COSMOS2020: Ubiquitous AGN Activity of Massive Quiescent Galaxies at 0<z<5 Revealed by X-ray and Radio Stacking](https://arxiv.org/abs/2203.04322) ([pdf](https://arxiv.org/pdf/2203.04322.pdf)): “ The average X-ray luminosity can not be explained by the X-ray luminosity of X-ray binaries, suggesting that the low-luminosity active galactic nuclei (AGNs) ubiquitously exist in QGs......The enhanced AGN activity in QGs suggested by the individual analysis in the X-ray and radio wavelength supports its important role for quenching at high redshift.”
 
 ### 9日 周三
 * [The 2175 ÅBump Features in FeLoBAL Quasars: One Indicator of MW-like Dust in the Nuclear Region of Quasar](https://arxiv.org/abs/2203.03789) ([pdf](https://arxiv.org/pdf/2203.03789.pdf)): “This type of dust grain is generally small, easily disrupted by high-energy photons and has difficulty surviving in the radiation field of the active galactic nucleus (AGN). However, due to the presence of absorption-line outflows, the 2175 Å~ bump feature in quasars, which should be rare, is seen many times in BAL quasars. The shielding effect of outflow clouds allows the MW-like dust grains to be assembled or extends the survival period in the quasar nuclear region.”
