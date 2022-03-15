@@ -7,13 +7,13 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [3月](#3月)
-    - [14日 周一](#14日-周一)&emsp;&emsp;  
+    - [15日 周二](#15日-周二)&emsp;&emsp;     [14日 周一](#14日-周一)&emsp;&emsp;  
     - [11日 周五](#11日-周五)&emsp;&emsp;     [10日 周四](#10日-周四)&emsp;&emsp;     [9日 周三](#9日-周三)&emsp;&emsp;     [8日 周二](#8日-周二)
     - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三)&emsp;&emsp;      [1日 周二](#1日-周二)
 
   - [2月](#2月)
     - [25日 周五](#25日-周五)&emsp;&emsp;     [24日 周四](#24日-周四)&emsp;&emsp;    [23日 周三](#23日-周三)&emsp;&emsp;      
-    - [22日 周二](#22日-周二)&emsp;&emsp;     [17日 周四](#17日-周四)&emsp;&emsp;    [15日 周二](#15日-周二)&emsp;&emsp;     [14日 周一](#14日-周一-1) 
+    - [22日 周二](#22日-周二)&emsp;&emsp;     [17日 周四](#17日-周四)&emsp;&emsp;    [15日 周二](#15日-周二-1)&emsp;&emsp;   [14日 周一](#14日-周一-1) 
     - [10日 周四](#10日-周四-1)&emsp;&emsp;   [9日 周三](#9日-周三-1)&emsp;&emsp;    [8日 周二](#8日-周二-1)&emsp;&emsp;     [7日 周一](#7日-周一)
 
   - [1月](#1月) 
@@ -53,7 +53,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [30日 周三](#30日-周三)&emsp;&emsp;     [29日 周二](#29日-周二)
     - [28日 周一](#28日-周一)&emsp;&emsp;     [25日 周五](#25日-周五-1)&emsp;&emsp;  [24日 周四](#24日-周四-1)&emsp;&emsp;   [23日 周三](#23日-周三-1)
     - [22日 周二](#22日-周二-1)&emsp;&emsp;   [21日 周一](#21日-周一)&emsp;&emsp;    [18日 周五](#18日-周五)&emsp;&emsp;     [17日 周四](#17日-周四-1)
-    - [16日 周三](#16日-周三)&emsp;&emsp;     [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一-2)&emsp;&emsp;   [11日 周五](#11日-周五-1)
+    - [16日 周三](#16日-周三)&emsp;&emsp;     [15日 周二](#15日-周二-2)&emsp;&emsp;  [14日 周一](#14日-周一-2)&emsp;&emsp;   [11日 周五](#11日-周五-1)
     - [10日 周四](#10日-周四-2)&emsp;&emsp;   [9日 周三](#9日-周三-2)&emsp;&emsp;    [8日 周二](#8日-周二-2)&emsp;&emsp;     [7日 周一](#7日-周一-1)
     - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四-1)&emsp;&emsp;    [2日 周三](#2日-周三-1)&emsp;&emsp;     [1日 周二](#1日-周二-1)
   - [5月](#5月)
@@ -85,8 +85,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 3月
-### 15日 周二
+### 16日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 15日 周二
+* [Estimating Cluster Masses from SDSS Multi-band Images with Transfer Learning](https://arxiv.org/abs/2203.06288) ([pdf](https://arxiv.org/pdf/2203.06288.pdf)): “We designed a semi-supervised deep learning model consisting of two convolutional neural networks. In the first network, a feature extractor is trained to classify the SDSS photometric bands. The second network takes the previously trained features as inputs to estimate their total masses.”
+
 
 ### 14日 周一
 * [A hidden population of massive black holes in simulated dwarf galaxies](https://arxiv.org/abs/2203.05580) ([pdf](https://arxiv.org/pdf/2203.05580.pdf)): “We predict the existence of a large population of MBHs in the local universe with low x-ray luminosities and high contamination from x-ray binaries and the hot interstellar medium that are undetectable by current x-ray surveys. These hidden MBHs make up 76% of all MBHs in local dwarf galaxies, and include many MBHs that are undermassive relative to their host galaxy's stellar mass.”
