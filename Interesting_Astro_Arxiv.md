@@ -7,8 +7,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [3月](#3月)
-    - [16日 周三](#16日-周三)&emsp;&emsp;     [15日 周二](#15日-周二)&emsp;&emsp;     [14日 周一](#14日-周一)&emsp;&emsp;  
-    - [11日 周五](#11日-周五)&emsp;&emsp;     [10日 周四](#10日-周四)&emsp;&emsp;     [9日 周三](#9日-周三)&emsp;&emsp;     [8日 周二](#8日-周二)
+    - [21日 周一](#21日-周一)&emsp;&emsp;     [16日 周三](#16日-周三)&emsp;&emsp;    [15日 周二](#15日-周二)&emsp;&emsp;   [14日 周一](#14日-周一)  
+    - [11日 周五](#11日-周五)&emsp;&emsp;     [10日 周四](#10日-周四)&emsp;&emsp;    [9日 周三](#9日-周三)&emsp;&emsp;     [8日 周二](#8日-周二)
     - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三)&emsp;&emsp;      [1日 周二](#1日-周二)
 
   - [2月](#2月)
@@ -52,7 +52,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
   - [6月](#6月)
     - [30日 周三](#30日-周三)&emsp;&emsp;     [29日 周二](#29日-周二)
     - [28日 周一](#28日-周一)&emsp;&emsp;     [25日 周五](#25日-周五-1)&emsp;&emsp;  [24日 周四](#24日-周四-1)&emsp;&emsp;   [23日 周三](#23日-周三-1)
-    - [22日 周二](#22日-周二-1)&emsp;&emsp;   [21日 周一](#21日-周一)&emsp;&emsp;    [18日 周五](#18日-周五)&emsp;&emsp;     [17日 周四](#17日-周四-1)
+    - [22日 周二](#22日-周二-1)&emsp;&emsp;   [21日 周一](#21日-周一-1)&emsp;&emsp;  [18日 周五](#18日-周五)&emsp;&emsp;     [17日 周四](#17日-周四-1)
     - [16日 周三](#16日-周三-1)&emsp;&emsp;   [15日 周二](#15日-周二-2)&emsp;&emsp;  [14日 周一](#14日-周一-2)&emsp;&emsp;   [11日 周五](#11日-周五-1)
     - [10日 周四](#10日-周四-2)&emsp;&emsp;   [9日 周三](#9日-周三-2)&emsp;&emsp;    [8日 周二](#8日-周二-2)&emsp;&emsp;     [7日 周一](#7日-周一-1)
     - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四-1)&emsp;&emsp;    [2日 周三](#2日-周三-1)&emsp;&emsp;     [1日 周二](#1日-周二-1)
@@ -85,8 +85,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 3月
-### 17日 周四
+### 22日 周二
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 21日 周一
+* [Running Late: Testing Delayed Supermassive Black Hole Growth Models Against the Quasar Luminosity Function](https://arxiv.org/abs/2109.14647) ([pdf](https://arxiv.org/pdf/2109.14647.pdf)): "Recent galaxy formation simulations predict a delayed, or "two-phase", growth of SMBHs: slow, highly intermittent BH growth due to repeated gas ejection by stellar feedback in low-mass galaxies, followed by more sustained gas accretion that eventually brings BHs onto the local scaling relations. The predicted two-phase growth implies a steep increase, or "kink", in BH-galaxy scaling relations...... We develop a parametric, semi-analytic model to compare different SMBH growth models against observations of the quasar luminosity function (QLF) at z∼0.5−4. The best fits suggest that two-phase evolution is significantly preferred by the QLF data over a purely linear scaling relation."
 
 ### 16日 周三
 * [A quasar shedding its dust cocoon at redshift 2](https://arxiv.org/abs/2203.07570) ([pdf](https://arxiv.org/pdf/2203.07570.pdf)): “a dust-reddened, weak broad emission-line quasar (WLQ) undergoing a remarkable broad absorption line (BAL) transformation.” They suggest that WLQ maybe a phase between the LoBAL-HiBAL/nonBAL transofrmation. They both favor shielding gas (wind-dominated) scenario.
