@@ -7,12 +7,13 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [3月](#3月)
+    - [23日 周三](#23日-周三)&emsp;&emsp;
     - [21日 周一](#21日-周一)&emsp;&emsp;     [16日 周三](#16日-周三)&emsp;&emsp;    [15日 周二](#15日-周二)&emsp;&emsp;   [14日 周一](#14日-周一)  
     - [11日 周五](#11日-周五)&emsp;&emsp;     [10日 周四](#10日-周四)&emsp;&emsp;    [9日 周三](#9日-周三)&emsp;&emsp;     [8日 周二](#8日-周二)
     - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三)&emsp;&emsp;      [1日 周二](#1日-周二)
 
   - [2月](#2月)
-    - [25日 周五](#25日-周五)&emsp;&emsp;     [24日 周四](#24日-周四)&emsp;&emsp;    [23日 周三](#23日-周三)&emsp;&emsp;      
+    - [25日 周五](#25日-周五)&emsp;&emsp;     [24日 周四](#24日-周四)&emsp;&emsp;    [23日 周三](#23日-周三-1)&emsp;&emsp;      
     - [22日 周二](#22日-周二)&emsp;&emsp;     [17日 周四](#17日-周四)&emsp;&emsp;    [15日 周二](#15日-周二-1)&emsp;&emsp;   [14日 周一](#14日-周一-1) 
     - [10日 周四](#10日-周四-1)&emsp;&emsp;   [9日 周三](#9日-周三-1)&emsp;&emsp;    [8日 周二](#8日-周二-1)&emsp;&emsp;     [7日 周一](#7日-周一)
 
@@ -51,7 +52,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [12日 周一](#12日-周一)&emsp;&emsp;     [9日 周五](#9日-周五)&emsp;&emsp;      [8日 周四](#8日-周四)&emsp;&emsp;       [7日 周三](#7日-周三)
   - [6月](#6月)
     - [30日 周三](#30日-周三)&emsp;&emsp;     [29日 周二](#29日-周二)
-    - [28日 周一](#28日-周一)&emsp;&emsp;     [25日 周五](#25日-周五-1)&emsp;&emsp;  [24日 周四](#24日-周四-1)&emsp;&emsp;   [23日 周三](#23日-周三-1)
+    - [28日 周一](#28日-周一)&emsp;&emsp;     [25日 周五](#25日-周五-1)&emsp;&emsp;  [24日 周四](#24日-周四-1)&emsp;&emsp;   [23日 周三](#23日-周三-2)
     - [22日 周二](#22日-周二-1)&emsp;&emsp;   [21日 周一](#21日-周一-1)&emsp;&emsp;  [18日 周五](#18日-周五)&emsp;&emsp;     [17日 周四](#17日-周四-1)
     - [16日 周三](#16日-周三-1)&emsp;&emsp;   [15日 周二](#15日-周二-2)&emsp;&emsp;  [14日 周一](#14日-周一-2)&emsp;&emsp;   [11日 周五](#11日-周五-1)
     - [10日 周四](#10日-周四-2)&emsp;&emsp;   [9日 周三](#9日-周三-2)&emsp;&emsp;    [8日 周二](#8日-周二-2)&emsp;&emsp;     [7日 周一](#7日-周一-1)
@@ -85,8 +86,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 3月
-### 22日 周二
+### 24日 周四
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 23日 周三
+* [A New Infrared Criterion for Selecting Active Galactic Nuclei to Lower Luminosities](https://arxiv.org/abs/2203.11217) ([pdf](https://arxiv.org/pdf/2203.11217.pdf)): “We present a selection criterion in mid-IR color space to select Active Galactic Nuclei (AGNs) with a ∼80% accuracy and a completeness of ∼16%. This is the first mid-IR color selection defined by solely using the distribution of Type I and Type II optical spectroscopic AGNs in WISE mid-IR color space...... our new criterion targets a less luminous population of AGNs, with on average lower [O III] luminosities by ∼30% (>0.1 dex) compared to typical WISE color-color selections.”
 
 ### 21日 周一
 * [Running Late: Testing Delayed Supermassive Black Hole Growth Models Against the Quasar Luminosity Function](https://arxiv.org/abs/2109.14647) ([pdf](https://arxiv.org/pdf/2109.14647.pdf)): "Recent galaxy formation simulations predict a delayed, or "two-phase", growth of SMBHs: slow, highly intermittent BH growth due to repeated gas ejection by stellar feedback in low-mass galaxies, followed by more sustained gas accretion that eventually brings BHs onto the local scaling relations. The predicted two-phase growth implies a steep increase, or "kink", in BH-galaxy scaling relations...... We develop a parametric, semi-analytic model to compare different SMBH growth models against observations of the quasar luminosity function (QLF) at z∼0.5−4. The best fits suggest that two-phase evolution is significantly preferred by the QLF data over a purely linear scaling relation."
