@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [3月](#3月)
-    - [28日 周一](#28日-周一)&emsp;&emsp;     [23日 周三](#23日-周三)&emsp;&emsp;
+    - [29日 周二](#29日-周二)&emsp;&emsp;     [28日 周一](#28日-周一)&emsp;&emsp;     [23日 周三](#23日-周三)&emsp;&emsp;
     - [21日 周一](#21日-周一)&emsp;&emsp;     [16日 周三](#16日-周三)&emsp;&emsp;    [15日 周二](#15日-周二)&emsp;&emsp;   [14日 周一](#14日-周一)  
     - [11日 周五](#11日-周五)&emsp;&emsp;     [10日 周四](#10日-周四)&emsp;&emsp;    [9日 周三](#9日-周三)&emsp;&emsp;     [8日 周二](#8日-周二)
     - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三)&emsp;&emsp;      [1日 周二](#1日-周二)
@@ -86,8 +86,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 3月
-### 29日 周二
+### 30日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 29日 周二
+* [Overview of the LAMOST survey in the first decade](https://arxiv.org/abs/2203.14300) ([pdf](https://arxiv.org/pdf/2203.14300.pdf))
 
 ### 28日 周一
 * [Centrally Concentrated H I Distribution Enhances Star Formation in Galaxies](https://arxiv.org/abs/2203.13405) ([pdf](https://arxiv.org/pdf/2203.13405.pdf)): “galaxies with a high value of K tend to have more centrally concentrated H I distribution within the optical disk of the galaxy at fixed conditions, and that larger values of K are associated with higher levels of total and central SFR. The results suggest that the global concentration of H I plays an important role in facilitating the conversion of neutral atomic hydrogen to molecular hydrogen gas, which, in turn, affects the star formation activity throughout the optical disk.” （KIAA）
