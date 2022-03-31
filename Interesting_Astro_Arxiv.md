@@ -7,9 +7,9 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [3月](#3月)
-    - [29日 周二](#29日-周二)&emsp;&emsp;     [28日 周一](#28日-周一)&emsp;&emsp;     [23日 周三](#23日-周三)&emsp;&emsp;
-    - [21日 周一](#21日-周一)&emsp;&emsp;     [16日 周三](#16日-周三)&emsp;&emsp;    [15日 周二](#15日-周二)&emsp;&emsp;   [14日 周一](#14日-周一)  
-    - [11日 周五](#11日-周五)&emsp;&emsp;     [10日 周四](#10日-周四)&emsp;&emsp;    [9日 周三](#9日-周三)&emsp;&emsp;     [8日 周二](#8日-周二)
+    - [30日 周三](#30日-周三)&emsp;&emsp;     [29日 周二](#29日-周二)&emsp;&emsp;     [28日 周一](#28日-周一)&emsp;&emsp;   [23日 周三](#23日-周三)
+    - [21日 周一](#21日-周一)&emsp;&emsp;     [16日 周三](#16日-周三)&emsp;&emsp;    [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一)  
+    - [11日 周五](#11日-周五)&emsp;&emsp;     [10日 周四](#10日-周四)&emsp;&emsp;    [9日 周三](#9日-周三)&emsp;&emsp;      [8日 周二](#8日-周二)
     - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三)&emsp;&emsp;      [1日 周二](#1日-周二)
 
   - [2月](#2月)
@@ -86,8 +86,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 3月
-### 30日 周三
+### 31日 周四
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 30日 周三
+* [Coincidence between morphology and star-formation activity through cosmic time: the impact of the bulge growth](https://arxiv.org/abs/2203.15819) ([pdf](https://arxiv.org/pdf/2203.15819.pdf)): “A bulge, if present, is often quiescent, independently of the morphology or the star formation activity of the host galaxy. Additionally, if a galaxy is quiescent, with a large probability, is hosting a bulge. Conversely, if the galaxy has a disky shape is highly probable to be star forming.”
+* [A Rapid and Large-Amplitude X-ray Dimming Event in a z ~ 2.6 Radio-Quiet Quasar](https://arxiv.org/abs/2203.15824) ([pdf](https://arxiv.org/pdf/2203.15824.pdf)): “Such an extremely fast and large-amplitude X-ray variability event has not been reported before in luminous quasars with such massive SMBHs. The X-ray dimming is best explained by a fast-moving absorber crossing the line of sight and fully covering the X-ray emitting corona...... the high-velocity X-ray absorber is probably related to a powerful accretion-disk wind. Such an energetic wind may eventually evolve into a massive galactic-scale outflow, providing efficient feedback to the host galaxy.”
 
 ### 29日 周二
 * [Overview of the LAMOST survey in the first decade](https://arxiv.org/abs/2203.14300) ([pdf](https://arxiv.org/pdf/2203.14300.pdf))
