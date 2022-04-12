@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [4月](#4月)
-    - [8日 周五](#8日-周五)&emsp;&emsp;       [4日 周一](#4日-周一)&emsp;&emsp;     [1日 周五](#1日-周五)
+    - [12日 周二](#12日-周二)&emsp;&emsp;       [8日 周五](#8日-周五)&emsp;&emsp;       [4日 周一](#4日-周一)&emsp;&emsp;     [1日 周五](#1日-周五)
   - [3月](#3月)
     - [31日 周四](#31日-周四)&emsp;&emsp;     [29日 周二](#29日-周二)&emsp;&emsp;     [28日 周一](#28日-周一)&emsp;&emsp;   [23日 周三](#23日-周三)
     - [21日 周一](#21日-周一)&emsp;&emsp;     [16日 周三](#16日-周三)&emsp;&emsp;    [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一)  
@@ -86,8 +86,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 4月
-### 11日 周一
+### 13日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 12日 周二
+* [Using gamma-ray observation of dwarf spheroidal galaxy to test a dark matter model that can interpret the W-boson mass anomaly](https://arxiv.org/abs/2204.04688) ([pdf](https://arxiv.org/pdf/2204.04688.pdf)): ”A recent result from Fermilab suggests that the measured W-boson mass deviates from the prediction of the Standard Model with a significance of >7σ, and there may exist new physics beyond the SM. It is proposed that the inert two Higgs doublet model (i2HDM) can well explain the new W-boson mass......suggesting i2HDM is a promising model that can interpret the W-boson mass anomaly, GeV excess, and antiproton excess.“
 
 ### 8日 周五
 * [RESOLVE and ECO: Finding Low-Metallicity z∼0 Dwarf AGN Candidates Using Optimized Emission-Line Diagnostics](https://arxiv.org/abs/2204.03633) ([pdf](https://arxiv.org/pdf/2204.03633.pdf)): “Our photoionization grids show that the [O III]/Hβ versus [S II]/Hα diagram (SII plot) and [O III]/Hβ versus [O I]/Hα diagram (OI plot) are less metallicity sensitive and more successful in identifying dwarf AGN than the popular [O III]/Hβ versus [N II]/Hα diagnostic (NII plot or "BPT diagram")......we find the z∼0 AGN percentage in dwarfs with strong emission lines to be ∼3-15%, far exceeding most previous optical estimates (∼1%).”
