@@ -7,6 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [4月](#4月)
+    - [13日 周三](#13日-周三)&emsp;&emsp; 
     - [12日 周二](#12日-周二)&emsp;&emsp;       [8日 周五](#8日-周五)&emsp;&emsp;       [4日 周一](#4日-周一)&emsp;&emsp;     [1日 周五](#1日-周五)
   - [3月](#3月)
     - [31日 周四](#31日-周四)&emsp;&emsp;     [29日 周二](#29日-周二)&emsp;&emsp;     [28日 周一](#28日-周一)&emsp;&emsp;   [23日 周三](#23日-周三)
@@ -37,7 +38,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
   - [10月](#10月)
     - [28日 周四](#28日-周四)&emsp;&emsp;     [27日 周三](#27日-周三)
     - [26日 周二](#26日-周二)&emsp;&emsp;     [25日 周一](#25日-周一)&emsp;&emsp;    [22日 周五](#22日-周五)&emsp;&emsp;     [20日 周三](#20日-周三) 
-    - [19日 周二](#19日-周二)&emsp;&emsp;     [14日 周四](#14日-周四)&emsp;&emsp;    [13日 周三](#13日-周三)&emsp;&emsp;     [11日 周一](#11日-周一) 
+    - [19日 周二](#19日-周二)&emsp;&emsp;     [14日 周四](#14日-周四)&emsp;&emsp;    [13日 周三](#13日-周三-1)&emsp;&emsp;     [11日 周一](#11日-周一) 
   - [9月](#9月) 
     - [30日 周四](#30日-周四)&emsp;&emsp;     [28日 周二](#28日-周二-1)&emsp;&emsp;  
     - [27日 周一](#27日-周一)&emsp;&emsp;     [24日 周五](#24日-周五)&emsp;&emsp;    [23日 周四](#23日-周四)&emsp;&emsp;     [17日 周五](#17日-周五)
@@ -80,14 +81,19 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
   - [1月](#1月-1)
     - [29日 周五](#29日-周五)&emsp;&emsp;     [27日 周三](#27日-周三-1)
     - [26日 周二](#26日-周二-1)&emsp;&emsp;   [19日 周二](#19日-周二-1)&emsp;&emsp;  [18日 周一](#18日-周一)&emsp;&emsp;     [15日 周五](#15日-周五)
-    - [14日 周四](#14日-周四-1)&emsp;&emsp;   [13日 周三](#13日-周三-1)&emsp;&emsp;  [12日 周二](#12日-周二)&emsp;&emsp;     [11日 周一](#11日-周一-1)
-    - [8日 周五](#8日-周五-1)&emsp;&emsp;     [7日 周四](#7日-周四)&emsp;&emsp;    [6日 周三](#6日-周三)&emsp;&emsp;       [5日 周二](#5日-周二)
+    - [14日 周四](#14日-周四-1)&emsp;&emsp;   [13日 周三](#13日-周三-2)&emsp;&emsp;  [12日 周二](#12日-周二-1)&emsp;&emsp;   [11日 周一](#11日-周一-1)
+    - [8日 周五](#8日-周五-1)&emsp;&emsp;     [7日 周四](#7日-周四)&emsp;&emsp;      [6日 周三](#6日-周三)&emsp;&emsp;       [5日 周二](#5日-周二)
 
 
 # 2022年
 ## 4月
-### 13日 周三
+### 14日 周四
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 13日 周三
+* [BASS XXV: DR2 Broad-line Based Black Hole Mass Estimates and Biases from Obscuration](https://arxiv.org/abs/2204.05321) ([pdf](https://arxiv.org/pdf/2204.05321.pdf)): “We find that broad Hα emission lines in obscured AGNs (log(NH/cm−2)>22.0) are on average a factor of 8.0+4.1−2.4 weaker, relative to ultra-hard X-ray emission, and about 35 +7−12\% narrower than in unobscured sources (i.e., log(NH/cm−2)<21.5). This indicates that the innermost part of the broad-line region is preferentially absorbed. Consequently, current single-epoch MBH prescriptions result in severely underestimated (>1 dex) masses for Type 1.9 sources (AGNs with broad Hα but no broad Hβ) and/or sources with log(NH/cm−2)>22.0. We provide simple multiplicative corrections.“
+* [Non-thermal emission from fall-back clouds in the Broad-Line Region of Active Galactic Nuclei](https://arxiv.org/abs/2204.05361) ([pdf](https://arxiv.org/pdf/2204.05361.pdf)): "The dynamical character of BLR is consistent with the scenario that has been branded as the Failed Radiatively Accelerated Dusty Outflow (FRADO; Czerny & Hryniewicz 2011). In this scheme, frequent high-velocity impacts of BLR clouds falling back onto the underlying accretion disk are predicted...... We find that the non-thermal processes caused by the impacts of clouds can lead to emission in the X-ray and the gamma-ray bands, playing the cloud density and metallicity a key role."
+
 
 ### 12日 周二
 * [Using gamma-ray observation of dwarf spheroidal galaxy to test a dark matter model that can interpret the W-boson mass anomaly](https://arxiv.org/abs/2204.04688) ([pdf](https://arxiv.org/pdf/2204.04688.pdf)): ”A recent result from Fermilab suggests that the measured W-boson mass deviates from the prediction of the Standard Model with a significance of >7σ, and there may exist new physics beyond the SM. It is proposed that the inert two Higgs doublet model (i2HDM) can well explain the new W-boson mass......suggesting i2HDM is a promising model that can interpret the W-boson mass anomaly, GeV excess, and antiproton excess.“
