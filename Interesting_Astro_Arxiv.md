@@ -7,8 +7,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [4月](#4月)
-    - [13日 周三](#13日-周三)&emsp;&emsp; 
-    - [12日 周二](#12日-周二)&emsp;&emsp;       [8日 周五](#8日-周五)&emsp;&emsp;       [4日 周一](#4日-周一)&emsp;&emsp;     [1日 周五](#1日-周五)
+    - [14日 周四](#14日-周四)&emsp;&emsp;     [13日 周三](#13日-周三) 
+    - [12日 周二](#12日-周二)&emsp;&emsp;     [8日 周五](#8日-周五)&emsp;&emsp;       [4日 周一](#4日-周一)&emsp;&emsp;     [1日 周五](#1日-周五)
   - [3月](#3月)
     - [31日 周四](#31日-周四)&emsp;&emsp;     [29日 周二](#29日-周二)&emsp;&emsp;     [28日 周一](#28日-周一)&emsp;&emsp;   [23日 周三](#23日-周三)
     - [21日 周一](#21日-周一)&emsp;&emsp;     [16日 周三](#16日-周三)&emsp;&emsp;    [15日 周二](#15日-周二)&emsp;&emsp;    [14日 周一](#14日-周一)  
@@ -38,7 +38,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
   - [10月](#10月)
     - [28日 周四](#28日-周四)&emsp;&emsp;     [27日 周三](#27日-周三)
     - [26日 周二](#26日-周二)&emsp;&emsp;     [25日 周一](#25日-周一)&emsp;&emsp;    [22日 周五](#22日-周五)&emsp;&emsp;     [20日 周三](#20日-周三) 
-    - [19日 周二](#19日-周二)&emsp;&emsp;     [14日 周四](#14日-周四)&emsp;&emsp;    [13日 周三](#13日-周三-1)&emsp;&emsp;     [11日 周一](#11日-周一) 
+    - [19日 周二](#19日-周二)&emsp;&emsp;     [14日 周四](#14日-周四-1)&emsp;&emsp;  [13日 周三](#13日-周三-1)&emsp;&emsp;     [11日 周一](#11日-周一) 
   - [9月](#9月) 
     - [30日 周四](#30日-周四)&emsp;&emsp;     [28日 周二](#28日-周二-1)&emsp;&emsp;  
     - [27日 周一](#27日-周一)&emsp;&emsp;     [24日 周五](#24日-周五)&emsp;&emsp;    [23日 周四](#23日-周四)&emsp;&emsp;     [17日 周五](#17日-周五)
@@ -81,14 +81,17 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
   - [1月](#1月-1)
     - [29日 周五](#29日-周五)&emsp;&emsp;     [27日 周三](#27日-周三-1)
     - [26日 周二](#26日-周二-1)&emsp;&emsp;   [19日 周二](#19日-周二-1)&emsp;&emsp;  [18日 周一](#18日-周一)&emsp;&emsp;     [15日 周五](#15日-周五)
-    - [14日 周四](#14日-周四-1)&emsp;&emsp;   [13日 周三](#13日-周三-2)&emsp;&emsp;  [12日 周二](#12日-周二-1)&emsp;&emsp;   [11日 周一](#11日-周一-1)
+    - [14日 周四](#14日-周四-2)&emsp;&emsp;   [13日 周三](#13日-周三-2)&emsp;&emsp;  [12日 周二](#12日-周二-1)&emsp;&emsp;   [11日 周一](#11日-周一-1)
     - [8日 周五](#8日-周五-1)&emsp;&emsp;     [7日 周四](#7日-周四)&emsp;&emsp;      [6日 周三](#6日-周三)&emsp;&emsp;       [5日 周二](#5日-周二)
 
 
 # 2022年
 ## 4月
-### 14日 周四
+### 15日 周五
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 14日 周四
+* [A dusty compact object bridging galaxies and quasars at cosmic dawn](https://arxiv.org/abs/2204.06393) ([pdf](https://arxiv.org/pdf/2204.06393.pdf)): “Here we report observations of an ultraviolet compact object, GNz7q, associated with a dust-enshrouded starburst at a redshift of z=7.1899+/-0.0005......A red point source in the far-ultraviolet is identified in deep, high-resolution imaging and slitless spectroscopy. GNz7q is extremely faint in X-rays, which indicates the emergence of a uniquely ultraviolet compact star-forming region or a Compton-thick super-Eddington black-hole accretion disk at the dusty starburst core. In the latter case, the observed properties are consistent with predictions from cosmological simulations and suggest that GNz7q is an antecedent to unobscured luminous quasars at later epochs.”
 
 ### 13日 周三
 * [BASS XXV: DR2 Broad-line Based Black Hole Mass Estimates and Biases from Obscuration](https://arxiv.org/abs/2204.05321) ([pdf](https://arxiv.org/pdf/2204.05321.pdf)): “We find that broad Hα emission lines in obscured AGNs (log(NH/cm−2)>22.0) are on average a factor of 8.0+4.1−2.4 weaker, relative to ultra-hard X-ray emission, and about 35 +7−12\% narrower than in unobscured sources (i.e., log(NH/cm−2)<21.5). This indicates that the innermost part of the broad-line region is preferentially absorbed. Consequently, current single-epoch MBH prescriptions result in severely underestimated (>1 dex) masses for Type 1.9 sources (AGNs with broad Hα but no broad Hβ) and/or sources with log(NH/cm−2)>22.0. We provide simple multiplicative corrections.“
