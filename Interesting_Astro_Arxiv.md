@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [4月](#4月)
-    - [19日 周二](#19日-周二)&emsp;&emsp;     [14日 周四](#14日-周四)&emsp;&emsp;     [13日 周三](#13日-周三) 
+    - [22日 周五](#22日-周五)&emsp;&emsp;     [19日 周二](#19日-周二)&emsp;&emsp;     [14日 周四](#14日-周四)&emsp;&emsp;   [13日 周三](#13日-周三) 
     - [12日 周二](#12日-周二)&emsp;&emsp;     [8日 周五](#8日-周五)&emsp;&emsp;       [4日 周一](#4日-周一)&emsp;&emsp;     [1日 周五](#1日-周五)
   - [3月](#3月)
     - [31日 周四](#31日-周四)&emsp;&emsp;     [29日 周二](#29日-周二)&emsp;&emsp;     [28日 周一](#28日-周一)&emsp;&emsp;   [23日 周三](#23日-周三)
@@ -37,7 +37,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [5日 周五](#5日-周五)&emsp;&emsp;       [4日 周四](#4日-周四)&emsp;&emsp;      [2日 周二](#2日-周二)&emsp;&emsp;       [1日 周一](#1日-周一)
   - [10月](#10月)
     - [28日 周四](#28日-周四)&emsp;&emsp;     [27日 周三](#27日-周三)
-    - [26日 周二](#26日-周二)&emsp;&emsp;     [25日 周一](#25日-周一)&emsp;&emsp;    [22日 周五](#22日-周五)&emsp;&emsp;     [20日 周三](#20日-周三) 
+    - [26日 周二](#26日-周二)&emsp;&emsp;     [25日 周一](#25日-周一)&emsp;&emsp;    [22日 周五](#22日-周五-1)&emsp;&emsp;   [20日 周三](#20日-周三) 
     - [19日 周二](#19日-周二-1)&emsp;&emsp;   [14日 周四](#14日-周四-1)&emsp;&emsp;  [13日 周三](#13日-周三-1)&emsp;&emsp;   [11日 周一](#11日-周一) 
   - [9月](#9月) 
     - [30日 周四](#30日-周四)&emsp;&emsp;     [28日 周二](#28日-周二-1)&emsp;&emsp;  
@@ -87,8 +87,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 4月
-### 20日 周三
+### 25日 周一
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 22日 周五
+* [The Age of Discovery with the James Webb: Excavating the Spectral Signatures of the First Massive Black Holes](https://arxiv.org/abs/2204.09692) ([pdf](https://arxiv.org/pdf/2204.09692.pdf)): “We model the spectral energy distribution of super-Eddington accreting BHs with millions of solar masses in metal-poor galaxies at z≳8......While the continuum colors are similar to those of typical low-z quasars, strong Hα line emission with a rest-frame equivalent width EWrest≃1300 \rA is so prominent that the line flux affects the broad-band colors significantly. The unique colors, for instance F356W−F560W ≳1 at 7<z<8 and F444W−F770W ≳1 at 9<z<12, provide robust criteria for photometric selection of the rapidly growing seed BHs.”
 
 ### 19日 周二
 * [Baryon Cycles in the Biggest Galaxies](https://arxiv.org/abs/2204.08099) ([pdf](https://arxiv.org/pdf/2204.08099.pdf)): A comprehensive review of AGN feedback & baryon cycles.
