@@ -7,6 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [4月](#4月)
+    - [27日 周三](#27日-周三)&emsp;&emsp;  
     - [22日 周五](#22日-周五)&emsp;&emsp;     [19日 周二](#19日-周二)&emsp;&emsp;     [14日 周四](#14日-周四)&emsp;&emsp;   [13日 周三](#13日-周三) 
     - [12日 周二](#12日-周二)&emsp;&emsp;     [8日 周五](#8日-周五)&emsp;&emsp;       [4日 周一](#4日-周一)&emsp;&emsp;     [1日 周五](#1日-周五)
   - [3月](#3月)
@@ -36,7 +37,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [16日 周二](#16日-周二)&emsp;&emsp;     [12日 周五](#12日-周五)&emsp;&emsp;    [11日 周四](#11日-周四)&emsp;&emsp;     [8日 周一](#8日-周一)
     - [5日 周五](#5日-周五)&emsp;&emsp;       [4日 周四](#4日-周四)&emsp;&emsp;      [2日 周二](#2日-周二)&emsp;&emsp;       [1日 周一](#1日-周一)
   - [10月](#10月)
-    - [28日 周四](#28日-周四)&emsp;&emsp;     [27日 周三](#27日-周三)
+    - [28日 周四](#28日-周四)&emsp;&emsp;     [27日 周三](#27日-周三-1)
     - [26日 周二](#26日-周二)&emsp;&emsp;     [25日 周一](#25日-周一)&emsp;&emsp;    [22日 周五](#22日-周五-1)&emsp;&emsp;   [20日 周三](#20日-周三) 
     - [19日 周二](#19日-周二-1)&emsp;&emsp;   [14日 周四](#14日-周四-1)&emsp;&emsp;  [13日 周三](#13日-周三-1)&emsp;&emsp;   [11日 周一](#11日-周一) 
   - [9月](#9月) 
@@ -79,7 +80,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [19日 周五](#19日-周五-2)&emsp;&emsp;   [18日 周四](#18日-周四-1)&emsp;&emsp;  [17日 周三](#17日-周三-1)&emsp;&emsp;   [16日 周二](#16日-周二-2)
     - [10日 周三](#10日-周三-1)&emsp;&emsp;   [5日 周五](#5日-周五-2)&emsp;&emsp;    [3日 周三](#3日-周三-1)&emsp;&emsp;     [1日 周一](#1日-周一-2)
   - [1月](#1月-1)
-    - [29日 周五](#29日-周五)&emsp;&emsp;     [27日 周三](#27日-周三-1)
+    - [29日 周五](#29日-周五)&emsp;&emsp;     [27日 周三](#27日-周三-2)
     - [26日 周二](#26日-周二-1)&emsp;&emsp;   [19日 周二](#19日-周二-2)&emsp;&emsp;  [18日 周一](#18日-周一)&emsp;&emsp;     [15日 周五](#15日-周五)
     - [14日 周四](#14日-周四-2)&emsp;&emsp;   [13日 周三](#13日-周三-2)&emsp;&emsp;  [12日 周二](#12日-周二-1)&emsp;&emsp;   [11日 周一](#11日-周一-1)
     - [8日 周五](#8日-周五-1)&emsp;&emsp;     [7日 周四](#7日-周四)&emsp;&emsp;      [6日 周三](#6日-周三)&emsp;&emsp;       [5日 周二](#5日-周二)
@@ -87,8 +88,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 4月
-### 25日 周一
+### 28日 周四
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 27日 周三
+* [Diagnostics for PopIII galaxies and Direct Collapse Black Holes in the early universe](https://arxiv.org/abs/2204.11870) ([pdf](https://arxiv.org/pdf/2204.11870.pdf)): “We use new photoionisation models to develop diagnostic diagrams involving various nebular lines. We show that combinations of these diagrams allow the identification and discrimination of the following classes of objects in the early universe: PopIII and Direct Collapse Black Holes (DCBH) in pristine environments, PopIII and DCBH embedded in slightly enriched ISM (Z~10^{-5}-10^{-4}), (metal poor) PopII and AGN in enriched ISM.”
 
 ### 22日 周五
 * [The Age of Discovery with the James Webb: Excavating the Spectral Signatures of the First Massive Black Holes](https://arxiv.org/abs/2204.09692) ([pdf](https://arxiv.org/pdf/2204.09692.pdf)): “We model the spectral energy distribution of super-Eddington accreting BHs with millions of solar masses in metal-poor galaxies at z≳8......While the continuum colors are similar to those of typical low-z quasars, strong Hα line emission with a rest-frame equivalent width EWrest≃1300 \rA is so prominent that the line flux affects the broad-band colors significantly. The unique colors, for instance F356W−F560W ≳1 at 7<z<8 and F444W−F770W ≳1 at 9<z<12, provide robust criteria for photometric selection of the rapidly growing seed BHs.”
