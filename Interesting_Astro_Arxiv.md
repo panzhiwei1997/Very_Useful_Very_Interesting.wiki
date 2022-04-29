@@ -6,8 +6,10 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
 - [2022年](#2022年)
+  - [5月](#5月)
+    - [2日 周一](#2日-周一) 
   - [4月](#4月)
-    - [27日 周三](#27日-周三)&emsp;&emsp;  
+    - [29日 周五](#29日-周五)&emsp;&emsp;     [27日 周三](#27日-周三) 
     - [22日 周五](#22日-周五)&emsp;&emsp;     [19日 周二](#19日-周二)&emsp;&emsp;     [14日 周四](#14日-周四)&emsp;&emsp;   [13日 周三](#13日-周三) 
     - [12日 周二](#12日-周二)&emsp;&emsp;     [8日 周五](#8日-周五)&emsp;&emsp;       [4日 周一](#4日-周一)&emsp;&emsp;     [1日 周五](#1日-周五)
   - [3月](#3月)
@@ -59,7 +61,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [16日 周三](#16日-周三-1)&emsp;&emsp;   [15日 周二](#15日-周二-2)&emsp;&emsp;  [14日 周一](#14日-周一-2)&emsp;&emsp;   [11日 周五](#11日-周五-1)
     - [10日 周四](#10日-周四-2)&emsp;&emsp;   [9日 周三](#9日-周三-2)&emsp;&emsp;    [8日 周二](#8日-周二-2)&emsp;&emsp;     [7日 周一](#7日-周一-1)
     - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四-1)&emsp;&emsp;    [2日 周三](#2日-周三-1)&emsp;&emsp;     [1日 周二](#1日-周二-1)
-  - [5月](#5月)
+  - [5月](#5月-1)
     - [31日 周一](#31日-周一)&emsp;&emsp;     [28日 周五](#28日-周五-1)&emsp;&emsp;  [27日 周四](#27日-周四)&emsp;&emsp;     [26日 周三](#26日-周三-1)
     - [25日 周二](#25日-周二)&emsp;&emsp;     [24日 周一](#24日-周一-1)&emsp;&emsp;  [21日 周五](#21日-周五-1)&emsp;&emsp;   [20日 周四](#20日-周四-1)
     - [19日 周三](#19日-周三-1)&emsp;&emsp;   [17日 周一](#17日-周一-1)&emsp;&emsp;  [14日 周五](#14日-周五-1)&emsp;&emsp;   [12日 周三](#12日-周三)
@@ -80,16 +82,20 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [19日 周五](#19日-周五-2)&emsp;&emsp;   [18日 周四](#18日-周四-1)&emsp;&emsp;  [17日 周三](#17日-周三-1)&emsp;&emsp;   [16日 周二](#16日-周二-2)
     - [10日 周三](#10日-周三-1)&emsp;&emsp;   [5日 周五](#5日-周五-2)&emsp;&emsp;    [3日 周三](#3日-周三-1)&emsp;&emsp;     [1日 周一](#1日-周一-2)
   - [1月](#1月-1)
-    - [29日 周五](#29日-周五)&emsp;&emsp;     [27日 周三](#27日-周三-2)
+    - [29日 周五](#29日-周五-1)&emsp;&emsp;   [27日 周三](#27日-周三-2)
     - [26日 周二](#26日-周二-1)&emsp;&emsp;   [19日 周二](#19日-周二-2)&emsp;&emsp;  [18日 周一](#18日-周一)&emsp;&emsp;     [15日 周五](#15日-周五)
     - [14日 周四](#14日-周四-2)&emsp;&emsp;   [13日 周三](#13日-周三-2)&emsp;&emsp;  [12日 周二](#12日-周二-1)&emsp;&emsp;   [11日 周一](#11日-周一-1)
     - [8日 周五](#8日-周五-1)&emsp;&emsp;     [7日 周四](#7日-周四)&emsp;&emsp;      [6日 周三](#6日-周三)&emsp;&emsp;       [5日 周二](#5日-周二)
 
 
 # 2022年
-## 4月
-### 28日 周四
+## 5月
+### 2日 周一
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+## 4月
+### 29日 周五
+* [A Near-Infrared look at AGN Feedback in Bulgeless Galaxies](https://arxiv.org/abs/2204.13238) ([pdf](https://arxiv.org/pdf/2204.13238.pdf)): “we obtained near-infrared spectroscopic observations of a sample of low-redshift bulgeless galaxies with mid-infrared colors suggestive of AGN......The fact that they lack a significant bulge component indicates that secular processes, likely independent of major mergers, grew these BHs to supermassive sizes......There is an indication that these two galaxies have stellar masses significantly lower than expected from their dark matter halo masses. This, combined with the observed AGN activity and strong gas outflows may be evidence of the effects of AGN feedback.”
 
 ### 27日 周三
 * [Diagnostics for PopIII galaxies and Direct Collapse Black Holes in the early universe](https://arxiv.org/abs/2204.11870) ([pdf](https://arxiv.org/pdf/2204.11870.pdf)): “We use new photoionisation models to develop diagnostic diagrams involving various nebular lines. We show that combinations of these diagrams allow the identification and discrimination of the following classes of objects in the early universe: PopIII and Direct Collapse Black Holes (DCBH) in pristine environments, PopIII and DCBH embedded in slightly enriched ISM (Z~10^{-5}-10^{-4}), (metal poor) PopII and AGN in enriched ISM.”
