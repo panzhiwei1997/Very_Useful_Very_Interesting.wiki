@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [5月](#5月)
-    - [2日 周一](#2日-周一) 
+    - [3日 周二](#3日-周二)&emsp;&emsp;       [2日 周一](#2日-周一) 
   - [4月](#4月)
     - [29日 周五](#29日-周五)&emsp;&emsp;     [27日 周三](#27日-周三) 
     - [22日 周五](#22日-周五)&emsp;&emsp;     [19日 周二](#19日-周二)&emsp;&emsp;     [14日 周四](#14日-周四)&emsp;&emsp;   [13日 周三](#13日-周三) 
@@ -49,7 +49,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [9日 周四](#9日-周四)&emsp;&emsp;       [7日 周二](#7日-周二-1)&emsp;&emsp;    [6日 周一](#6日-周一-1)&emsp;&emsp;     [2日 周四](#2日-周四)
   - [8月](#8月) 
     - [31日 周二](#31日-周二)&emsp;&emsp;     [25日 周三](#25日-周三)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;     [17日 周二](#17日-周二)     
-    - [13日 周五](#13日-周五)&emsp;&emsp;     [11日 周三](#11日-周三)&emsp;&emsp;    [10日 周二](#10日-周二)&emsp;&emsp;     [3日 周二](#3日-周二)
+    - [13日 周五](#13日-周五)&emsp;&emsp;     [11日 周三](#11日-周三)&emsp;&emsp;    [10日 周二](#10日-周二)&emsp;&emsp;     [3日 周二](#3日-周二-1)
   - [7月](#7月) 
     - [27日 周二](#27日-周二)&emsp;&emsp;     [23日 周五](#23日-周五)
     - [22日 周四](#22日-周四)&emsp;&emsp;     [20日 周二](#20日-周二)&emsp;&emsp;    [19日 周一](#19日-周一)&emsp;&emsp;     [14日 周三](#14日-周三)
@@ -90,10 +90,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 5月
-### 3日 周二
+### 4日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
 ### 3日 周二
-* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+* [Widespread, strong outflows in XQR-30 quasars at the Reionisation epoch](https://arxiv.org/abs/2205.00021) ([pdf](https://arxiv.org/ftp/arxiv/papers/2205/2205.00021.pdf)): “ Here we report results from a VLT/X-shooter survey of 30 quasars at redshift 5.8≤z≤6.6 (XQR-30). About 50% of their spectra reveal broad blue-shifted absorption line (BAL) throughs, tracing powerful ionised winds. The BAL fraction in z≳6 quasars is 2-3 times higher than in quasars at z~2-4.5......These outflows inject large amounts of energy into the galaxy interstellar medium, which can contrast nuclear gas accretion, slowing down the black-hole growth. The star-formation rate in high-z quasar hosts is generally >100 M⊙/yr, so these galaxies are growing at a fast rate. The BAL phase may then mark the beginning of significant feedback, acting first on black hole growth and possibly later on galaxy growth. The red optical colors of BAL quasars at z≳6 indeed suggest that these systems are dusty and may be caught during an initial quenching phase of obscured accretion.”  (Nature)
 
 ### 2日 周一
 * [The WISE-2MASS Survey: Red Quasars Into the Radio Quiet Regime](https://arxiv.org/abs/2204.13745) ([pdf](https://arxiv.org/pdf/2204.13745.pdf)): “We present a highly complete sample of broad-line (Type 1) QSOs out to z ~ 3 selected by their mid-infrared colors, a method that is minimally affected by dust reddening...... Consistent with recent results from optically-selected QSOs from SDSS, we find that red QSOs have a significantly higher detection fraction and a higher fraction of compact radio morphologies at both frequencies......Overall, red QSOs comprise ~ 40% of higher luminosity QSOs, dropping to only a few percent at lower luminosities...... We argue that dusty AGN-driven winds are responsible for both the obscuration as well as excess radio emission seen in red QSOs.”
