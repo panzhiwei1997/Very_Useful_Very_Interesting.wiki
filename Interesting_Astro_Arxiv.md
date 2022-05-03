@@ -90,6 +90,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 5月
+### 3日 周二
+* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+### 3日 周二
+* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
 ### 2日 周一
 * [The WISE-2MASS Survey: Red Quasars Into the Radio Quiet Regime](https://arxiv.org/abs/2204.13745) ([pdf](https://arxiv.org/pdf/2204.13745.pdf)): “We present a highly complete sample of broad-line (Type 1) QSOs out to z ~ 3 selected by their mid-infrared colors, a method that is minimally affected by dust reddening...... Consistent with recent results from optically-selected QSOs from SDSS, we find that red QSOs have a significantly higher detection fraction and a higher fraction of compact radio morphologies at both frequencies......Overall, red QSOs comprise ~ 40% of higher luminosity QSOs, dropping to only a few percent at lower luminosities...... We argue that dusty AGN-driven winds are responsible for both the obscuration as well as excess radio emission seen in red QSOs.”
 
