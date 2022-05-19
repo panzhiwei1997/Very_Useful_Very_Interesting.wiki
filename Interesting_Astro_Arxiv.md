@@ -7,6 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [5月](#5月)
+    - [17日 周二](#17日-周二)
     - [16日 周一](#16日-周一)&emsp;&emsp;     [13日 周五](#13日-周五)&emsp;&emsp;     [3日 周二](#3日-周二)&emsp;&emsp;       [2日 周一](#2日-周一) 
   - [4月](#4月)
     - [29日 周五](#29日-周五)&emsp;&emsp;     [27日 周三](#27日-周三) 
@@ -48,7 +49,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [16日 周四](#16日-周四-1)&emsp;&emsp;   [15日 周三](#15日-周三-1)&emsp;&emsp;  [14日 周二](#14日-周二-1)&emsp;&emsp;   [13日 周一](#13日-周一-1)
     - [9日 周四](#9日-周四)&emsp;&emsp;       [7日 周二](#7日-周二-1)&emsp;&emsp;    [6日 周一](#6日-周一-1)&emsp;&emsp;     [2日 周四](#2日-周四)
   - [8月](#8月) 
-    - [31日 周二](#31日-周二)&emsp;&emsp;     [25日 周三](#25日-周三)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;     [17日 周二](#17日-周二)     
+    - [31日 周二](#31日-周二)&emsp;&emsp;     [25日 周三](#25日-周三)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;     [17日 周二](#17日-周二-1)     
     - [13日 周五](#13日-周五-1)&emsp;&emsp;   [11日 周三](#11日-周三)&emsp;&emsp;    [10日 周二](#10日-周二)&emsp;&emsp;     [3日 周二](#3日-周二-1)
   - [7月](#7月) 
     - [27日 周二](#27日-周二)&emsp;&emsp;     [23日 周五](#23日-周五)
@@ -90,8 +91,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 5月
-### 17日 周二
+### 18日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 17日 周二
+* [The intermediate-ionization lines as virial broadening estimators for Population A quasars](https://arxiv.org/abs/2205.07034) ([pdf](https://arxiv.org/pdf/2205.07034.pdf)): “We compare the HI Balmer H-beta line width to the ones of two intermediate ionization lines: the Aliii 1860 doublet and the Ciii] 1909 line, over a wide interval of redshift and luminosity (0 < z < 3.5; 43 < logL < 48.5 [erg a/]), for 48 sources belonging to the quasar population characterized by mid-to-high values of the Eddington ratio (Population A). The present analysis indicates that the line width of Aliii 1860 and H-beta are highly correlated, and can be considered equivalent for most Population A quasars over five orders of magnitude in luminosity; forCiii] 1909, multiplication by a constant correction factor xi ~ 1.25 is sufficient to bring the FWHM of Ciii] in agreement with the one of H-betaa.”
 
 ### 16日 周一
 * [The Close AGN Reference Survey (CARS): Tracing the circumnuclear star formation in the super-Eddington NLS1 Mrk 1044](https://arxiv.org/abs/2205.06271) ([pdf](https://arxiv.org/pdf/2205.06271.pdf)): “We conclude that Mrk 1044's nuclear activity has not yet affected the circumnuclear star formation. Thus, Mrk 1044 is consistent with the idea that NLS1s are young AGN.”
