@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [5月](#5月)
-    - [17日 周二](#17日-周二)
+    - [26日 周四](#26日-周四)&emsp;&emsp      [17日 周二](#17日-周二)
     - [16日 周一](#16日-周一)&emsp;&emsp;     [13日 周五](#13日-周五)&emsp;&emsp;     [3日 周二](#3日-周二)&emsp;&emsp;       [2日 周一](#2日-周一) 
   - [4月](#4月)
     - [29日 周五](#29日-周五)&emsp;&emsp;     [27日 周三](#27日-周三) 
@@ -91,8 +91,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 5月
-### 18日 周三
+### 27日 周五
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 26日 周四
+* [The Physical Properties of Low-Redshift FeLoBAL Quasars: II. The Rest-Frame Optical Emission Line Properties](https://arxiv.org/abs/2205.12946) ([pdf](https://arxiv.org/pdf/2205.12946.pdf)): “Previous studies have shown that the line emission properties of BAL and non-BAL quasars are consistent, and therefore the difference in the Hbeta region emission between FeLoBAL quasars and unabsorbed quasars is a new result......Some previous studies have suggested that BAL quasars are high accretion-rate objects, and therefore the discovery of the low accretion-rate branch of FeLoBAL quasars was unexpected. ”
 
 ### 17日 周二
 * [The intermediate-ionization lines as virial broadening estimators for Population A quasars](https://arxiv.org/abs/2205.07034) ([pdf](https://arxiv.org/pdf/2205.07034.pdf)): “We compare the HI Balmer H-beta line width to the ones of two intermediate ionization lines: the Aliii 1860 doublet and the Ciii] 1909 line, over a wide interval of redshift and luminosity (0 < z < 3.5; 43 < logL < 48.5 [erg a/]), for 48 sources belonging to the quasar population characterized by mid-to-high values of the Eddington ratio (Population A). The present analysis indicates that the line width of Aliii 1860 and H-beta are highly correlated, and can be considered equivalent for most Population A quasars over five orders of magnitude in luminosity; forCiii] 1909, multiplication by a constant correction factor xi ~ 1.25 is sufficient to bring the FWHM of Ciii] in agreement with the one of H-betaa.”
