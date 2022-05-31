@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [5月](#5月)
-    - [26日 周四](#26日-周四)&emsp;&emsp;      [17日 周二](#17日-周二)
+    - [31日 周二](#31日-周二)&emsp;&emsp;     [26日 周四](#26日-周四)&emsp;&emsp;      [17日 周二](#17日-周二)
     - [16日 周一](#16日-周一)&emsp;&emsp;     [13日 周五](#13日-周五)&emsp;&emsp;     [3日 周二](#3日-周二)&emsp;&emsp;       [2日 周一](#2日-周一) 
   - [4月](#4月)
     - [29日 周五](#29日-周五)&emsp;&emsp;     [27日 周三](#27日-周三) 
@@ -49,7 +49,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [16日 周四](#16日-周四-1)&emsp;&emsp;   [15日 周三](#15日-周三-1)&emsp;&emsp;  [14日 周二](#14日-周二-1)&emsp;&emsp;   [13日 周一](#13日-周一-1)
     - [9日 周四](#9日-周四)&emsp;&emsp;       [7日 周二](#7日-周二-1)&emsp;&emsp;    [6日 周一](#6日-周一-1)&emsp;&emsp;     [2日 周四](#2日-周四)
   - [8月](#8月) 
-    - [31日 周二](#31日-周二)&emsp;&emsp;     [25日 周三](#25日-周三)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;     [17日 周二](#17日-周二-1)     
+    - [31日 周二](#31日-周二-1)&emsp;&emsp;   [25日 周三](#25日-周三)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;     [17日 周二](#17日-周二-1)     
     - [13日 周五](#13日-周五-1)&emsp;&emsp;   [11日 周三](#11日-周三)&emsp;&emsp;    [10日 周二](#10日-周二)&emsp;&emsp;     [3日 周二](#3日-周二-1)
   - [7月](#7月) 
     - [27日 周二](#27日-周二)&emsp;&emsp;     [23日 周五](#23日-周五)
@@ -90,9 +90,16 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 
 # 2022年
-## 5月
-### 27日 周五
+## 6月
+### 1日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+
+## 5月
+### 31日 周二
+* [A Referee Primer for Early Career Astronomers](https://arxiv.org/abs/2205.14270) ([pdf](https://arxiv.org/pdf/2205.14270.pdf))
+* [Infrared Spectral Energy Distribution and Variability of Active Galactic Nuclei: Clues to the Structure of Circumnuclear Material](https://arxiv.org/abs/2205.14172) ([pdf](https://arxiv.org/pdf/2205.14499.pdf)): “In this review, we summarize the current observational knowledge of the AGN IR broad-band spectral energy distributions (SEDs) and the IR time variability behavior covering large ranges of AGN luminosity and redshift, and discuss some first-order insights into the obscuring structures and host galaxy IR properties that can be obtained by integrating the relevant observations into a coherent picture.”
+
 
 ### 26日 周四
 * [The Physical Properties of Low-Redshift FeLoBAL Quasars: II. The Rest-Frame Optical Emission Line Properties](https://arxiv.org/abs/2205.12946) ([pdf](https://arxiv.org/pdf/2205.12946.pdf)): “Previous studies have shown that the line emission properties of BAL and non-BAL quasars are consistent, and therefore the difference in the Hbeta region emission between FeLoBAL quasars and unabsorbed quasars is a new result......Some previous studies have suggested that BAL quasars are high accretion-rate objects, and therefore the discovery of the low accretion-rate branch of FeLoBAL quasars was unexpected. ”
