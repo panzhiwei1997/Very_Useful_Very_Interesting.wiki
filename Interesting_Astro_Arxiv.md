@@ -6,6 +6,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
 - [2022年](#2022年)
+  - [6月](#6月)
+    - [3日 周五](#3日-周五)
   - [5月](#5月)
     - [31日 周二](#31日-周二)&emsp;&emsp;     [26日 周四](#26日-周四)&emsp;&emsp;      [17日 周二](#17日-周二)
     - [16日 周一](#16日-周一)&emsp;&emsp;     [13日 周五](#13日-周五)&emsp;&emsp;     [3日 周二](#3日-周二)&emsp;&emsp;       [2日 周一](#2日-周一) 
@@ -55,7 +57,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [27日 周二](#27日-周二)&emsp;&emsp;     [23日 周五](#23日-周五)
     - [22日 周四](#22日-周四)&emsp;&emsp;     [20日 周二](#20日-周二)&emsp;&emsp;    [19日 周一](#19日-周一)&emsp;&emsp;     [14日 周三](#14日-周三)
     - [12日 周一](#12日-周一)&emsp;&emsp;     [9日 周五](#9日-周五)&emsp;&emsp;      [8日 周四](#8日-周四)&emsp;&emsp;       [7日 周三](#7日-周三)
-  - [6月](#6月)
+  - [6月](#6月-1)
     - [30日 周三](#30日-周三)&emsp;&emsp;     [29日 周二](#29日-周二-1)
     - [28日 周一](#28日-周一-1)&emsp;&emsp;   [25日 周五](#25日-周五-1)&emsp;&emsp;  [24日 周四](#24日-周四-1)&emsp;&emsp;   [23日 周三](#23日-周三-2)
     - [22日 周二](#22日-周二-1)&emsp;&emsp;   [21日 周一](#21日-周一-1)&emsp;&emsp;  [18日 周五](#18日-周五)&emsp;&emsp;     [17日 周四](#17日-周四-1)
@@ -91,8 +93,14 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 6月
-### 1日 周三
+### 6日 周一
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 3日 周五
+* [Magnitudes, distance moduli, bolometric corrections, and so much more](https://arxiv.org/abs/2206.00989) ([pdf](https://arxiv.org/pdf/2206.00989.pdf)): A document.
+* [Photometric calibration methods for wide-field photometric surveys](https://arxiv.org/abs/2206.01007) ([pdf](https://arxiv.org/pdf/2206.01007.pdf)): a chinese review.
+
+
 
 
 ## 5月
