@@ -95,6 +95,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 ## 6月
 ### 7日 周二
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+### 7日 周二
+* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 ### 6日 周一
 * [Lensing in the Darkness: A Bayesian Analysis of 22 Chandra Sources at z≳6 Shows No Evidence of Lensing](https://arxiv.org/abs/2206.01217) ([pdf](https://arxiv.org/pdf/2206.01217.pdf)): No Evidence of Lensing. “These constraints strongly disfavor steep QLF shapes previously proposed in literature.”
