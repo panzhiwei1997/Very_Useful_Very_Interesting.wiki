@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [6月](#6月)
-    - [6日 周一](#6日-周一)&emsp;&emsp;       [3日 周五](#3日-周五)
+    - [7日 周二](#7日-周二)&emsp;&emsp;       [6日 周一](#6日-周一)&emsp;&emsp;       [3日 周五](#3日-周五)
   - [5月](#5月)
     - [31日 周二](#31日-周二)&emsp;&emsp;     [26日 周四](#26日-周四)&emsp;&emsp;      [17日 周二](#17日-周二)
     - [16日 周一](#16日-周一)&emsp;&emsp;     [13日 周五](#13日-周五)&emsp;&emsp;     [3日 周二](#3日-周二)&emsp;&emsp;       [2日 周一](#2日-周一) 
@@ -35,7 +35,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [28日 周二](#28日-周二)&emsp;&emsp;     [22日 周三](#22日-周三)
     - [20日 周一](#20日-周一)&emsp;&emsp;     [17日 周五](#17日-周五)&emsp;&emsp;    [16日 周四](#16日-周四)&emsp;&emsp;     [15日 周三](#15日-周三)
     - [14日 周二](#14日-周二)&emsp;&emsp;     [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)&emsp;&emsp;     [9日 周四](#9日-周四)
-    - [8日 周三](#8日-周三)&emsp;&emsp;       [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一-1)&emsp;&emsp;       [1日 周三](#1日-周三)
+    - [8日 周三](#8日-周三)&emsp;&emsp;       [7日 周二](#7日-周二-1)&emsp;&emsp;      [6日 周一](#6日-周一-1)&emsp;&emsp;       [1日 周三](#1日-周三)
   - [11月](#11月)
     - [30日 周二](#30日-周二)&emsp;&emsp;
     - [29日 周一](#29日-周一)&emsp;&emsp;     [25日 周四](#25日-周四)&emsp;&emsp;    [22日 周一](#22日-周一)&emsp;&emsp;     [19日 周五](#19日-周五)
@@ -49,7 +49,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [30日 周四](#30日-周四)&emsp;&emsp;     [28日 周二](#28日-周二-1)&emsp;&emsp;  
     - [27日 周一](#27日-周一)&emsp;&emsp;     [24日 周五](#24日-周五)&emsp;&emsp;    [23日 周四](#23日-周四)&emsp;&emsp;     [17日 周五](#17日-周五)
     - [16日 周四](#16日-周四-1)&emsp;&emsp;   [15日 周三](#15日-周三-1)&emsp;&emsp;  [14日 周二](#14日-周二-1)&emsp;&emsp;   [13日 周一](#13日-周一-1)
-    - [9日 周四](#9日-周四)&emsp;&emsp;       [7日 周二](#7日-周二-1)&emsp;&emsp;    [6日 周一](#6日-周一-2)&emsp;&emsp;     [2日 周四](#2日-周四)
+    - [9日 周四](#9日-周四)&emsp;&emsp;       [7日 周二](#7日-周二-2)&emsp;&emsp;    [6日 周一](#6日-周一-2)&emsp;&emsp;     [2日 周四](#2日-周四)
   - [8月](#8月) 
     - [31日 周二](#31日-周二-1)&emsp;&emsp;   [25日 周三](#25日-周三)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;     [17日 周二](#17日-周二-1)     
     - [13日 周五](#13日-周五-1)&emsp;&emsp;   [11日 周三](#11日-周三)&emsp;&emsp;    [10日 周二](#10日-周二)&emsp;&emsp;     [3日 周二](#3日-周二-1)
@@ -93,10 +93,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 6月
-### 7日 周二
+### 8日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
 ### 7日 周二
-* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+* [Coevolution of broad emission lines and X-ray spectrum in changing-look AGNs](https://arxiv.org/abs/2206.02011) ([pdf](https://arxiv.org/ftp/arxiv/papers/2206/2206.02011.pdf)): “CLAGNs belong to a special stage of AGNs with a bolometric Eddington ratio ∼1\%, where the broad emission lines are easily affected by the strong variation in ionization luminosity that is caused by the transition of accretion modes.”
 
 ### 6日 周一
 * [Lensing in the Darkness: A Bayesian Analysis of 22 Chandra Sources at z≳6 Shows No Evidence of Lensing](https://arxiv.org/abs/2206.01217) ([pdf](https://arxiv.org/pdf/2206.01217.pdf)): No Evidence of Lensing. “These constraints strongly disfavor steep QLF shapes previously proposed in literature.”
