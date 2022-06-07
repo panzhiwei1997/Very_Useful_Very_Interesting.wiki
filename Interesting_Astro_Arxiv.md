@@ -97,7 +97,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 ### 7日 周二
-* [Coevolution of broad emission lines and X-ray spectrum in changing-look AGNs](https://arxiv.org/abs/2206.02011) ([pdf](https://arxiv.org/ftp/arxiv/papers/2206/2206.02011.pdf)): “CLAGNs belong to a special stage of AGNs with a bolometric Eddington ratio ∼1\%, where the broad emission lines are easily affected by the strong variation in ionization luminosity that is caused by the transition of accretion modes.”
+* [Coevolution of broad emission lines and X-ray spectrum in changing-look AGNs](https://arxiv.org/abs/2206.02011) ([pdf](https://arxiv.org/ftp/arxiv/papers/2206/2206.02011.pdf)): “CLAGNs are belong to a special stage of AGNs with a bolometric Eddington ratio ∼1\%, where the broad emission lines are easily affected by the strong variation in ionization luminosity that is caused by the transition of accretion modes.”
 
 ### 6日 周一
 * [Lensing in the Darkness: A Bayesian Analysis of 22 Chandra Sources at z≳6 Shows No Evidence of Lensing](https://arxiv.org/abs/2206.01217) ([pdf](https://arxiv.org/pdf/2206.01217.pdf)): No Evidence of Lensing. “These constraints strongly disfavor steep QLF shapes previously proposed in literature.”
