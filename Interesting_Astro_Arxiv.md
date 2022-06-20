@@ -7,9 +7,9 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [6月](#6月)
-    - [7日 周二](#7日-周二)&emsp;&emsp;       [6日 周一](#6日-周一)&emsp;&emsp;       [3日 周五](#3日-周五)
+    - [20日 周一](#20日-周一)&emsp;&emsp;     [7日 周二](#7日-周二)&emsp;&emsp;       [6日 周一](#6日-周一)&emsp;&emsp;       [3日 周五](#3日-周五)
   - [5月](#5月)
-    - [31日 周二](#31日-周二)&emsp;&emsp;     [26日 周四](#26日-周四)&emsp;&emsp;      [17日 周二](#17日-周二)
+    - [31日 周二](#31日-周二)&emsp;&emsp;     [26日 周四](#26日-周四)&emsp;&emsp;     [17日 周二](#17日-周二)
     - [16日 周一](#16日-周一)&emsp;&emsp;     [13日 周五](#13日-周五)&emsp;&emsp;     [3日 周二](#3日-周二)&emsp;&emsp;       [2日 周一](#2日-周一) 
   - [4月](#4月)
     - [29日 周五](#29日-周五)&emsp;&emsp;     [27日 周三](#27日-周三) 
@@ -33,9 +33,9 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 - [2021年](#2021年)
   - [12月](#12月)
     - [28日 周二](#28日-周二)&emsp;&emsp;     [22日 周三](#22日-周三)
-    - [20日 周一](#20日-周一)&emsp;&emsp;     [17日 周五](#17日-周五)&emsp;&emsp;    [16日 周四](#16日-周四)&emsp;&emsp;     [15日 周三](#15日-周三)
+    - [20日 周一](#20日-周一-1)&emsp;&emsp;   [17日 周五](#17日-周五)&emsp;&emsp;    [16日 周四](#16日-周四)&emsp;&emsp;     [15日 周三](#15日-周三)
     - [14日 周二](#14日-周二)&emsp;&emsp;     [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)&emsp;&emsp;     [9日 周四](#9日-周四)
-    - [8日 周三](#8日-周三)&emsp;&emsp;       [7日 周二](#7日-周二-1)&emsp;&emsp;      [6日 周一](#6日-周一-1)&emsp;&emsp;       [1日 周三](#1日-周三)
+    - [8日 周三](#8日-周三)&emsp;&emsp;       [7日 周二](#7日-周二-1)&emsp;&emsp;      [6日 周一](#6日-周一-1)&emsp;&emsp;   [1日 周三](#1日-周三)
   - [11月](#11月)
     - [30日 周二](#30日-周二)&emsp;&emsp;
     - [29日 周一](#29日-周一)&emsp;&emsp;     [25日 周四](#25日-周四)&emsp;&emsp;    [22日 周一](#22日-周一)&emsp;&emsp;     [19日 周五](#19日-周五)
@@ -93,8 +93,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 6月
-### 8日 周三
+### 21日 周二
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 20日 周一
+* [Cold Gas Reservoirs of Low and High Mass Central Galaxies Differ in Response to AGN Feedback](https://arxiv.org/abs/2206.08399) ([pdf](https://arxiv.org/pdf/2206.08399.pdf)): “low-mass and gas-rich AGN host central galaxies would first form dense cores before AGN feedback is triggered, removing their neutral hydrogen gas. More massive central galaxies may undergo a significantly different formation scenario by gradually building up dense cores with less effective and recurrent AGN feedback”
+* [BUDDI-MaNGA II: The Star-Formation Histories of Bulges and Discs of S0s](https://arxiv.org/abs/2206.08878) ([pdf](https://arxiv.org/pdf/2206.08878.pdf)): “more massive S0 galaxies formed through an inside-out scenario, where the bulge formed first and evolved passively while the disc underwent a more extended period of star formation. In lower mass S0s, the bulges and discs either formed together from the same material, or through an outside-in scenario.”
 
 ### 7日 周二
 * [Coevolution of broad emission lines and X-ray spectrum in changing-look AGNs](https://arxiv.org/abs/2206.02011) ([pdf](https://arxiv.org/ftp/arxiv/papers/2206/2206.02011.pdf)): “CLAGNs are belong to a special stage of AGNs with a bolometric Eddington ratio ∼1\%, where the broad emission lines are easily affected by the strong variation in ionization luminosity that is caused by the transition of accretion modes.”
