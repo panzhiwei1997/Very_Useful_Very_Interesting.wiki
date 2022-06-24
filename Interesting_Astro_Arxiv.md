@@ -7,6 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [6月](#6月)
+    - [24日 周五](#24日-周五)&emsp;&emsp; 
     - [20日 周一](#20日-周一)&emsp;&emsp;     [7日 周二](#7日-周二)&emsp;&emsp;       [6日 周一](#6日-周一)&emsp;&emsp;       [3日 周五](#3日-周五)
   - [5月](#5月)
     - [31日 周二](#31日-周二)&emsp;&emsp;     [26日 周四](#26日-周四)&emsp;&emsp;     [17日 周二](#17日-周二)
@@ -47,7 +48,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [19日 周二](#19日-周二-1)&emsp;&emsp;   [14日 周四](#14日-周四-1)&emsp;&emsp;  [13日 周三](#13日-周三-1)&emsp;&emsp;   [11日 周一](#11日-周一) 
   - [9月](#9月) 
     - [30日 周四](#30日-周四)&emsp;&emsp;     [28日 周二](#28日-周二-1)&emsp;&emsp;  
-    - [27日 周一](#27日-周一)&emsp;&emsp;     [24日 周五](#24日-周五)&emsp;&emsp;    [23日 周四](#23日-周四)&emsp;&emsp;     [17日 周五](#17日-周五)
+    - [27日 周一](#27日-周一)&emsp;&emsp;     [24日 周五](#24日-周五-1)&emsp;&emsp;  [23日 周四](#23日-周四)&emsp;&emsp;     [17日 周五](#17日-周五)
     - [16日 周四](#16日-周四-1)&emsp;&emsp;   [15日 周三](#15日-周三-1)&emsp;&emsp;  [14日 周二](#14日-周二-1)&emsp;&emsp;   [13日 周一](#13日-周一-1)
     - [9日 周四](#9日-周四)&emsp;&emsp;       [7日 周二](#7日-周二-2)&emsp;&emsp;    [6日 周一](#6日-周一-2)&emsp;&emsp;     [2日 周四](#2日-周四)
   - [8月](#8月) 
@@ -93,8 +94,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 6月
-### 21日 周二
+### 27日 周一
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 24日 周五
+* [The Nature of Luminous Quasars with Very Large C IV Equivalent Widths](https://arxiv.org/abs/2206.11631) ([pdf](https://arxiv.org/pdf/2206.11631.pdf)): “We report results for a complete sample of ten luminous radio-quiet quasars with large C IV equivalent widths (EW > 150 A)...Their X-ray emission is substantially stronger than expected from their ultraviolet luminosity. Additionally, these large C IV EW quasars show small C IV blueshifts and possibly low Eddington ratios, suggesting they are "extreme low Eigenvector 1 (EV1)" quasars...” Mechanisms are still unclear.
+* [Systematically smaller single-epoch quasar black hole masses using a radius-luminosity relationship corrected for spectral bias](https://arxiv.org/abs/2206.11486) ([pdf](https://arxiv.org/pdf/2206.11486.pdf)): "we demonstrate and quantify the effect of using this Fe-corrected radius-luminosity relationship on mass estimation by employing archival data sets possessing rest-frame optical spectra over a wide range of redshifts. We find that failure to use a Fe-corrected radius predictor results in overestimated single-epoch black hole masses for the most highly accreting quasars. Their accretion rate measures (LBol/LEdd and ℳ˙), are similarly underestimated."
 
 ### 20日 周一
 * [Cold Gas Reservoirs of Low and High Mass Central Galaxies Differ in Response to AGN Feedback](https://arxiv.org/abs/2206.08399) ([pdf](https://arxiv.org/pdf/2206.08399.pdf)): “low-mass and gas-rich AGN host central galaxies would first form dense cores before AGN feedback is triggered, removing their neutral hydrogen gas. More massive central galaxies may undergo a significantly different formation scenario by gradually building up dense cores with less effective and recurrent AGN feedback”
