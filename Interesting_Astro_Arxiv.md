@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [6月](#6月)
-    - [24日 周五](#24日-周五)&emsp;&emsp; 
+    - [28日 周二](#28日-周二)&emsp;&emsp;     [24日 周五](#24日-周五)&emsp;&emsp; 
     - [20日 周一](#20日-周一)&emsp;&emsp;     [7日 周二](#7日-周二)&emsp;&emsp;       [6日 周一](#6日-周一)&emsp;&emsp;       [3日 周五](#3日-周五)
   - [5月](#5月)
     - [31日 周二](#31日-周二)&emsp;&emsp;     [26日 周四](#26日-周四)&emsp;&emsp;     [17日 周二](#17日-周二)
@@ -33,7 +33,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 - [2021年](#2021年)
   - [12月](#12月)
-    - [28日 周二](#28日-周二)&emsp;&emsp;     [22日 周三](#22日-周三)
+    - [28日 周二](#28日-周二-1)&emsp;&emsp;     [22日 周三](#22日-周三)
     - [20日 周一](#20日-周一-1)&emsp;&emsp;   [17日 周五](#17日-周五)&emsp;&emsp;    [16日 周四](#16日-周四)&emsp;&emsp;     [15日 周三](#15日-周三)
     - [14日 周二](#14日-周二)&emsp;&emsp;     [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)&emsp;&emsp;     [9日 周四](#9日-周四)
     - [8日 周三](#8日-周三)&emsp;&emsp;       [7日 周二](#7日-周二-1)&emsp;&emsp;      [6日 周一](#6日-周一-1)&emsp;&emsp;   [1日 周三](#1日-周三)
@@ -47,7 +47,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [26日 周二](#26日-周二)&emsp;&emsp;     [25日 周一](#25日-周一)&emsp;&emsp;    [22日 周五](#22日-周五-1)&emsp;&emsp;   [20日 周三](#20日-周三) 
     - [19日 周二](#19日-周二-1)&emsp;&emsp;   [14日 周四](#14日-周四-1)&emsp;&emsp;  [13日 周三](#13日-周三-1)&emsp;&emsp;   [11日 周一](#11日-周一) 
   - [9月](#9月) 
-    - [30日 周四](#30日-周四)&emsp;&emsp;     [28日 周二](#28日-周二-1)&emsp;&emsp;  
+    - [30日 周四](#30日-周四)&emsp;&emsp;     [28日 周二](#28日-周二-2)&emsp;&emsp;  
     - [27日 周一](#27日-周一)&emsp;&emsp;     [24日 周五](#24日-周五-1)&emsp;&emsp;  [23日 周四](#23日-周四)&emsp;&emsp;     [17日 周五](#17日-周五)
     - [16日 周四](#16日-周四-1)&emsp;&emsp;   [15日 周三](#15日-周三-1)&emsp;&emsp;  [14日 周二](#14日-周二-1)&emsp;&emsp;   [13日 周一](#13日-周一-1)
     - [9日 周四](#9日-周四)&emsp;&emsp;       [7日 周二](#7日-周二-2)&emsp;&emsp;    [6日 周一](#6日-周一-2)&emsp;&emsp;     [2日 周四](#2日-周四)
@@ -94,8 +94,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 6月
-### 27日 周一
+### 29日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 28日 周二
+* [Ionized Outflows in Nearby Quasars are Poorly Coupled to their Host Galaxies](https://arxiv.org/abs/2206.13189) ([pdf](https://arxiv.org/pdf/2206.13189.pdf)): ”The geometry of the NLR is well-represented by a projected biconical structure, suggesting that the AGN radiation preferably escapes through the ionization cone......extremely low coupling efficiencies of ≲10−3...... AGN feedback is highly ineffective in the host galaxies of nearby AGNs. “
 
 ### 24日 周五
 * [The Nature of Luminous Quasars with Very Large C IV Equivalent Widths](https://arxiv.org/abs/2206.11631) ([pdf](https://arxiv.org/pdf/2206.11631.pdf)): “We report results for a complete sample of ten luminous radio-quiet quasars with large C IV equivalent widths (EW > 150 A)...Their X-ray emission is substantially stronger than expected from their ultraviolet luminosity. Additionally, these large C IV EW quasars show small C IV blueshifts and possibly low Eddington ratios, suggesting they are "extreme low Eigenvector 1 (EV1)" quasars...” Mechanisms are still unclear.
