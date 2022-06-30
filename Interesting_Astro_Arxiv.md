@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [6月](#6月)
-    - [28日 周二](#28日-周二)&emsp;&emsp;     [24日 周五](#24日-周五)&emsp;&emsp; 
+    - [29日 周三](#29日-周三)&emsp;&emsp;     [28日 周二](#28日-周二)&emsp;&emsp;     [24日 周五](#24日-周五)&emsp;&emsp; 
     - [20日 周一](#20日-周一)&emsp;&emsp;     [7日 周二](#7日-周二)&emsp;&emsp;       [6日 周一](#6日-周一)&emsp;&emsp;       [3日 周五](#3日-周五)
   - [5月](#5月)
     - [31日 周二](#31日-周二)&emsp;&emsp;     [26日 周四](#26日-周四)&emsp;&emsp;     [17日 周二](#17日-周二)
@@ -94,8 +94,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 6月
-### 29日 周三
+### 30日 周四
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 29日 周三
+* [XXL-HSC: The link between AGN activity and star formation in the Early Universe (z⩾3.5)](https://arxiv.org/abs/2206.13935) ([pdf](https://arxiv.org/pdf/2206.13935.pdf)): “we constructed a sample of 149 luminous (L2−10keV>1044ergs−1) X-ray AGNs at z≥3.5......SFR of AGNs is enhanched by a factor of ∼1.8 compared to non-AGN star-forming systems......the bulk of AGNs that lie inside or above the MS have higher specific accretion rates”
 
 ### 28日 周二
 * [Ionized Outflows in Nearby Quasars are Poorly Coupled to their Host Galaxies](https://arxiv.org/abs/2206.13189) ([pdf](https://arxiv.org/pdf/2206.13189.pdf)): ”The geometry of the NLR is well-represented by a projected biconical structure, suggesting that the AGN radiation preferably escapes through the ionization cone......extremely low coupling efficiencies of ≲10−3...... AGN feedback is highly ineffective in the host galaxies of nearby AGNs. “
