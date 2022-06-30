@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [6月](#6月)
-    - [29日 周三](#29日-周三)&emsp;&emsp;     [28日 周二](#28日-周二)&emsp;&emsp;     [24日 周五](#24日-周五)&emsp;&emsp; 
+    - [30日 周四](#30日-周四)&emsp;&emsp;     [29日 周三](#29日-周三)&emsp;&emsp;     [28日 周二](#28日-周二)&emsp;&emsp;     [24日 周五](#24日-周五)
     - [20日 周一](#20日-周一)&emsp;&emsp;     [7日 周二](#7日-周二)&emsp;&emsp;       [6日 周一](#6日-周一)&emsp;&emsp;       [3日 周五](#3日-周五)
   - [5月](#5月)
     - [31日 周二](#31日-周二)&emsp;&emsp;     [26日 周四](#26日-周四)&emsp;&emsp;     [17日 周二](#17日-周二)
@@ -47,7 +47,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [26日 周二](#26日-周二)&emsp;&emsp;     [25日 周一](#25日-周一)&emsp;&emsp;    [22日 周五](#22日-周五-1)&emsp;&emsp;   [20日 周三](#20日-周三) 
     - [19日 周二](#19日-周二-1)&emsp;&emsp;   [14日 周四](#14日-周四-1)&emsp;&emsp;  [13日 周三](#13日-周三-1)&emsp;&emsp;   [11日 周一](#11日-周一) 
   - [9月](#9月) 
-    - [30日 周四](#30日-周四)&emsp;&emsp;     [28日 周二](#28日-周二-2)&emsp;&emsp;  
+    - [30日 周四](#30日-周四-1)&emsp;&emsp;   [28日 周二](#28日-周二-2)&emsp;&emsp;  
     - [27日 周一](#27日-周一)&emsp;&emsp;     [24日 周五](#24日-周五-1)&emsp;&emsp;  [23日 周四](#23日-周四)&emsp;&emsp;     [17日 周五](#17日-周五)
     - [16日 周四](#16日-周四-1)&emsp;&emsp;   [15日 周三](#15日-周三-1)&emsp;&emsp;  [14日 周二](#14日-周二-1)&emsp;&emsp;   [13日 周一](#13日-周一-1)
     - [9日 周四](#9日-周四)&emsp;&emsp;       [7日 周二](#7日-周二-2)&emsp;&emsp;    [6日 周一](#6日-周一-2)&emsp;&emsp;     [2日 周四](#2日-周四)
@@ -93,12 +93,18 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 
 # 2022年
+## 7月
+### 1日 周五
+* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
 ## 6月
 ### 30日 周四
-* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+* [Very Large Array Multi-band Radio Imaging of the Triple AGN Candidate SDSS J0849+1114](https://arxiv.org/abs/2206.14705) ([pdf](https://arxiv.org/pdf/2206.14705.pdf)): “A multi-band (3.0, 6.0 10.0, and 15.0 GHz), high-resolution radio imaging of the triple AGN candidate, SDSS J0849+1114, using the Very Large Array......”
+* [Gaia Data Release 3: Surface brightness profiles of galaxies and host galaxies of quasars](https://arxiv.org/abs/2206.14491) ([pdf](https://arxiv.org/pdf/2206.14491.pdf)): "We publish the surface brightness profiles of the host for a subset of 15\,867 quasars with robust solutions. The distribution of the S\'ersic index describing the light profile of the host galaxies peaks at ∼ 0.8 with a mean value of ∼ 1.9, indicating that these galaxies hosting a quasar are consistent with disc-like galaxies."
 
 ### 29日 周三
 * [XXL-HSC: The link between AGN activity and star formation in the Early Universe (z⩾3.5)](https://arxiv.org/abs/2206.13935) ([pdf](https://arxiv.org/pdf/2206.13935.pdf)): “we constructed a sample of 149 luminous (L2−10keV>1044ergs−1) X-ray AGNs at z≥3.5......SFR of AGNs is enhanched by a factor of ∼1.8 compared to non-AGN star-forming systems......the bulk of AGNs that lie inside or above the MS have higher specific accretion rates”
+* [Photometric Redshifts for Next-Generation Surveys](A[rxivLink](https://arxiv.org/abs/2206.13633)) ([pdf](https://arxiv.org/pdf/2206.13633.pdf)): Annual Review.
 
 ### 28日 周二
 * [Ionized Outflows in Nearby Quasars are Poorly Coupled to their Host Galaxies](https://arxiv.org/abs/2206.13189) ([pdf](https://arxiv.org/pdf/2206.13189.pdf)): ”The geometry of the NLR is well-represented by a projected biconical structure, suggesting that the AGN radiation preferably escapes through the ionization cone......extremely low coupling efficiencies of ≲10−3...... AGN feedback is highly ineffective in the host galaxies of nearby AGNs. “
