@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [7月](#7月)
-    - [1日 周五](#1日-周五)
+    - [7日 周四](#7日-周四)&emsp;&emsp;       [1日 周五](#1日-周五)
   - [6月](#6月)
     - [30日 周四](#30日-周四)&emsp;&emsp;     [29日 周三](#29日-周三)&emsp;&emsp;     [28日 周二](#28日-周二)&emsp;&emsp;     [24日 周五](#24日-周五)
     - [20日 周一](#20日-周一)&emsp;&emsp;     [7日 周二](#7日-周二)&emsp;&emsp;       [6日 周一](#6日-周一)&emsp;&emsp;       [3日 周五](#3日-周五)
@@ -91,13 +91,16 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [29日 周五](#29日-周五-1)&emsp;&emsp;   [27日 周三](#27日-周三-2)
     - [26日 周二](#26日-周二-1)&emsp;&emsp;   [19日 周二](#19日-周二-2)&emsp;&emsp;  [18日 周一](#18日-周一)&emsp;&emsp;     [15日 周五](#15日-周五)
     - [14日 周四](#14日-周四-2)&emsp;&emsp;   [13日 周三](#13日-周三-2)&emsp;&emsp;  [12日 周二](#12日-周二-1)&emsp;&emsp;   [11日 周一](#11日-周一-1)
-    - [8日 周五](#8日-周五-1)&emsp;&emsp;     [7日 周四](#7日-周四)&emsp;&emsp;      [6日 周三](#6日-周三)&emsp;&emsp;       [5日 周二](#5日-周二)
+    - [8日 周五](#8日-周五-1)&emsp;&emsp;     [7日 周四](#7日-周四-1)&emsp;&emsp;      [6日 周三](#6日-周三)&emsp;&emsp;     [5日 周二](#5日-周二)
 
 
 # 2022年
 ## 7月
-### 5日 周二
+### 8日 周五
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 7日 周四
+* [On the Co-Evolution of the AGN and Star-Forming Galaxy Ultraviolet Luminosity Functions at 3 < z < 9](https://arxiv.org/abs/2207.02233) ([pdf](https://arxiv.org/pdf/2207.02233.pdf)): A joint analysis of galaxy/AGN LF at z=3-9 and its implications on the SMBH-galaxy co-evolution:Intro or comment or discussion. 
 
 ### 1日 周五
 * [Euclid preparation: XXIII. Derivation of galaxy physical properties with deep machine learning using mock fluxes and H-band images
