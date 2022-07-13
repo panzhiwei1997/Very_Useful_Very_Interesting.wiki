@@ -95,12 +95,13 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 
 # 2022年
-## 7月
+## 7月 
 ### 14日 周四
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 ### 13日 周三
-* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+* [The X-shooter/ALMA Sample of Quasars in the Epoch of Reionization. II. Black Hole Masses, Eddington Ratios, and the Formation of the First Quasars](https://arxiv.org/abs/2207.05113) ([pdf](https://arxiv.org/pdf/2207.05113.pdf)): “38 bright (M1450 < -24.4 mag) quasars at 5.8 < z < 7.5, derived from VLT/X-shooter near-IR spectroscopy of their broad CIV and MgII emission lines. The black hole masses (on average MBH ~ 4.6 x 109 M⊙) and accretion rates (with Eddington ratios ranging between 0.1 and 1.0) are broadly consistent with that of similarly luminous 0.3 < z < 2.3 quasars, but there is evidence for a mild increase in the median Eddington ratio going towards z > 6...... the first supermassive black holes reside in massive halos at z > 6 and lead the first stages of galaxy formation by rapidly growing in mass with a duty cycle of order unity. However, this duty cycle needs to drastically drop towards lower redshifts”
+* [Turbulent Cold Flows Gave Birth to the First Quasars](https://arxiv.org/abs/2207.05093) ([pdf](https://arxiv.org/pdf/2207.05093.pdf)): “Here we show that a halo at the rare convergence of strong, cold accretion flows creates massive BH seeds without the need for UV backgrounds, supersonic streaming motions, or even atomic cooling. Cold flows drive violent, supersonic turbulence in the halo that prevents star formation until it reaches a mass that triggers sudden, catastrophic baryon collapse that forms 31,000 and 40,000 M⊙ stars. This simple, robust process ensures that haloes capable of forming quasars by z > 6 produce massive seeds”   Nature. Simulation. 
 
 ### 7日 周四
 * [On the Co-Evolution of the AGN and Star-Forming Galaxy Ultraviolet Luminosity Functions at 3 < z < 9](https://arxiv.org/abs/2207.02233) ([pdf](https://arxiv.org/pdf/2207.02233.pdf)): A joint analysis of galaxy/AGN LF at z=3-9 and its implications on the SMBH-galaxy co-evolution:Intro or comment or discussion. 
