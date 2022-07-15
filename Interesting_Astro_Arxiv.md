@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [7月](#7月)
-    - [13日 周三](#13日-周三)&emsp;&emsp;       [7日 周四](#7日-周四)&emsp;&emsp;       [1日 周五](#1日-周五)
+    - [15日 周五](#15日-周五)&emsp;&emsp;     [13日 周三](#13日-周三)&emsp;&emsp;     [7日 周四](#7日-周四)&emsp;&emsp;       [1日 周五](#1日-周五)
   - [6月](#6月)
     - [30日 周四](#30日-周四)&emsp;&emsp;     [29日 周三](#29日-周三)&emsp;&emsp;     [28日 周二](#28日-周二)&emsp;&emsp;     [24日 周五](#24日-周五)
     - [20日 周一](#20日-周一)&emsp;&emsp;     [7日 周二](#7日-周二)&emsp;&emsp;       [6日 周一](#6日-周一)&emsp;&emsp;       [3日 周五](#3日-周五)
@@ -89,15 +89,18 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [10日 周三](#10日-周三-1)&emsp;&emsp;   [5日 周五](#5日-周五-2)&emsp;&emsp;    [3日 周三](#3日-周三-1)&emsp;&emsp;     [1日 周一](#1日-周一-2)
   - [1月](#1月-1)
     - [29日 周五](#29日-周五-1)&emsp;&emsp;   [27日 周三](#27日-周三-2)
-    - [26日 周二](#26日-周二-1)&emsp;&emsp;   [19日 周二](#19日-周二-2)&emsp;&emsp;  [18日 周一](#18日-周一)&emsp;&emsp;     [15日 周五](#15日-周五)
+    - [26日 周二](#26日-周二-1)&emsp;&emsp;   [19日 周二](#19日-周二-2)&emsp;&emsp;  [18日 周一](#18日-周一)&emsp;&emsp;     [15日 周五](#15日-周五-1)
     - [14日 周四](#14日-周四-2)&emsp;&emsp;   [13日 周三](#13日-周三-3)&emsp;&emsp;  [12日 周二](#12日-周二-1)&emsp;&emsp;   [11日 周一](#11日-周一-1)
     - [8日 周五](#8日-周五-1)&emsp;&emsp;     [7日 周四](#7日-周四-1)&emsp;&emsp;      [6日 周三](#6日-周三)&emsp;&emsp;     [5日 周二](#5日-周二)
 
 
 # 2022年
 ## 7月 
-### 14日 周四
+### 18日 周一
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 15日 周五
+* [Gaia Data Release 3: The first Gaia catalogue of variable AGN](https://arxiv.org/abs/2207.06849) ([pdf](https://arxiv.org/pdf/2207.06849.pdf)): “ defined some pre-requisites in terms of number of data points and mandatory variability parameters......The resulting Gaia AGN variable sample, named GLEAN, contains about 872000 objects, more than 21000 of which are new identifications......The completeness of GLEAN with respect to the variable AGN in the last Sloan Digital Sky Survey quasar catalogue is about 47%”
 
 ### 13日 周三
 * [The X-shooter/ALMA Sample of Quasars in the Epoch of Reionization. II. Black Hole Masses, Eddington Ratios, and the Formation of the First Quasars](https://arxiv.org/abs/2207.05113) ([pdf](https://arxiv.org/pdf/2207.05113.pdf)): “38 bright (M1450 < -24.4 mag) quasars at 5.8 < z < 7.5, derived from VLT/X-shooter near-IR spectroscopy of their broad CIV and MgII emission lines. The black hole masses (on average MBH ~ 4.6 x 109 M⊙) and accretion rates (with Eddington ratios ranging between 0.1 and 1.0) are broadly consistent with that of similarly luminous 0.3 < z < 2.3 quasars, but there is evidence for a mild increase in the median Eddington ratio going towards z > 6...... the first supermassive black holes reside in massive halos at z > 6 and lead the first stages of galaxy formation by rapidly growing in mass with a duty cycle of order unity. However, this duty cycle needs to drastically drop towards lower redshifts”
