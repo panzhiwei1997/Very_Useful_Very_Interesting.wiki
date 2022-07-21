@@ -7,6 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [7月](#7月)
+    - [20日 周三](#20日-周三)   
     - [15日 周五](#15日-周五)&emsp;&emsp;     [13日 周三](#13日-周三)&emsp;&emsp;     [7日 周四](#7日-周四)&emsp;&emsp;       [1日 周五](#1日-周五)
   - [6月](#6月)
     - [30日 周四](#30日-周四)&emsp;&emsp;     [29日 周三](#29日-周三)&emsp;&emsp;     [28日 周二](#28日-周二)&emsp;&emsp;     [24日 周五](#24日-周五)
@@ -46,7 +47,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [5日 周五](#5日-周五)&emsp;&emsp;       [4日 周四](#4日-周四)&emsp;&emsp;      [2日 周二](#2日-周二)&emsp;&emsp;       [1日 周一](#1日-周一)
   - [10月](#10月)
     - [28日 周四](#28日-周四)&emsp;&emsp;     [27日 周三](#27日-周三-1)
-    - [26日 周二](#26日-周二)&emsp;&emsp;     [25日 周一](#25日-周一)&emsp;&emsp;    [22日 周五](#22日-周五-1)&emsp;&emsp;   [20日 周三](#20日-周三) 
+    - [26日 周二](#26日-周二)&emsp;&emsp;     [25日 周一](#25日-周一)&emsp;&emsp;    [22日 周五](#22日-周五-1)&emsp;&emsp;   [20日 周三](#20日-周三-1) 
     - [19日 周二](#19日-周二-1)&emsp;&emsp;   [14日 周四](#14日-周四-1)&emsp;&emsp;  [13日 周三](#13日-周三-2)&emsp;&emsp;   [11日 周一](#11日-周一) 
   - [9月](#9月) 
     - [30日 周四](#30日-周四-1)&emsp;&emsp;   [28日 周二](#28日-周二-2)&emsp;&emsp;  
@@ -96,8 +97,14 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 7月 
-### 18日 周一
+### 22日 周五
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 20日 周三
+* [Two Remarkably Luminous Galaxy Candidates at z≈11−13 Revealed by JWST](https://arxiv.org/abs/2207.09434) ([pdf](https://arxiv.org/pdf/2207.09434.pdf)): The first z>10 galaxy candidates from JWST ERS. 
+* [The total rest-frame UV luminosity function from 3<z<5: A simultaneous study of AGN and galaxies from −28<MUV<−16](https://arxiv.org/abs/2207.09342) ([pdf](https://arxiv.org/pdf/2207.09342.pdf)): joint analysis of AGN and galaxy LF at 3<z<5 based on photometric sample of HSC and VISTA.
+* [Early results from GLASS-JWST. III: Galaxy candidates at z∼9-15](https://arxiv.org/abs/2207.09436) ([pdf](https://arxiv.org/pdf/2207.09436.pdf)): The first z>10 galaxy candidates from JWST ERS. 
+* [Panic! At the Disks: First Rest-frame Optical Observations of Galaxy Structure at z>3 with JWST in the SMACS 0723 Field](https://arxiv.org/abs/2207.09428) ([pdf](https://arxiv.org/pdf/2207.09428.pdf)): "We investigate, for the first time, the optical morphologies of a significant number of z > 3 galaxies with accurate photometric redshifts in this field to determine the form of galaxy structure in the relatively early universe......We discover the surprising result that at z>1.5 disk galaxies dominate the overall fraction of morphologies, with a factor of ∼10 relative higher number of disk galaxies than seen by the Hubble Space Telescope at these redshifts."
 
 ### 15日 周五
 * [Gaia Data Release 3: The first Gaia catalogue of variable AGN](https://arxiv.org/abs/2207.06849) ([pdf](https://arxiv.org/pdf/2207.06849.pdf)): “ defined some pre-requisites in terms of number of data points and mandatory variability parameters......The resulting Gaia AGN variable sample, named GLEAN, contains about 872000 objects, more than 21000 of which are new identifications......The completeness of GLEAN with respect to the variable AGN in the last Sloan Digital Sky Survey quasar catalogue is about 47%”
