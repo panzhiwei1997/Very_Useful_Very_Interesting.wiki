@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [7月](#7月)
-    - [20日 周三](#20日-周三)   
+    - [28日 周四](#28日-周四)&emsp;&emsp;     [29日 周五](#29日-周五)&emsp;&emsp;     [20日 周三](#20日-周三)   
     - [15日 周五](#15日-周五)&emsp;&emsp;     [13日 周三](#13日-周三)&emsp;&emsp;     [7日 周四](#7日-周四)&emsp;&emsp;       [1日 周五](#1日-周五)
   - [6月](#6月)
     - [30日 周四](#30日-周四)&emsp;&emsp;     [29日 周三](#29日-周三)&emsp;&emsp;     [28日 周二](#28日-周二)&emsp;&emsp;     [24日 周五](#24日-周五)
@@ -16,7 +16,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [31日 周二](#31日-周二)&emsp;&emsp;     [26日 周四](#26日-周四)&emsp;&emsp;     [17日 周二](#17日-周二)
     - [16日 周一](#16日-周一)&emsp;&emsp;     [13日 周五](#13日-周五)&emsp;&emsp;     [3日 周二](#3日-周二)&emsp;&emsp;       [2日 周一](#2日-周一) 
   - [4月](#4月)
-    - [29日 周五](#29日-周五)&emsp;&emsp;     [27日 周三](#27日-周三) 
+    - [29日 周五](#29日-周五-1)&emsp;&emsp;   [27日 周三](#27日-周三) 
     - [22日 周五](#22日-周五)&emsp;&emsp;     [19日 周二](#19日-周二)&emsp;&emsp;     [14日 周四](#14日-周四)&emsp;&emsp;   [13日 周三](#13日-周三-1) 
     - [12日 周二](#12日-周二)&emsp;&emsp;     [8日 周五](#8日-周五)&emsp;&emsp;       [4日 周一](#4日-周一)&emsp;&emsp;     [1日 周五](#1日-周五-1)
   - [3月](#3月)
@@ -46,7 +46,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [16日 周二](#16日-周二)&emsp;&emsp;     [12日 周五](#12日-周五)&emsp;&emsp;    [11日 周四](#11日-周四)&emsp;&emsp;     [8日 周一](#8日-周一)
     - [5日 周五](#5日-周五)&emsp;&emsp;       [4日 周四](#4日-周四)&emsp;&emsp;      [2日 周二](#2日-周二)&emsp;&emsp;       [1日 周一](#1日-周一)
   - [10月](#10月)
-    - [28日 周四](#28日-周四)&emsp;&emsp;     [27日 周三](#27日-周三-1)
+    - [28日 周四](#28日-周四-1)&emsp;&emsp;   [27日 周三](#27日-周三-1)
     - [26日 周二](#26日-周二)&emsp;&emsp;     [25日 周一](#25日-周一)&emsp;&emsp;    [22日 周五](#22日-周五-1)&emsp;&emsp;   [20日 周三](#20日-周三-1) 
     - [19日 周二](#19日-周二-1)&emsp;&emsp;   [14日 周四](#14日-周四-1)&emsp;&emsp;  [13日 周三](#13日-周三-2)&emsp;&emsp;   [11日 周一](#11日-周一) 
   - [9月](#9月) 
@@ -89,7 +89,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [19日 周五](#19日-周五-2)&emsp;&emsp;   [18日 周四](#18日-周四-1)&emsp;&emsp;  [17日 周三](#17日-周三-1)&emsp;&emsp;   [16日 周二](#16日-周二-2)
     - [10日 周三](#10日-周三-1)&emsp;&emsp;   [5日 周五](#5日-周五-2)&emsp;&emsp;    [3日 周三](#3日-周三-1)&emsp;&emsp;     [1日 周一](#1日-周一-2)
   - [1月](#1月-1)
-    - [29日 周五](#29日-周五-1)&emsp;&emsp;   [27日 周三](#27日-周三-2)
+    - [29日 周五](#29日-周五-2)&emsp;&emsp;   [27日 周三](#27日-周三-2)
     - [26日 周二](#26日-周二-1)&emsp;&emsp;   [19日 周二](#19日-周二-2)&emsp;&emsp;  [18日 周一](#18日-周一)&emsp;&emsp;     [15日 周五](#15日-周五-1)
     - [14日 周四](#14日-周四-2)&emsp;&emsp;   [13日 周三](#13日-周三-3)&emsp;&emsp;  [12日 周二](#12日-周二-1)&emsp;&emsp;   [11日 周一](#11日-周一-1)
     - [8日 周五](#8日-周五-1)&emsp;&emsp;     [7日 周四](#7日-周四-1)&emsp;&emsp;      [6日 周三](#6日-周三)&emsp;&emsp;     [5日 周二](#5日-周二)
@@ -97,8 +97,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 7月 
-### 22日 周五
+### 29日 周五
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 28日 周四
+* [The Role of AGN in Luminous Infrared Galaxies from the Multiwavelength Perspective](https://arxiv.org/abs/2207.13690) ([pdf](https://arxiv.org/pdf/2207.13690.pdf)): Review. "we discuss the multiwavelength signatures of the active nucleus, its associated feeding and feedback processes, and the implications of multiple supermassive black holes found in nearby interacting galaxy systems for galaxy evolution from the observational perspective."
 
 ### 20日 周三
 * [Two Remarkably Luminous Galaxy Candidates at z≈11−13 Revealed by JWST](https://arxiv.org/abs/2207.09434) ([pdf](https://arxiv.org/pdf/2207.09434.pdf)): The first z>10 galaxy candidates from JWST ERS. 
