@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [7月](#7月)
-    - [28日 周四](#28日-周四)&emsp;&emsp;     [29日 周五](#29日-周五)&emsp;&emsp;     [20日 周三](#20日-周三)   
+    - [29日 周五](#29日-周五)&emsp;&emsp;     [28日 周四](#28日-周四)&emsp;&emsp;     [20日 周三](#20日-周三)   
     - [15日 周五](#15日-周五)&emsp;&emsp;     [13日 周三](#13日-周三)&emsp;&emsp;     [7日 周四](#7日-周四)&emsp;&emsp;       [1日 周五](#1日-周五)
   - [6月](#6月)
     - [30日 周四](#30日-周四)&emsp;&emsp;     [29日 周三](#29日-周三)&emsp;&emsp;     [28日 周二](#28日-周二)&emsp;&emsp;     [24日 周五](#24日-周五)
@@ -96,9 +96,13 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 
 # 2022年
+## 8月 
+### 1日 周一
+* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
 ## 7月 
 ### 29日 周五
-* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+* [Firefly: a browser-based interactive 3D data visualization tool for millions of data points](https://arxiv.org/abs/2207.13706) ([pdf](https://arxiv.org/pdf/2207.13706.pdf)): “We share three examples of Firefly applied to astronomical datasets: 1) the FIRE cosmological zoom-in simulations, 2) the SDSS galaxy catalog, and 3) Gaia DR3. A gallery of additional interactive demos is available at [this url](https://www.alexbgurvi.ch/Firefly/website/_site/index.html)”
 
 ### 28日 周四
 * [The Role of AGN in Luminous Infrared Galaxies from the Multiwavelength Perspective](https://arxiv.org/abs/2207.13690) ([pdf](https://arxiv.org/pdf/2207.13690.pdf)): Review. "we discuss the multiwavelength signatures of the active nucleus, its associated feeding and feedback processes, and the implications of multiple supermassive black holes found in nearby interacting galaxy systems for galaxy evolution from the observational perspective."
