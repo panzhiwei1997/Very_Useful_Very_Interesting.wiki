@@ -97,8 +97,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 8月 
-### 1日 周一
+### 3日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 2日 周二
+* [The quasar luminosity function at z∼5 via deep learning and Bayesian information criterion
+](https://arxiv.org/abs/2208.00570) ([pdf](https://arxiv.org/pdf/2208.00570.pdf)): “We select quasars at z∼5 with a deep learning technique from deep data taken by the Hyper Suprime-Cam Subaru Strategic Program (HSC-SSP), covering a 15.5 deg2 area..... we present quasar LF reaching M1450∼−22.0 AB mag at z∼5, about one magnitude deeper than previous UV LFs......Low number density of faint quasars and the faint-end slope of −1.6+0.21−0.19, favoring a scenario where quasars play a minor role in ionizing the IGM at high redshift.”
 
 ## 7月 
 ### 29日 周五
