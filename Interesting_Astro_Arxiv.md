@@ -105,6 +105,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 ### 4日 周四
 * [The Host Galaxy and Rapidly Evolving Broad-line Region in the Changing-look Active Galactic Nucleus 1ES 1927+654](https://arxiv.org/abs/2208.01797) ([pdf](https://arxiv.org/pdf/2208.01797.pdf)): （KIAA）TDE, Type2 to Type1 AGN.
 
+<img width="600" height="400" src="https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/Astro_Arxiv_image/CLAGN.jpg"/>
+
 ### 2日 周二
 * [The quasar luminosity function at z∼5 via deep learning and Bayesian information criterion
 ](https://arxiv.org/abs/2208.00570) ([pdf](https://arxiv.org/pdf/2208.00570.pdf)): “We select quasars at z∼5 with a deep learning technique from deep data taken by the Hyper Suprime-Cam Subaru Strategic Program (HSC-SSP), covering a 15.5 deg2 area..... we present quasar LF reaching M1450∼−22.0 AB mag at z∼5, about one magnitude deeper than previous UV LFs......Low number density of faint quasars and the faint-end slope of −1.6+0.21−0.19, favoring a scenario where quasars play a minor role in ionizing the IGM at high redshift.”
