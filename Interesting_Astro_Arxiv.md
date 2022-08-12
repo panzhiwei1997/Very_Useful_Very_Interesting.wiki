@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [8月](#8月)
-    - [4日 周四](#4日-周四)&emsp;&emsp;       [2日 周二](#2日-周二)
+    - [12日 周五](#12日-周五)&emsp;&emsp;     [4日 周四](#4日-周四)&emsp;&emsp;       [2日 周二](#2日-周二)
   - [7月](#7月)
     - [29日 周五](#29日-周五)&emsp;&emsp;     [28日 周四](#28日-周四)&emsp;&emsp;     [20日 周三](#20日-周三)   
     - [15日 周五](#15日-周五)&emsp;&emsp;     [13日 周三](#13日-周三)&emsp;&emsp;     [7日 周四](#7日-周四)&emsp;&emsp;       [1日 周五](#1日-周五)
@@ -38,14 +38,14 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 - [2021年](#2021年)
   - [12月](#12月)
-    - [28日 周二](#28日-周二-1)&emsp;&emsp;     [22日 周三](#22日-周三)
+    - [28日 周二](#28日-周二-1)&emsp;&emsp;   [22日 周三](#22日-周三)
     - [20日 周一](#20日-周一-1)&emsp;&emsp;   [17日 周五](#17日-周五)&emsp;&emsp;    [16日 周四](#16日-周四)&emsp;&emsp;     [15日 周三](#15日-周三)
     - [14日 周二](#14日-周二)&emsp;&emsp;     [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)&emsp;&emsp;     [9日 周四](#9日-周四)
     - [8日 周三](#8日-周三)&emsp;&emsp;       [7日 周二](#7日-周二-1)&emsp;&emsp;      [6日 周一](#6日-周一-1)&emsp;&emsp;   [1日 周三](#1日-周三)
   - [11月](#11月)
     - [30日 周二](#30日-周二)&emsp;&emsp;
     - [29日 周一](#29日-周一)&emsp;&emsp;     [25日 周四](#25日-周四)&emsp;&emsp;    [22日 周一](#22日-周一)&emsp;&emsp;     [19日 周五](#19日-周五)
-    - [16日 周二](#16日-周二)&emsp;&emsp;     [12日 周五](#12日-周五)&emsp;&emsp;    [11日 周四](#11日-周四)&emsp;&emsp;     [8日 周一](#8日-周一)
+    - [16日 周二](#16日-周二)&emsp;&emsp;     [12日 周五](#12日-周五-1)&emsp;&emsp;  [11日 周四](#11日-周四)&emsp;&emsp;     [8日 周一](#8日-周一)
     - [5日 周五](#5日-周五)&emsp;&emsp;       [4日 周四](#4日-周四-1)&emsp;&emsp;    [2日 周二](#2日-周二-1)&emsp;&emsp;     [1日 周一](#1日-周一)
   - [10月](#10月)
     - [28日 周四](#28日-周四-1)&emsp;&emsp;   [27日 周三](#27日-周三-1)
@@ -99,8 +99,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 8月 
-### 5日 周五
+### 15日 周一
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 12日 周五
+* [OzDES Reverberation Mapping Program: Mg II Lags and R-L relation](https://arxiv.org/abs/2208.05491) ([pdf](https://arxiv.org/pdf/2208.05491.pdf)): “We present 25 Mg II lags from the Australian Dark Energy Survey (OzDES) RM project based on six years of monitoring......The relative iron line strength RFe has little impact on the R−L relation.The best-fit Mg II R−L relation has a slope α=0.39±0.08 with an intrinsic scatter σrl=0.15+0.03−0.02. The slope is consistent with previous measurements and shallower than the Hβ R−L relation. ”
 
 ### 4日 周四
 * [The Host Galaxy and Rapidly Evolving Broad-line Region in the Changing-look Active Galactic Nucleus 1ES 1927+654](https://arxiv.org/abs/2208.01797) ([pdf](https://arxiv.org/pdf/2208.01797.pdf)): （KIAA）TDE, Type2 to Type1 AGN.
