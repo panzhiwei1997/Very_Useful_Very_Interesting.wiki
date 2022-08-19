@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [8月](#8月)
-    - [12日 周五](#12日-周五)&emsp;&emsp;     [4日 周四](#4日-周四)&emsp;&emsp;       [2日 周二](#2日-周二)
+    - [19日 周五](#19日-周五)&emsp;&emsp;     [12日 周五](#12日-周五)&emsp;&emsp;     [4日 周四](#4日-周四)&emsp;&emsp;       [2日 周二](#2日-周二)
   - [7月](#7月)
     - [29日 周五](#29日-周五)&emsp;&emsp;     [28日 周四](#28日-周四)&emsp;&emsp;     [20日 周三](#20日-周三)   
     - [15日 周五](#15日-周五)&emsp;&emsp;     [13日 周三](#13日-周三)&emsp;&emsp;     [7日 周四](#7日-周四)&emsp;&emsp;       [1日 周五](#1日-周五)
@@ -44,7 +44,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [8日 周三](#8日-周三)&emsp;&emsp;       [7日 周二](#7日-周二-1)&emsp;&emsp;      [6日 周一](#6日-周一-1)&emsp;&emsp;   [1日 周三](#1日-周三)
   - [11月](#11月)
     - [30日 周二](#30日-周二)&emsp;&emsp;
-    - [29日 周一](#29日-周一)&emsp;&emsp;     [25日 周四](#25日-周四)&emsp;&emsp;    [22日 周一](#22日-周一)&emsp;&emsp;     [19日 周五](#19日-周五)
+    - [29日 周一](#29日-周一)&emsp;&emsp;     [25日 周四](#25日-周四)&emsp;&emsp;    [22日 周一](#22日-周一)&emsp;&emsp;     [19日 周五](#19日-周五-1)
     - [16日 周二](#16日-周二)&emsp;&emsp;     [12日 周五](#12日-周五-1)&emsp;&emsp;  [11日 周四](#11日-周四)&emsp;&emsp;     [8日 周一](#8日-周一)
     - [5日 周五](#5日-周五)&emsp;&emsp;       [4日 周四](#4日-周四-1)&emsp;&emsp;    [2日 周二](#2日-周二-1)&emsp;&emsp;     [1日 周一](#1日-周一)
   - [10月](#10月)
@@ -82,13 +82,13 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [7日 周三](#7日-周三-1)&emsp;&emsp;     [6日 周二](#6日-周二-1)&emsp;&emsp;    [2日 周五](#2日-周五-1)&emsp;&emsp;     [1日 周四](#1日-周四-1)
   - [3月](#3月-1)
     - [29日 周一](#29日-周一-1)&emsp;&emsp;   [26日 周五](#26日-周五)&emsp;&emsp;    [24日 周三](#24日-周三)
-    - [23日 周二](#23日-周二)&emsp;&emsp;     [22日 周一](#22日-周一-1)&emsp;&emsp;  [19日 周五](#19日-周五-1)&emsp;&emsp;   [18日 周四](#18日-周四)
+    - [23日 周二](#23日-周二)&emsp;&emsp;     [22日 周一](#22日-周一-1)&emsp;&emsp;  [19日 周五](#19日-周五-2)&emsp;&emsp;   [18日 周四](#18日-周四)
     - [17日 周三](#17日-周三)&emsp;&emsp;     [16日 周二](#16日-周二-1)&emsp;&emsp;  [15日 周一](#15日-周一)&emsp;&emsp;     [11日 周四](#11日-周四-1)
     - [10日 周三](#10日-周三)&emsp;&emsp;     [9日 周二](#9日-周二)&emsp;&emsp;      [8日 周一](#8日-周一-1)&emsp;&emsp;     [5日 周五](#5日-周五-1)
     - [4日 周四](#4日-周四-2)&emsp;&emsp;     [3日 周三](#3日-周三)&emsp;&emsp;      [2日 周二](#2日-周二-2)&emsp;&emsp;     [1日 周一](#1日-周一-1)
   - [2月](#2月-1)
     - [26日 周五](#26日-周五-1)&emsp;&emsp;   [24日 周三](#24日-周三-1)&emsp;&emsp;  [22日 周一](#22日-周一-2)
-    - [19日 周五](#19日-周五-2)&emsp;&emsp;   [18日 周四](#18日-周四-1)&emsp;&emsp;  [17日 周三](#17日-周三-1)&emsp;&emsp;   [16日 周二](#16日-周二-2)
+    - [19日 周五](#19日-周五-3)&emsp;&emsp;   [18日 周四](#18日-周四-1)&emsp;&emsp;  [17日 周三](#17日-周三-1)&emsp;&emsp;   [16日 周二](#16日-周二-2)
     - [10日 周三](#10日-周三-1)&emsp;&emsp;   [5日 周五](#5日-周五-2)&emsp;&emsp;    [3日 周三](#3日-周三-1)&emsp;&emsp;     [1日 周一](#1日-周一-2)
   - [1月](#1月-1)
     - [29日 周五](#29日-周五-2)&emsp;&emsp;   [27日 周三](#27日-周三-2)
@@ -99,8 +99,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 8月 
-### 15日 周一
+### 22日 周一
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 19日 周五
+* [The DESI Survey Validation: Results from Visual Inspection of the Quasar Survey Spectra](https://arxiv.org/abs/2208.08517) ([pdf](https://arxiv.org/pdf/2208.08517.pdf)): “A non-negligible fraction of the quasars are misidentified by the standard DESI spectroscopic pipeline but we show that the majority can be recovered using post-pipeline "afterburner" quasar-identification approaches.......We constructed composite spectra to investigate why some quasars are missed by the standard spectroscopic pipeline and find that they are more host-galaxy dominated and/or dust reddened than the standard-pipeline quasars.”
+* [Target Selection and Validation of DESI Quasars](https://arxiv.org/abs/2208.08511) ([pdf](https://arxiv.org/pdf/2208.08511.pdf)): "We present several methods to select candidate quasars for DESI, using input photometric imaging in three optical bands (g, r, z) from the DESI Legacy Imaging Surveys and two infrared bands (W1, W2) from the Wide-field Infrared Explorer (WISE)......The final quasar target selection is based on a Random Forest algorithm and selects quasars in the magnitude range 16.5<r<23. Visual selection of ultra-deep observations indicates that the main selection consists of 71% quasars, 16% galaxies, 6% stars and 7% inconclusive spectra."
 
 ### 12日 周五
 * [OzDES Reverberation Mapping Program: Mg II Lags and R-L relation](https://arxiv.org/abs/2208.05491) ([pdf](https://arxiv.org/pdf/2208.05491.pdf)): “We present 25 Mg II lags from the Australian Dark Energy Survey (OzDES) RM project based on six years of monitoring......The relative iron line strength RFe has little impact on the R−L relation.The best-fit Mg II R−L relation has a slope α=0.39±0.08 with an intrinsic scatter σrl=0.15+0.03−0.02. The slope is consistent with previous measurements and shallower than the Hβ R−L relation. ”
