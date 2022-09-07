@@ -6,6 +6,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
 - [2022年](#2022年)
+  - [9月](#9月)
+    - [7日 周三](#7日-周三)&emsp;&emsp; 
   - [8月](#8月)
     - [19日 周五](#19日-周五)&emsp;&emsp;     [12日 周五](#12日-周五)&emsp;&emsp;     [4日 周四](#4日-周四)&emsp;&emsp;       [2日 周二](#2日-周二)
   - [7月](#7月)
@@ -51,18 +53,18 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [28日 周四](#28日-周四-1)&emsp;&emsp;   [27日 周三](#27日-周三-1)
     - [26日 周二](#26日-周二)&emsp;&emsp;     [25日 周一](#25日-周一)&emsp;&emsp;    [22日 周五](#22日-周五-1)&emsp;&emsp;   [20日 周三](#20日-周三-1) 
     - [19日 周二](#19日-周二-1)&emsp;&emsp;   [14日 周四](#14日-周四-1)&emsp;&emsp;  [13日 周三](#13日-周三-2)&emsp;&emsp;   [11日 周一](#11日-周一) 
-  - [9月](#9月) 
+  - [9月](#9月-1) 
     - [30日 周四](#30日-周四-1)&emsp;&emsp;   [28日 周二](#28日-周二-2)&emsp;&emsp;  
     - [27日 周一](#27日-周一)&emsp;&emsp;     [24日 周五](#24日-周五-1)&emsp;&emsp;  [23日 周四](#23日-周四)&emsp;&emsp;     [17日 周五](#17日-周五)
     - [16日 周四](#16日-周四-1)&emsp;&emsp;   [15日 周三](#15日-周三-1)&emsp;&emsp;  [14日 周二](#14日-周二-1)&emsp;&emsp;   [13日 周一](#13日-周一-1)
     - [9日 周四](#9日-周四)&emsp;&emsp;       [7日 周二](#7日-周二-2)&emsp;&emsp;    [6日 周一](#6日-周一-2)&emsp;&emsp;     [2日 周四](#2日-周四)
-  - [8月](#8月) 
+  - [8月](#8月-1) 
     - [31日 周二](#31日-周二-1)&emsp;&emsp;   [25日 周三](#25日-周三)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;     [17日 周二](#17日-周二-1)     
     - [13日 周五](#13日-周五-1)&emsp;&emsp;   [11日 周三](#11日-周三)&emsp;&emsp;    [10日 周二](#10日-周二)&emsp;&emsp;     [3日 周二](#3日-周二-1)
   - [7月](#7月-1) 
     - [27日 周二](#27日-周二)&emsp;&emsp;     [23日 周五](#23日-周五)
     - [22日 周四](#22日-周四)&emsp;&emsp;     [20日 周二](#20日-周二)&emsp;&emsp;    [19日 周一](#19日-周一)&emsp;&emsp;     [14日 周三](#14日-周三)
-    - [12日 周一](#12日-周一)&emsp;&emsp;     [9日 周五](#9日-周五)&emsp;&emsp;      [8日 周四](#8日-周四)&emsp;&emsp;       [7日 周三](#7日-周三)
+    - [12日 周一](#12日-周一)&emsp;&emsp;     [9日 周五](#9日-周五)&emsp;&emsp;      [8日 周四](#8日-周四)&emsp;&emsp;       [7日 周三](#7日-周三-1)
   - [6月](#6月-1)
     - [30日 周三](#30日-周三)&emsp;&emsp;     [29日 周二](#29日-周二-1)
     - [28日 周一](#28日-周一-1)&emsp;&emsp;   [25日 周五](#25日-周五-1)&emsp;&emsp;  [24日 周四](#24日-周四-1)&emsp;&emsp;   [23日 周三](#23日-周三-2)
@@ -79,7 +81,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [30日 周五](#30日-周五)&emsp;&emsp;     [27日 周二](#27日-周二-1)&emsp;&emsp;    
     - [26日 周一](#26日-周一)&emsp;&emsp;     [23日 周五](#23日-周五-1)&emsp;&emsp;  [22日 周四](#22日-周四-1)&emsp;&emsp;   [21日 周三](#21日-周三-1) 
     - [19日 周一](#19日-周一-1)&emsp;&emsp;   [16日 周五](#16日-周五-1)&emsp;&emsp;  [15日 周四](#15日-周四-1)&emsp;&emsp;   [13日 周二](#13日-周二-1)   
-    - [7日 周三](#7日-周三-1)&emsp;&emsp;     [6日 周二](#6日-周二-1)&emsp;&emsp;    [2日 周五](#2日-周五-1)&emsp;&emsp;     [1日 周四](#1日-周四-1)
+    - [7日 周三](#7日-周三-2)&emsp;&emsp;     [6日 周二](#6日-周二-1)&emsp;&emsp;    [2日 周五](#2日-周五-1)&emsp;&emsp;     [1日 周四](#1日-周四-1)
   - [3月](#3月-1)
     - [29日 周一](#29日-周一-1)&emsp;&emsp;   [26日 周五](#26日-周五)&emsp;&emsp;    [24日 周三](#24日-周三)
     - [23日 周二](#23日-周二)&emsp;&emsp;     [22日 周一](#22日-周一-1)&emsp;&emsp;  [19日 周五](#19日-周五-2)&emsp;&emsp;   [18日 周四](#18日-周四)
@@ -98,10 +100,17 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 
 # 2022年
-## 8月 
-### 22日 周一
+## 9月 
+### 8日 周四
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
+### 7日 周三
+* [SDSS J1058+5443: A blue quasar does not have optical/NUV broad emission lines](https://arxiv.org/abs/2209.02164) ([pdf](https://arxiv.org/pdf/2209.02164.pdf)): “Here, not similar as previous reported candidates for true type-2 AGN among narrow emission-line galaxies with weak AGN activities but strong stellar lights, the definite blue quasar SDSS J1058+5443 can be well confirmed as a true type-2 quasar due to apparent quasar-shape blue continuum emissions but apparent loss of both the optical broad Balmer emission lines and the NUV broad Mg~{\sc ii} emission line.”  
+* [Ultramassive black holes formed by triple quasar mergers at z∼2](https://arxiv.org/abs/2209.01249) ([pdf](https://arxiv.org/pdf/2209.01249.pdf)): Simulation work.
+* [Can luminous Lyman alpha emitters at z ≃ 5.7 and z ≃ 6.6 suppress star formation?](https://arxiv.org/abs/2209.02405) ([pdf](https://arxiv.org/pdf/2209.02405.pdf)): "Here we present statistical evidence of decreased number density of faint (AB magnitude ≥ 24.75 mag) Ly\alpha emitters (LAEs) around bright (AB magnitude < 24.75 mag) LAEs even when the radius goes up to 10 pMpc for z ≃ 5.7 LAEs...the radiation from the central LAE is not enough to suppress LAEs with AB mag ≥ 24.75 mag around them, suggesting additional physical mechanisms we are unaware of are at work."
+* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+## 8月 
 ### 19日 周五
 * [The DESI Survey Validation: Results from Visual Inspection of the Quasar Survey Spectra](https://arxiv.org/abs/2208.08517) ([pdf](https://arxiv.org/pdf/2208.08517.pdf)): “A non-negligible fraction of the quasars are misidentified by the standard DESI spectroscopic pipeline but we show that the majority can be recovered using post-pipeline "afterburner" quasar-identification approaches.......We constructed composite spectra to investigate why some quasars are missed by the standard spectroscopic pipeline and find that they are more host-galaxy dominated and/or dust reddened than the standard-pipeline quasars.”
 * [Target Selection and Validation of DESI Quasars](https://arxiv.org/abs/2208.08511) ([pdf](https://arxiv.org/pdf/2208.08511.pdf)): "We present several methods to select candidate quasars for DESI, using input photometric imaging in three optical bands (g, r, z) from the DESI Legacy Imaging Surveys and two infrared bands (W1, W2) from the Wide-field Infrared Explorer (WISE)......The final quasar target selection is based on a Random Forest algorithm and selects quasars in the magnitude range 16.5<r<23. Visual selection of ultra-deep observations indicates that the main selection consists of 71% quasars, 16% galaxies, 6% stars and 7% inconclusive spectra."
