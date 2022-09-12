@@ -101,8 +101,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 9月 
-### 12日 周一
+### 13日 周二
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 12日 周一
+* [A Catalog of Quasar Properties from Sloan Digital Sky Survey Data Release 16](https://arxiv.org/abs/2209.03987) ([pdf](https://arxiv.org/pdf/2209.03987.pdf)): “We present a catalog of continuum and emission line properties for 750,414 broad-line quasars included in the Sloan Digital Sky Survey Data Release 16 quasar catalog (DR16Q), measured from optical spectroscopy. These quasars cover broad ranges in redshift (0.1≲z≲6) and luminosity (44≲log(Lbol/ergs−1)≲48), and probe lower luminosities than an earlier compilation of SDSS DR7 quasars. Derived physical quantities such as single-epoch virial black hole masses and bolometric luminosities are also included”
 
 ### 9日 周五
 * [First Sample of Hα+[O III] λ5007 Line Emitters at z>6 through JWST/NIRCam Slitless Spectroscopy: Physical Properties and Line Luminosity Functions](https://arxiv.org/abs/2209.03374) ([pdf](https://arxiv.org/pdf/2209.03374.pdf)): “We find brightening of the [O III] λ5007 line luminosity function (LF) from z=3 to 6, and no or weak redshift evolution of the Hα line LF from z=2 to 6. Both LFs are under-predicted at z∼6 by a factor of ∼10 in certain cosmological simulations.”
