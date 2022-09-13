@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [9月](#9月)
-    - [12日 周一](#12日-周一)&emsp;&emsp;     [9日 周五](#9日-周五)&emsp;&emsp;      [7日 周三](#7日-周三)&emsp;&emsp; 
+    - [13日 周二](#13日-周二)&emsp;&emsp;     [12日 周一](#12日-周一)&emsp;&emsp;    [9日 周五](#9日-周五)&emsp;&emsp;       [7日 周三](#7日-周三)
   - [8月](#8月)
     - [19日 周五](#19日-周五)&emsp;&emsp;     [12日 周五](#12日-周五)&emsp;&emsp;    [4日 周四](#4日-周四)&emsp;&emsp;       [2日 周二](#2日-周二)
   - [7月](#7月)
@@ -101,8 +101,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 9月 
-### 13日 周二
+### 14日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 13日 周二
+* [SIPGI: an interactive pipeline for spectroscopic data reduction](https://arxiv.org/abs/2209.05441) ([pdf](https://arxiv.org/pdf/2209.05441.pdf)): “We present SIPGI, a spectroscopic pipeline to reduce optical/near-infrared data from slit-based spectrographs......The current version of SIPGI manages data from the MODS and LUCI spectrographs mounted at the Large Binocular Telescope, and it is our plan to extend SIPGI to support other through-slit spectrographs. ”
 
 ### 12日 周一
 * [A Catalog of Quasar Properties from Sloan Digital Sky Survey Data Release 16](https://arxiv.org/abs/2209.03987) ([pdf](https://arxiv.org/pdf/2209.03987.pdf)): “We present a catalog of continuum and emission line properties for 750,414 broad-line quasars included in the Sloan Digital Sky Survey Data Release 16 quasar catalog (DR16Q), measured from optical spectroscopy. These quasars cover broad ranges in redshift (0.1≲z≲6) and luminosity (44≲log(Lbol/ergs−1)≲48), and probe lower luminosities than an earlier compilation of SDSS DR7 quasars. Derived physical quantities such as single-epoch virial black hole masses and bolometric luminosities are also included”
