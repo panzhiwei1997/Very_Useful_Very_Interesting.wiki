@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [9月](#9月)
-    - [14日 周三](#14日-周三)&emsp;&emsp; 
+    - [19日 周一](#19日-周一)&emsp;&emsp;     [14日 周三](#14日-周三) 
     - [13日 周二](#13日-周二)&emsp;&emsp;     [12日 周一](#12日-周一)&emsp;&emsp;    [9日 周五](#9日-周五)&emsp;&emsp;       [7日 周三](#7日-周三)
   - [8月](#8月)
     - [19日 周五](#19日-周五)&emsp;&emsp;     [12日 周五](#12日-周五)&emsp;&emsp;    [4日 周四](#4日-周四)&emsp;&emsp;       [2日 周二](#2日-周二)
@@ -102,8 +102,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 9月 
-### 19日 周一
+### 20日 周二
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 19日 周一
+* [The Obscured Fraction of Quasars at Cosmic Noon](https://arxiv.org/abs/2209.07797) ([pdf](https://arxiv.org/pdf/2209.07797.pdf)): “The results suggest that 76+4−3% of luminous quasars (logLX (erg s−1)>44.5) above redshift 2 are obscured. The fraction indicates an increased contribution of obscured accretion at high redshift than that in the local universe...... Both the obscured and unobscured z>2 AGN show a broad range of SEDs and morphology, which may reflect the broad variety of host galaxy properties and physical processes associated with the obscuration.”
+* [Galaxy mergers can rapidly shut down star formation](https://arxiv.org/abs/2209.07613) ([pdf](https://arxiv.org/pdf/2209.07613.pdf)): "Based on a sample of ~500 post-mergers identified from the Ultraviolet Near Infrared Optical Northern Survey (UNIONS), we show that the frequency of post-merger galaxies that have rapidly shutdown their star formation following a previous starburst is 30-60 times higher than expected from a control sample of non-merging galaxies. No such excess is found in a sample of close galaxy pairs, demonstrating that mergers can indeed lead to a rapid halt to star formation, but that this process only manifests after coalescence."
 
 ### 14日 周三
 * [A Candidate of a Least-Massive Black Hole at the First 1.1 Billion Years of the Universe](https://arxiv.org/abs/2209.07325) ([pdf](https://arxiv.org/pdf/2209.07325.pdf)): “The 21 photometric data available from CFHT, HST, Spitzer, and JWST suggest that the continuum shape of this source is reminiscent of that for an unobscured AGN, and there is a clear color excess in the filters where the redshifted Hbeta+[O III] and Halpha are covered......Our SED fitting analysis favors the scenario that this object is either a strong broad-line emitter or even a super-Eddington accreting black hole (BH) emerging in a metal-poor host galaxy.”
