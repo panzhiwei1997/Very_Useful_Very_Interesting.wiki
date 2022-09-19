@@ -7,6 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [9月](#9月)
+    - [14日 周三](#14日-周三)&emsp;&emsp; 
     - [13日 周二](#13日-周二)&emsp;&emsp;     [12日 周一](#12日-周一)&emsp;&emsp;    [9日 周五](#9日-周五)&emsp;&emsp;       [7日 周三](#7日-周三)
   - [8月](#8月)
     - [19日 周五](#19日-周五)&emsp;&emsp;     [12日 周五](#12日-周五)&emsp;&emsp;    [4日 周四](#4日-周四)&emsp;&emsp;       [2日 周二](#2日-周二)
@@ -63,7 +64,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [13日 周五](#13日-周五-1)&emsp;&emsp;   [11日 周三](#11日-周三)&emsp;&emsp;    [10日 周二](#10日-周二)&emsp;&emsp;     [3日 周二](#3日-周二-1)
   - [7月](#7月-1) 
     - [27日 周二](#27日-周二)&emsp;&emsp;     [23日 周五](#23日-周五)
-    - [22日 周四](#22日-周四)&emsp;&emsp;     [20日 周二](#20日-周二)&emsp;&emsp;    [19日 周一](#19日-周一)&emsp;&emsp;     [14日 周三](#14日-周三)
+    - [22日 周四](#22日-周四)&emsp;&emsp;     [20日 周二](#20日-周二)&emsp;&emsp;    [19日 周一](#19日-周一)&emsp;&emsp;     [14日 周三](#14日-周三-1)
     - [12日 周一](#12日-周一-1)&emsp;&emsp;   [9日 周五](#9日-周五-1)&emsp;&emsp;    [8日 周四](#8日-周四)&emsp;&emsp;       [7日 周三](#7日-周三-1)
   - [6月](#6月-1)
     - [30日 周三](#30日-周三)&emsp;&emsp;     [29日 周二](#29日-周二-1)
@@ -101,8 +102,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 9月 
-### 14日 周三
+### 19日 周一
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 14日 周三
+* [A Candidate of a Least-Massive Black Hole at the First 1.1 Billion Years of the Universe](https://arxiv.org/abs/2209.07325) ([pdf](https://arxiv.org/pdf/2209.07325.pdf)): “The 21 photometric data available from CFHT, HST, Spitzer, and JWST suggest that the continuum shape of this source is reminiscent of that for an unobscured AGN, and there is a clear color excess in the filters where the redshifted Hbeta+[O III] and Halpha are covered......Our SED fitting analysis favors the scenario that this object is either a strong broad-line emitter or even a super-Eddington accreting black hole (BH) emerging in a metal-poor host galaxy.”
 
 ### 13日 周二
 * [SIPGI: an interactive pipeline for spectroscopic data reduction](https://arxiv.org/abs/2209.05441) ([pdf](https://arxiv.org/pdf/2209.05441.pdf)): “We present SIPGI, a spectroscopic pipeline to reduce optical/near-infrared data from slit-based spectrographs......The current version of SIPGI manages data from the MODS and LUCI spectrographs mounted at the Large Binocular Telescope, and it is our plan to extend SIPGI to support other through-slit spectrographs. ”
