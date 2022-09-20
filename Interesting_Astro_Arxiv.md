@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [9月](#9月)
-    - [19日 周一](#19日-周一)&emsp;&emsp;     [14日 周三](#14日-周三) 
+    - [20日 周二](#20日-周二)&emsp;&emsp;     [19日 周一](#19日-周一)&emsp;&emsp;     [14日 周三](#14日-周三) 
     - [13日 周二](#13日-周二)&emsp;&emsp;     [12日 周一](#12日-周一)&emsp;&emsp;    [9日 周五](#9日-周五)&emsp;&emsp;       [7日 周三](#7日-周三)
   - [8月](#8月)
     - [19日 周五](#19日-周五)&emsp;&emsp;     [12日 周五](#12日-周五)&emsp;&emsp;    [4日 周四](#4日-周四)&emsp;&emsp;       [2日 周二](#2日-周二)
@@ -64,7 +64,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [13日 周五](#13日-周五-1)&emsp;&emsp;   [11日 周三](#11日-周三)&emsp;&emsp;    [10日 周二](#10日-周二)&emsp;&emsp;     [3日 周二](#3日-周二-1)
   - [7月](#7月-1) 
     - [27日 周二](#27日-周二)&emsp;&emsp;     [23日 周五](#23日-周五)
-    - [22日 周四](#22日-周四)&emsp;&emsp;     [20日 周二](#20日-周二)&emsp;&emsp;    [19日 周一](#19日-周一)&emsp;&emsp;     [14日 周三](#14日-周三-1)
+    - [22日 周四](#22日-周四)&emsp;&emsp;     [20日 周二](#20日-周二-1)&emsp;&emsp;  [19日 周一](#19日-周一-1)&emsp;&emsp;   [14日 周三](#14日-周三-1)
     - [12日 周一](#12日-周一-1)&emsp;&emsp;   [9日 周五](#9日-周五-1)&emsp;&emsp;    [8日 周四](#8日-周四)&emsp;&emsp;       [7日 周三](#7日-周三-1)
   - [6月](#6月-1)
     - [30日 周三](#30日-周三)&emsp;&emsp;     [29日 周二](#29日-周二-1)
@@ -81,7 +81,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
   - [4月](#4月-1)
     - [30日 周五](#30日-周五)&emsp;&emsp;     [27日 周二](#27日-周二-1)&emsp;&emsp;    
     - [26日 周一](#26日-周一)&emsp;&emsp;     [23日 周五](#23日-周五-1)&emsp;&emsp;  [22日 周四](#22日-周四-1)&emsp;&emsp;   [21日 周三](#21日-周三-1) 
-    - [19日 周一](#19日-周一-1)&emsp;&emsp;   [16日 周五](#16日-周五-1)&emsp;&emsp;  [15日 周四](#15日-周四-1)&emsp;&emsp;   [13日 周二](#13日-周二-1)   
+    - [19日 周一](#19日-周一-2)&emsp;&emsp;   [16日 周五](#16日-周五-1)&emsp;&emsp;  [15日 周四](#15日-周四-1)&emsp;&emsp;   [13日 周二](#13日-周二-1)   
     - [7日 周三](#7日-周三-2)&emsp;&emsp;     [6日 周二](#6日-周二-1)&emsp;&emsp;    [2日 周五](#2日-周五-1)&emsp;&emsp;     [1日 周四](#1日-周四-1)
   - [3月](#3月-1)
     - [29日 周一](#29日-周一-1)&emsp;&emsp;   [26日 周五](#26日-周五)&emsp;&emsp;    [24日 周三](#24日-周三)
@@ -102,7 +102,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 9月 
+### 21日 周三
+* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
 ### 20日 周二
+* [A Short Introduction to Reionization Physics](https://arxiv.org/abs/2209.08558) ([pdf](https://arxiv.org/pdf/2209.08558.pdf)): “This review article summarizes some of the concepts required to understand the interesting physics of reionization and how to analyze the high-redshift universe using related observations.”
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 ### 19日 周一
