@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [9月](#9月)
-    - [20日 周二](#20日-周二)&emsp;&emsp;     [19日 周一](#19日-周一)&emsp;&emsp;     [14日 周三](#14日-周三) 
+    - [21日 周三](#21日-周三)&emsp;&emsp;     [20日 周二](#20日-周二)&emsp;&emsp;    [19日 周一](#19日-周一)&emsp;&emsp;     [14日 周三](#14日-周三) 
     - [13日 周二](#13日-周二)&emsp;&emsp;     [12日 周一](#12日-周一)&emsp;&emsp;    [9日 周五](#9日-周五)&emsp;&emsp;       [7日 周三](#7日-周三)
   - [8月](#8月)
     - [19日 周五](#19日-周五)&emsp;&emsp;     [12日 周五](#12日-周五)&emsp;&emsp;    [4日 周四](#4日-周四)&emsp;&emsp;       [2日 周二](#2日-周二)
@@ -103,11 +103,13 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 2022年
 ## 9月 
 ### 21日 周三
+* [Jetted narrow-line Seyfert 1 galaxies breaking the jet paradigm -- a comprehensive study of host galaxy morphologies](https://arxiv.org/abs/2209.09270) ([pdf](https://arxiv.org/pdf/2209.09270.pdf)): “Our results further support disk-like galaxies as the predominant host type of jetted NLS1 galaxies. Most importantly, with the number of modelled hosts of jetted NLS1s now exceeding 50, with only a few elliptical hosts, it seems to be safe to conclude that also disk-like galaxies are able to launch and maintain relativistic jets, and that the traditional jet paradigm stating that only massive elliptical galaxies are capable of hosting relativistic jets is severely outdated.”
+* [Chemical and stellar properties of early-type dwarf galaxies around the Milky Way
+](https://arxiv.org/abs/2209.09258) ([pdf](https://arxiv.org/pdf/2209.09258.pdf)): A review in Nature Astronomy.
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 ### 20日 周二
 * [A Short Introduction to Reionization Physics](https://arxiv.org/abs/2209.08558) ([pdf](https://arxiv.org/pdf/2209.08558.pdf)): “This review article summarizes some of the concepts required to understand the interesting physics of reionization and how to analyze the high-redshift universe using related observations.”
-* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 ### 19日 周一
 * [The Obscured Fraction of Quasars at Cosmic Noon](https://arxiv.org/abs/2209.07797) ([pdf](https://arxiv.org/pdf/2209.07797.pdf)): “The results suggest that 76+4−3% of luminous quasars (logLX (erg s−1)>44.5) above redshift 2 are obscured. The fraction indicates an increased contribution of obscured accretion at high redshift than that in the local universe...... Both the obscured and unobscured z>2 AGN show a broad range of SEDs and morphology, which may reflect the broad variety of host galaxy properties and physical processes associated with the obscuration.”
