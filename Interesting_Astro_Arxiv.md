@@ -7,6 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [9月](#9月)
+    - [22日 周四](#22日-周四)&emsp;&emsp;
     - [21日 周三](#21日-周三)&emsp;&emsp;     [20日 周二](#20日-周二)&emsp;&emsp;    [19日 周一](#19日-周一)&emsp;&emsp;     [14日 周三](#14日-周三) 
     - [13日 周二](#13日-周二)&emsp;&emsp;     [12日 周一](#12日-周一)&emsp;&emsp;    [9日 周五](#9日-周五)&emsp;&emsp;       [7日 周三](#7日-周三)
   - [8月](#8月)
@@ -64,7 +65,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [13日 周五](#13日-周五-1)&emsp;&emsp;   [11日 周三](#11日-周三)&emsp;&emsp;    [10日 周二](#10日-周二)&emsp;&emsp;     [3日 周二](#3日-周二-1)
   - [7月](#7月-1) 
     - [27日 周二](#27日-周二)&emsp;&emsp;     [23日 周五](#23日-周五)
-    - [22日 周四](#22日-周四)&emsp;&emsp;     [20日 周二](#20日-周二-1)&emsp;&emsp;  [19日 周一](#19日-周一-1)&emsp;&emsp;   [14日 周三](#14日-周三-1)
+    - [22日 周四](#22日-周四-1)&emsp;&emsp;   [20日 周二](#20日-周二-1)&emsp;&emsp;  [19日 周一](#19日-周一-1)&emsp;&emsp;   [14日 周三](#14日-周三-1)
     - [12日 周一](#12日-周一-1)&emsp;&emsp;   [9日 周五](#9日-周五-1)&emsp;&emsp;    [8日 周四](#8日-周四)&emsp;&emsp;       [7日 周三](#7日-周三-1)
   - [6月](#6月-1)
     - [30日 周三](#30日-周三)&emsp;&emsp;     [29日 周二](#29日-周二-1)
@@ -80,7 +81,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [11日 周二](#11日-周二-1)&emsp;&emsp;   [10日 周一](#10日-周一-1)&emsp;&emsp;  [7日 周五](#7日-周五-1)&emsp;&emsp;     [3日 周一](#3日-周一)
   - [4月](#4月-1)
     - [30日 周五](#30日-周五)&emsp;&emsp;     [27日 周二](#27日-周二-1)&emsp;&emsp;    
-    - [26日 周一](#26日-周一)&emsp;&emsp;     [23日 周五](#23日-周五-1)&emsp;&emsp;  [22日 周四](#22日-周四-1)&emsp;&emsp;   [21日 周三](#21日-周三-1) 
+    - [26日 周一](#26日-周一)&emsp;&emsp;     [23日 周五](#23日-周五-1)&emsp;&emsp;  [22日 周四](#22日-周四-2)&emsp;&emsp;   [21日 周三](#21日-周三-1) 
     - [19日 周一](#19日-周一-2)&emsp;&emsp;   [16日 周五](#16日-周五-1)&emsp;&emsp;  [15日 周四](#15日-周四-1)&emsp;&emsp;   [13日 周二](#13日-周二-1)   
     - [7日 周三](#7日-周三-2)&emsp;&emsp;     [6日 周二](#6日-周二-1)&emsp;&emsp;    [2日 周五](#2日-周五-1)&emsp;&emsp;     [1日 周四](#1日-周四-1)
   - [3月](#3月-1)
@@ -102,11 +103,14 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 9月 
+### 22日 周四
+* [Coevolution of Supermassive Black Holes and their Host Galaxies with Galaxy Mergers](https://arxiv.org/abs/2209.10535) ([pdf](https://arxiv.org/pdf/2209.10535.pdf)): “…how SMBHs grew to such huge masses within the first billion years after the big bang remains elusive. One possible explanation is that SMBHs grew in a short period through the frequent mergers of galaxies, which provides sustainable gas to maintain the rapid growth. In this study, we present the hydrodynamics simulations of the SMBHs’ growth with their host galaxies using the GIZMO code. In contrast to previous simulations, we developed a molecular cloud model by separating molecular-gas particles from the atomic-gas particles and then evolving them independently... molecular gas is substantially accreted onto the galactic centers that grows SMBHs from 10^6 M⊙ to 10^9 M⊙ within 300 Myr, explaining the rapid growth of SMBHs, and this accretion also triggers a violent starburst at the galactic center.”
+* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
 ### 21日 周三
 * [Jetted narrow-line Seyfert 1 galaxies breaking the jet paradigm -- a comprehensive study of host galaxy morphologies](https://arxiv.org/abs/2209.09270) ([pdf](https://arxiv.org/pdf/2209.09270.pdf)): “Our results further support disk-like galaxies as the predominant host type of jetted NLS1 galaxies. Most importantly, with the number of modelled hosts of jetted NLS1s now exceeding 50, with only a few elliptical hosts, it seems to be safe to conclude that also disk-like galaxies are able to launch and maintain relativistic jets, and that the traditional jet paradigm stating that only massive elliptical galaxies are capable of hosting relativistic jets is severely outdated.”
 * [Chemical and stellar properties of early-type dwarf galaxies around the Milky Way
 ](https://arxiv.org/abs/2209.09258) ([pdf](https://arxiv.org/pdf/2209.09258.pdf)): A review in Nature Astronomy.
-* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 ### 20日 周二
 * [A Short Introduction to Reionization Physics](https://arxiv.org/abs/2209.08558) ([pdf](https://arxiv.org/pdf/2209.08558.pdf)): “This review article summarizes some of the concepts required to understand the interesting physics of reionization and how to analyze the high-redshift universe using related observations.”
