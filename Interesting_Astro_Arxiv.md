@@ -107,7 +107,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 ### 26日 周一
-* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+* [GALFIT-ing AGN Host Galaxies in COSMOS: HST vs. Subaru](https://arxiv.org/abs/2209.11325) ([pdf](https://arxiv.org/pdf/2209.11325.pdf)): "For 4016 AGN between 0.03<z<6.5, we study the morphology of their galaxy hosts using GALFIT, fitting components representing the AGN and host galaxy simultaneously using the i-band imaging from both HST and Subaru......there is strong disagreement between distributions of fitted parameters for HST and Subaru.In particular, the Sérsic index values"
 
 ### 22日 周四
 * [Coevolution of Supermassive Black Holes and their Host Galaxies with Galaxy Mergers](https://arxiv.org/abs/2209.10535) ([pdf](https://arxiv.org/pdf/2209.10535.pdf)): “…how SMBHs grew to such huge masses within the first billion years after the big bang remains elusive. One possible explanation is that SMBHs grew in a short period through the frequent mergers of galaxies, which provides sustainable gas to maintain the rapid growth. In this study, we present the hydrodynamics simulations of the SMBHs’ growth with their host galaxies using the GIZMO code. In contrast to previous simulations, we developed a molecular cloud model by separating molecular-gas particles from the atomic-gas particles and then evolving them independently... molecular gas is substantially accreted onto the galactic centers that grows SMBHs from 10^6 M⊙ to 10^9 M⊙ within 300 Myr, explaining the rapid growth of SMBHs, and this accretion also triggers a violent starburst at the galactic center.”
