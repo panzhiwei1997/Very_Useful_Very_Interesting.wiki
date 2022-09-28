@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [9月](#9月)
-    - [26日 周一](#26日-周一)&emsp;&emsp;     [22日 周四](#22日-周四)&emsp;&emsp;
+    - [28日 周三](#28日-周三)&emsp;&emsp;     [26日 周一](#26日-周一)&emsp;&emsp;    [22日 周四](#22日-周四)&emsp;&emsp;
     - [21日 周三](#21日-周三)&emsp;&emsp;     [20日 周二](#20日-周二)&emsp;&emsp;    [19日 周一](#19日-周一)&emsp;&emsp;     [14日 周三](#14日-周三) 
     - [13日 周二](#13日-周二)&emsp;&emsp;     [12日 周一](#12日-周一)&emsp;&emsp;    [9日 周五](#9日-周五)&emsp;&emsp;       [7日 周三](#7日-周三)
   - [8月](#8月)
@@ -103,8 +103,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 9月 
-### 27日 周二
+### 29日 周四
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 28日 周三
+* [Early JWST imaging reveals strong optical and NIR color gradients in galaxies at z∼2 driven mostly by dust](https://arxiv.org/abs/2209.12954) ([pdf](https://arxiv.org/pdf/2209.12954.pdf)): “Here we investigate the underlying causes of the gradients from spatially-resolved rest-frame U−V vs. V−J color-color diagrams, measured from early observations with the James Webb Space Telescope. We use 1μm−4μm NIRCam photometry from the CEERS survey of a sample of 54 galaxies with M∗/M⊙>10 at redshifts 1.7<z<2.3 selected from the 3D-HST catalog......The majority of star-forming galaxies have negative gradients (i.e. redder in the center, bluer in the outskirts) in both U−V and V−J colors consistent with radially decreasing dust attenuation.”     Galaxies with high Dust attenuation follows the attenuation curve and
+are red in both U − V and V − J colors where as old stellar populations are relatively bluer in V − J colors.
 
 ### 26日 周一
 * [GALFIT-ing AGN Host Galaxies in COSMOS: HST vs. Subaru](https://arxiv.org/abs/2209.11325) ([pdf](https://arxiv.org/pdf/2209.11325.pdf)): "For 4016 AGN between 0.03<z<6.5, we study the morphology of their galaxy hosts using GALFIT, fitting components representing the AGN and host galaxy simultaneously using the i-band imaging from both HST and Subaru......there is strong disagreement between distributions of fitted parameters for HST and Subaru.In particular, the Sérsic index values"
