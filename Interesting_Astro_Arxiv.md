@@ -6,6 +6,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
 - [2022年](#2022年)
+  - [10月](#10月)
+    - [4日 周二](#4日-周二)&emsp;&emsp; 
   - [9月](#9月)
     - [28日 周三](#28日-周三)&emsp;&emsp;     [26日 周一](#26日-周一)&emsp;&emsp;    [22日 周四](#22日-周四)&emsp;&emsp;
     - [21日 周三](#21日-周三)&emsp;&emsp;     [20日 周二](#20日-周二)&emsp;&emsp;    [19日 周一](#19日-周一)&emsp;&emsp;     [14日 周三](#14日-周三) 
@@ -51,7 +53,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [29日 周一](#29日-周一)&emsp;&emsp;     [25日 周四](#25日-周四)&emsp;&emsp;    [22日 周一](#22日-周一)&emsp;&emsp;     [19日 周五](#19日-周五-1)
     - [16日 周二](#16日-周二)&emsp;&emsp;     [12日 周五](#12日-周五-1)&emsp;&emsp;  [11日 周四](#11日-周四)&emsp;&emsp;     [8日 周一](#8日-周一)
     - [5日 周五](#5日-周五)&emsp;&emsp;       [4日 周四](#4日-周四-1)&emsp;&emsp;    [2日 周二](#2日-周二-1)&emsp;&emsp;     [1日 周一](#1日-周一)
-  - [10月](#10月)
+  - [10月](#10月-1)
     - [28日 周四](#28日-周四-1)&emsp;&emsp;   [27日 周三](#27日-周三-1)
     - [26日 周二](#26日-周二)&emsp;&emsp;     [25日 周一](#25日-周一)&emsp;&emsp;    [22日 周五](#22日-周五-1)&emsp;&emsp;   [20日 周三](#20日-周三-1) 
     - [19日 周二](#19日-周二-1)&emsp;&emsp;   [14日 周四](#14日-周四-1)&emsp;&emsp;  [13日 周三](#13日-周三-2)&emsp;&emsp;   [11日 周一](#11日-周一) 
@@ -102,10 +104,15 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 
 # 2022年
-## 9月 
-### 29日 周四
+## 10月 
+### 5日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
+### 4日 周二
+* [The Relation between the Optical \feii Emission and the Dimensionless Accretion Rate for Active Galactic Nuclei](https://arxiv.org/abs/2210.00684) ([pdf](https://arxiv.org/pdf/2210.00684.pdf)): ”We find a strong correlation between the relative optical Fe II strength RFe and ℳ˙ for the SDSS subsample with the Spearman correlation coefficient rs of 0.727......The magnitude of velocity shift of the optical Fe II emission has a strong anticorrelation with ℳ...... The relation between logf and σHβ is not too strong, suggesting that σHβ does not seem to depend much on the broad-line region inclination and a constant σ-based f is suitable for σHβ as the velocity tracer.“
+* [The JWST Hubble Sequence: The Rest-Frame Optical Evolution of Galaxy Structure at 1.5<z<8](https://arxiv.org/list/astro-ph/new) ([pdf](https://arxiv.org/pdf/2210.01110.pdf)): ”We find a strong dominance of morphologically selected disk galaxies up to z=8, a far higher redshift than previously thought possible. We also find that the stellar mass and star formation rate densities are dominated by disk galaxies up to z∼6, demonstrating that most stars in the universe were likely formed in a disk galaxy......the Hubble Sequence was already in place as early as one billion years after the Big Bang.“
+
+## 9月 
 ### 28日 周三
 * [Early JWST imaging reveals strong optical and NIR color gradients in galaxies at z∼2 driven mostly by dust](https://arxiv.org/abs/2209.12954) ([pdf](https://arxiv.org/pdf/2209.12954.pdf)): “Here we investigate the underlying causes of the gradients from spatially-resolved rest-frame U−V vs. V−J color-color diagrams, measured from early observations with the James Webb Space Telescope. We use 1μm−4μm NIRCam photometry from the CEERS survey of a sample of 54 galaxies with M∗/M⊙>10 at redshifts 1.7<z<2.3 selected from the 3D-HST catalog......The majority of star-forming galaxies have negative gradients (i.e. redder in the center, bluer in the outskirts) in both U−V and V−J colors consistent with radially decreasing dust attenuation.”     Galaxies with high Dust attenuation follows the attenuation curve and
 are red in both U − V and V − J colors where as old stellar populations are relatively bluer in V − J colors.
