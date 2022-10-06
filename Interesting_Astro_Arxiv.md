@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [10月](#10月)
-    - [4日 周二](#4日-周二)&emsp;&emsp; 
+    - [6日 周四](#6日-周四)&emsp;&emsp;       [4日 周二](#4日-周二)&emsp;&emsp; 
   - [9月](#9月)
     - [28日 周三](#28日-周三)&emsp;&emsp;     [26日 周一](#26日-周一)&emsp;&emsp;    [22日 周四](#22日-周四)&emsp;&emsp;
     - [21日 周三](#21日-周三)&emsp;&emsp;     [20日 周二](#20日-周二)&emsp;&emsp;    [19日 周一](#19日-周一)&emsp;&emsp;     [14日 周三](#14日-周三) 
@@ -105,8 +105,13 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 10月 
-### 5日 周三
+### 7日 周五
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 6日 周四
+* [The DAWES review 10: The impact of deep learning for the analysis of galaxy surveys](https://arxiv.org/abs/2210.01813) ([pdf](https://arxiv.org/pdf/2210.01813.pdf)): A Review. “We show that the majority of works using deep learning up to date are oriented to computer vision tasks (brought the most important breakthroughs so far).......We report that the applications are becoming more diverse and deep learning is used for estimating galaxy properties, identifying outliers or constraining the cosmological model......Some common challenges will most likely need to be addressed before moving to the next phase of deployment of deep learning in the processing of future surveys; e.g. uncertainty quantification, interpretability, data labeling and domain shift issues from training with simulations”
+* [The Past and Future of Mid-Infrared Studies of AGN](https://arxiv.org/abs/2210.02307) ([pdf](https://arxiv.org/pdf/2210.02307.pdf)): A Review. "The wealth of fine structure, molecular, and dust features in the mid-IR allow us to simultaneously probe multiple components of the ISM allowing us to explore in detail the impact on the host galaxy by the presence of an AGN -- a crucial step toward understanding galaxy-SMBH co-evolution."
+* [The Assembly of Black Hole Mass and Luminosity Functions of High-redshift Quasars via Multiple Accretion Episodes](https://arxiv.org/abs/2210.02308) ([pdf](https://arxiv.org/pdf/2210.02308.pdf)): Intro or comment or discussion
 
 ### 4日 周二
 * [The Relation between the Optical \feii Emission and the Dimensionless Accretion Rate for Active Galactic Nuclei](https://arxiv.org/abs/2210.00684) ([pdf](https://arxiv.org/pdf/2210.00684.pdf)): ”We find a strong correlation between the relative optical Fe II strength RFe and ℳ˙ for the SDSS subsample with the Spearman correlation coefficient rs of 0.727......The magnitude of velocity shift of the optical Fe II emission has a strong anticorrelation with ℳ...... The relation between logf and σHβ is not too strong, suggesting that σHβ does not seem to depend much on the broad-line region inclination and a constant σ-based f is suitable for σHβ as the velocity tracer.“
