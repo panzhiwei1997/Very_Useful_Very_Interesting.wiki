@@ -7,6 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [10月](#10月)
+    - [12日 周三](#12日-周三)&emsp;&emsp;
     - [11日 周二](#11日-周二)&emsp;&emsp;     [7日 周五](#7日-周五)&emsp;&emsp;      [6日 周四](#6日-周四)&emsp;&emsp;       [4日 周二](#4日-周二)
   - [9月](#9月)
     - [28日 周三](#28日-周三)&emsp;&emsp;     [26日 周一](#26日-周一)&emsp;&emsp;    [22日 周四](#22日-周四)&emsp;&emsp;
@@ -79,7 +80,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
   - [5月](#5月-1)
     - [31日 周一](#31日-周一)&emsp;&emsp;     [28日 周五](#28日-周五-1)&emsp;&emsp;  [27日 周四](#27日-周四)&emsp;&emsp;     [26日 周三](#26日-周三-1)
     - [25日 周二](#25日-周二)&emsp;&emsp;     [24日 周一](#24日-周一-1)&emsp;&emsp;  [21日 周五](#21日-周五-1)&emsp;&emsp;   [20日 周四](#20日-周四-1)
-    - [19日 周三](#19日-周三-1)&emsp;&emsp;   [17日 周一](#17日-周一-1)&emsp;&emsp;  [14日 周五](#14日-周五-1)&emsp;&emsp;   [12日 周三](#12日-周三)
+    - [19日 周三](#19日-周三-1)&emsp;&emsp;   [17日 周一](#17日-周一-1)&emsp;&emsp;  [14日 周五](#14日-周五-1)&emsp;&emsp;   [12日 周三](#12日-周三-1)
     - [11日 周二](#11日-周二-2)&emsp;&emsp;   [10日 周一](#10日-周一-1)&emsp;&emsp;  [7日 周五](#7日-周五-2)&emsp;&emsp;     [3日 周一](#3日-周一)
   - [4月](#4月-1)
     - [30日 周五](#30日-周五)&emsp;&emsp;     [27日 周二](#27日-周二-1)&emsp;&emsp;    
@@ -106,7 +107,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 2022年
 ## 10月 
 ### 12日 周三
-* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+* [The relation between globular cluster systems and supermassive black holes in spiral galaxies III. The link to the M∙−M∗ correlation](https://arxiv.org/abs/2210.04916) ([pdf](https://arxiv.org/pdf/2210.04916.pdf)): ”We obtain log M∙∝ (1.01 ± 0.13) log NGC for ellipticals, and log M∙∝ (1.64 ± 0.24) log NGC for late type galaxies (LTG). The linear M∙ versus NGC correlation in ellipticals could be due to statistical convergence through mergers, but not the much steeper correlation for LTG. However, in the M∙ versus total stellar mass (M∗) parameter space, with M∗ derived from its correlation with NGC, M∙∝ (1.48 ± 0.18) log M∗ for ellipticals, and M∙∝ (1.21 ± 0.16) log M∗ for LTG. The observed agreement between ellipticals and LTG in this parameter space may imply that black holes and galaxies co-evolve through "calm" accretion, AGN feedback, and other secular processes.“
 
 ### 11日 周二
 * [Rapid Quenching of Galaxies at Cosmic Noon](https://arxiv.org/abs/2210.03747) ([pdf](https://arxiv.org/pdf/2210.03747.pdf)): “We conclude that these massive quiescent galaxies are not just rapidly quenched but also rapidly formed through a major starburst. We speculate that mergers drive gas inflow towards the central regions and grow supermassive black holes, leading to rapid quenching by AGN feedback.”
