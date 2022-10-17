@@ -106,6 +106,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 10月 
+### 18日 周二
+* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 17日 周一
+* [A Transient `Changing-Look' AGN Resolved on Month Timescales From First-Year SDSS-V Data](https://arxiv.org/abs/2210.07258) ([pdf](https://arxiv.org/pdf/2210.07258.pdf)): ”This is one of the fastest CLAGN transitions (in 2 months) observed to date......the dimmest spectra can be reproduced by applying a single extinction law to the brighter spectral states, favor a variable line-of-sight obscuration as the driver of the observed transitions.“
+
 ### 12日 周三
 * [The relation between globular cluster systems and supermassive black holes in spiral galaxies III. The link to the M∙−M∗ correlation](https://arxiv.org/abs/2210.04916) ([pdf](https://arxiv.org/pdf/2210.04916.pdf)): ”We obtain log M∙∝ (1.01 ± 0.13) log NGC for ellipticals, and log M∙∝ (1.64 ± 0.24) log NGC for late type galaxies (LTG). The linear M∙ versus NGC correlation in ellipticals could be due to statistical convergence through mergers, but not the much steeper correlation for LTG. However, in the M∙ versus total stellar mass (M∗) parameter space, with M∗ derived from its correlation with NGC, M∙∝ (1.48 ± 0.18) log M∗ for ellipticals, and M∙∝ (1.21 ± 0.16) log M∗ for LTG. The observed agreement between ellipticals and LTG in this parameter space may imply that black holes and galaxies co-evolve through "calm" accretion, AGN feedback, and other secular processes.“
 
