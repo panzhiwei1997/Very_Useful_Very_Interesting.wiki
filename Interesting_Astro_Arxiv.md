@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [10月](#10月)
-    - [17日 周一](#17日-周一)&emsp;&emsp;     [12日 周三](#12日-周三)
+    - [18日 周二](#18日-周二)&emsp;&emsp;     [17日 周一](#17日-周一)&emsp;&emsp;    [12日 周三](#12日-周三)
     - [11日 周二](#11日-周二)&emsp;&emsp;     [7日 周五](#7日-周五)&emsp;&emsp;      [6日 周四](#6日-周四)&emsp;&emsp;       [4日 周二](#4日-周二)
   - [9月](#9月)
     - [28日 周三](#28日-周三)&emsp;&emsp;     [26日 周一](#26日-周一)&emsp;&emsp;    [22日 周四](#22日-周四)&emsp;&emsp;
@@ -105,9 +105,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 
 # 2022年
-## 10月 
-### 18日 周二
+## 10月
+### 19日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+ 
+### 18日 周二
+* [Probing the Structure and Evolution of BASS AGN through Eddington Ratios](https://arxiv.org/abs/2210.08401) ([pdf](https://arxiv.org/pdf/2210.08401.pdf)): “We find that the low fraction of obscured AGN at high lamEdd is primarily due to the fact that the covering factor drops very rapidly, with more than half the time is spent with < 10% covering factor. We also find that nearly all obscured AGN at high-lamEdd exhibit some broad-lines. We suggest that this is because the height of the depleted torus falls below the height of the broad-line region, making the latter visible from all lines of sight.”
 
 ### 17日 周一
 * [A Transient `Changing-Look' AGN Resolved on Month Timescales From First-Year SDSS-V Data](https://arxiv.org/abs/2210.07258) ([pdf](https://arxiv.org/pdf/2210.07258.pdf)): ”This is one of the fastest CLAGN transitions (in 2 months) observed to date......the dimmest spectra can be reproduced by applying a single extinction law to the brighter spectral states, favor a variable line-of-sight obscuration as the driver of the observed transitions.“
