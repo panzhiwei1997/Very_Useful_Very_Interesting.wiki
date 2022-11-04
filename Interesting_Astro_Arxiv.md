@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [11月](#11月)
-    - [1日 周二](#1日-周二)&emsp;&emsp; 
+    - [4日 周五](#4日-周五)&emsp;&emsp;       [1日 周二](#1日-周二)
   - [10月](#10月)
     - [20日 周四](#20日-周四)&emsp;&emsp;     [18日 周二](#18日-周二)&emsp;&emsp;     [17日 周一](#17日-周一)&emsp;&emsp;    [12日 周三](#12日-周三)
     - [11日 周二](#11日-周二)&emsp;&emsp;     [7日 周五](#7日-周五)&emsp;&emsp;      [6日 周四](#6日-周四)&emsp;&emsp;       [4日 周二](#4日-周二)
@@ -34,7 +34,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [31日 周四](#31日-周四)&emsp;&emsp;     [29日 周二](#29日-周二)&emsp;&emsp;    [28日 周一](#28日-周一)&emsp;&emsp;     [23日 周三](#23日-周三)
     - [21日 周一](#21日-周一)&emsp;&emsp;     [16日 周三](#16日-周三)&emsp;&emsp;    [15日 周二](#15日-周二)&emsp;&emsp;     [14日 周一](#14日-周一)  
     - [11日 周五](#11日-周五)&emsp;&emsp;     [10日 周四](#10日-周四)&emsp;&emsp;    [9日 周三](#9日-周三)&emsp;&emsp;       [8日 周二](#8日-周二)
-    - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三)&emsp;&emsp;       [1日 周二](#1日-周二-1)
+    - [4日 周五](#4日-周五-1)&emsp;&emsp;     [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三)&emsp;&emsp;       [1日 周二](#1日-周二-1)
   - [2月](#2月)
     - [25日 周五](#25日-周五)&emsp;&emsp;     [24日 周四](#24日-周四)&emsp;&emsp;    [23日 周三](#23日-周三-1)&emsp;&emsp;      
     - [22日 周二](#22日-周二)&emsp;&emsp;     [17日 周四](#17日-周四)&emsp;&emsp;    [15日 周二](#15日-周二-1)&emsp;&emsp;   [14日 周一](#14日-周一-1) 
@@ -78,7 +78,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [22日 周二](#22日-周二-1)&emsp;&emsp;   [21日 周一](#21日-周一-1)&emsp;&emsp;  [18日 周五](#18日-周五)&emsp;&emsp;     [17日 周四](#17日-周四-1)
     - [16日 周三](#16日-周三-1)&emsp;&emsp;   [15日 周二](#15日-周二-2)&emsp;&emsp;  [14日 周一](#14日-周一-2)&emsp;&emsp;   [11日 周五](#11日-周五-1)
     - [10日 周四](#10日-周四-2)&emsp;&emsp;   [9日 周三](#9日-周三-2)&emsp;&emsp;    [8日 周二](#8日-周二-2)&emsp;&emsp;     [7日 周一](#7日-周一-1)
-    - [4日 周五](#4日-周五)&emsp;&emsp;       [3日 周四](#3日-周四-1)&emsp;&emsp;    [2日 周三](#2日-周三-1)&emsp;&emsp;     [1日 周二](#1日-周二-2)
+    - [4日 周五](#4日-周五-2)&emsp;&emsp;       [3日 周四](#3日-周四-1)&emsp;&emsp;    [2日 周三](#2日-周三-1)&emsp;&emsp;     [1日 周二](#1日-周二-2)
   - [5月](#5月-1)
     - [31日 周一](#31日-周一)&emsp;&emsp;     [28日 周五](#28日-周五-1)&emsp;&emsp;  [27日 周四](#27日-周四)&emsp;&emsp;     [26日 周三](#26日-周三-1)
     - [25日 周二](#25日-周二)&emsp;&emsp;     [24日 周一](#24日-周一-1)&emsp;&emsp;  [21日 周五](#21日-周五-1)&emsp;&emsp;   [20日 周四](#20日-周四-2)
@@ -109,8 +109,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 2022年
 
 ## 11月
-### 2日 周三
+### 7日 周一
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 4日 周五
+* [The Mass-Metallicity Relation of Dwarf Galaxies at the Cosmic Noon in the JWST Era](https://arxiv.org/abs/2211.01382) ([pdf](https://arxiv.org/pdf/2211.01382.pdf)): “we confirm the existence of a 3D relation between the gas-phase metallicity, stellar mass, and star formation rate, i.e., fundamental metallicity relation (FMR), in dwarf galaxies at z=2−3. Our derived FMR, which has no significant redshift evolution”
 
 ### 1日 周二
 * [The connection between the escape of ionizing radiation and galaxy properties at z~3 in the Keck Lyman Continuum Spectroscopic Survey](https://arxiv.org/abs/2210.16697) ([pdf](https://arxiv.org/pdf/2210.16697.pdf)): “We find a significant anti-correlation between fesc and M*, consistent with predictions from cosmological zoom-in simulations. We also find significant anti-correlation between fesc and E(B-V), encoding the underlying physics of LyC escape in our sample. We also find no significant correlation between fesc and either stellar age or specific SFR (=SFR/M*), challenging interpretations that synchronize recent star formation and favorable conditions for ionizing escape.”
