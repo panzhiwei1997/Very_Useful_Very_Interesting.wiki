@@ -7,8 +7,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [11月](#11月)
-    - [14日 周一](#14日-周一)&emsp;&emsp; 
-    - [11日 周五](#11日-周五)&emsp;&emsp;      [7日 周一](#7日-周一)&emsp;&emsp;       [4日 周五](#4日-周五)&emsp;&emsp;      [1日 周二](#1日-周二)
+    - [16日 周三](#16日-周三)&emsp;&emsp;     [14日 周一](#14日-周一)&emsp;&emsp; 
+    - [11日 周五](#11日-周五)&emsp;&emsp;     [7日 周一](#7日-周一)&emsp;&emsp;       [4日 周五](#4日-周五)&emsp;&emsp;      [1日 周二](#1日-周二)
   - [10月](#10月)
     - [20日 周四](#20日-周四)&emsp;&emsp;     [18日 周二](#18日-周二)&emsp;&emsp;    [17日 周一](#17日-周一)&emsp;&emsp;    [12日 周三](#12日-周三)
     - [11日 周二](#11日-周二)&emsp;&emsp;     [7日 周五](#7日-周五)&emsp;&emsp;      [6日 周四](#6日-周四)&emsp;&emsp;       [4日 周二](#4日-周二)
@@ -33,7 +33,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [12日 周二](#12日-周二)&emsp;&emsp;     [8日 周五](#8日-周五)&emsp;&emsp;      [4日 周一](#4日-周一)&emsp;&emsp;       [1日 周五](#1日-周五-1)
   - [3月](#3月)
     - [31日 周四](#31日-周四)&emsp;&emsp;     [29日 周二](#29日-周二)&emsp;&emsp;    [28日 周一](#28日-周一)&emsp;&emsp;     [23日 周三](#23日-周三)
-    - [21日 周一](#21日-周一)&emsp;&emsp;     [16日 周三](#16日-周三)&emsp;&emsp;    [15日 周二](#15日-周二)&emsp;&emsp;     [14日 周一](#14日-周一-1)  
+    - [21日 周一](#21日-周一)&emsp;&emsp;     [16日 周三](#16日-周三-1)&emsp;&emsp;  [15日 周二](#15日-周二)&emsp;&emsp;     [14日 周一](#14日-周一-1)  
     - [11日 周五](#11日-周五-1)&emsp;&emsp;   [10日 周四](#10日-周四)&emsp;&emsp;    [9日 周三](#9日-周三)&emsp;&emsp;       [8日 周二](#8日-周二)
     - [4日 周五](#4日-周五-1)&emsp;&emsp;     [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三)&emsp;&emsp;       [1日 周二](#1日-周二-1)
   - [2月](#2月)
@@ -77,7 +77,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [30日 周三](#30日-周三)&emsp;&emsp;     [29日 周二](#29日-周二-1)
     - [28日 周一](#28日-周一-1)&emsp;&emsp;   [25日 周五](#25日-周五-1)&emsp;&emsp;  [24日 周四](#24日-周四-1)&emsp;&emsp;   [23日 周三](#23日-周三-2)
     - [22日 周二](#22日-周二-1)&emsp;&emsp;   [21日 周一](#21日-周一-1)&emsp;&emsp;  [18日 周五](#18日-周五)&emsp;&emsp;     [17日 周四](#17日-周四-1)
-    - [16日 周三](#16日-周三-1)&emsp;&emsp;   [15日 周二](#15日-周二-2)&emsp;&emsp;  [14日 周一](#14日-周一-3)&emsp;&emsp;   [11日 周五](#11日-周五-2)
+    - [16日 周三](#16日-周三-2)&emsp;&emsp;   [15日 周二](#15日-周二-2)&emsp;&emsp;  [14日 周一](#14日-周一-3)&emsp;&emsp;   [11日 周五](#11日-周五-2)
     - [10日 周四](#10日-周四-2)&emsp;&emsp;   [9日 周三](#9日-周三-2)&emsp;&emsp;    [8日 周二](#8日-周二-2)&emsp;&emsp;     [7日 周一](#7日-周一-2)
     - [4日 周五](#4日-周五-2)&emsp;&emsp;       [3日 周四](#3日-周四-1)&emsp;&emsp;    [2日 周三](#2日-周三-1)&emsp;&emsp;     [1日 周二](#1日-周二-2)
   - [5月](#5月-1)
@@ -110,8 +110,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 2022年
 
 ## 11月
-### 15日 周二
+### 17日 周四
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 16日 周三
+* [COSMOS-Web: An Overview of the JWST Cosmic Origins Survey](https://arxiv.org/abs/2211.07865) ([pdf](https://arxiv.org/pdf/2211.07865.pdf)): “We present the survey design, implementation, and outlook for COSMOS-Web, a 255 hour treasury program conducted by the James Webb Space Telescope in its first cycle of observations. COSMOS-Web is a contiguous 0.54 deg2 NIRCam imaging survey in four filters (F115W, F150W, F277W, and F444W) that will reach 5σ point source depths ranging ∼27.5-28.2 magnitudes. In parallel, we will obtain 0.19 deg2 of MIRI imaging in one filter (F770W). COSMOS-Web will build on the rich heritage of multiwavelength observations and data products available in the COSMOS field.”
 
 ### 14日 周一
 * [Is the star formation rate in z∼6 quasars overestimated?](https://arxiv.org/abs/2211.05790) ([pdf](https://arxiv.org/pdf/2211.05790.pdf)): “when AGN radiation is included in the simulations, the mass (luminosity)-weighted dust temperature in the host galaxies increases from T≈50 K (T≈70 K) to T≈80 K (T≈200 K)......The star formation rates of z∼6 quasars can be overestimated by over an order of magnitude.” observation+simulation.
