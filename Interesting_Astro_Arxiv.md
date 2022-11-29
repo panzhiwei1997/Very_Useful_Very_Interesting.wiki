@@ -7,6 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [11月](#11月)
+    - [29日 周二](#29日-周二)&emsp;&emsp;  
     - [22日 周二](#22日-周二)&emsp;&emsp;     [21日 周一](#21日-周一)&emsp;&emsp;    [16日 周三](#16日-周三)&emsp;&emsp;     [14日 周一](#14日-周一)
     - [11日 周五](#11日-周五)&emsp;&emsp;     [7日 周一](#7日-周一)&emsp;&emsp;      [4日 周五](#4日-周五)&emsp;&emsp;       [1日 周二](#1日-周二)
   - [10月](#10月)
@@ -32,7 +33,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [22日 周五](#22日-周五)&emsp;&emsp;     [19日 周二](#19日-周二)&emsp;&emsp;    [14日 周四](#14日-周四)&emsp;&emsp;     [13日 周三](#13日-周三-1) 
     - [12日 周二](#12日-周二)&emsp;&emsp;     [8日 周五](#8日-周五)&emsp;&emsp;      [4日 周一](#4日-周一)&emsp;&emsp;       [1日 周五](#1日-周五-1)
   - [3月](#3月)
-    - [31日 周四](#31日-周四)&emsp;&emsp;     [29日 周二](#29日-周二)&emsp;&emsp;    [28日 周一](#28日-周一)&emsp;&emsp;     [23日 周三](#23日-周三)
+    - [31日 周四](#31日-周四)&emsp;&emsp;     [29日 周二](#29日-周二-1)&emsp;&emsp;  [28日 周一](#28日-周一)&emsp;&emsp;     [23日 周三](#23日-周三)
     - [21日 周一](#21日-周一-1)&emsp;&emsp;   [16日 周三](#16日-周三-1)&emsp;&emsp;  [15日 周二](#15日-周二)&emsp;&emsp;     [14日 周一](#14日-周一-1)  
     - [11日 周五](#11日-周五-1)&emsp;&emsp;   [10日 周四](#10日-周四)&emsp;&emsp;    [9日 周三](#9日-周三)&emsp;&emsp;       [8日 周二](#8日-周二)
     - [4日 周五](#4日-周五-1)&emsp;&emsp;     [3日 周四](#3日-周四)&emsp;&emsp;      [2日 周三](#2日-周三)&emsp;&emsp;       [1日 周二](#1日-周二-1)
@@ -74,7 +75,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [22日 周四](#22日-周四-1)&emsp;&emsp;   [20日 周二](#20日-周二-1)&emsp;&emsp;  [19日 周一](#19日-周一-1)&emsp;&emsp;   [14日 周三](#14日-周三-1)
     - [12日 周一](#12日-周一-1)&emsp;&emsp;   [9日 周五](#9日-周五-1)&emsp;&emsp;    [8日 周四](#8日-周四)&emsp;&emsp;       [7日 周三](#7日-周三-1)
   - [6月](#6月-1)
-    - [30日 周三](#30日-周三)&emsp;&emsp;     [29日 周二](#29日-周二-1)
+    - [30日 周三](#30日-周三)&emsp;&emsp;     [29日 周二](#29日-周二-2)
     - [28日 周一](#28日-周一-1)&emsp;&emsp;   [25日 周五](#25日-周五-1)&emsp;&emsp;  [24日 周四](#24日-周四-1)&emsp;&emsp;   [23日 周三](#23日-周三-2)
     - [22日 周二](#22日-周二-2)&emsp;&emsp;   [21日 周一](#21日-周一-2)&emsp;&emsp;  [18日 周五](#18日-周五)&emsp;&emsp;     [17日 周四](#17日-周四-1)
     - [16日 周三](#16日-周三-2)&emsp;&emsp;   [15日 周二](#15日-周二-2)&emsp;&emsp;  [14日 周一](#14日-周一-3)&emsp;&emsp;   [11日 周五](#11日-周五-2)
@@ -110,8 +111,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 2022年
 
 ## 11月
-### 23日 周三
+### 30日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 29日 周二
+* [First detections of stellar light from quasar host galaxies at z > 6](https://arxiv.org/abs/2211.14329) ([pdf](https://arxiv.org/pdf/2211.14329.pdf)): “the first detections of the stellar component of the host galaxies of two relatively low-luminosity quasars at z>6 observed with JWST using NIRCam. After modeling and subtracting the glare from the quasar itself, we find that the host galaxies are massive (stellar mass of 2.5× and 6.3×1010 M⊙), compact, and disk-like. Unlike most SMBHs in the nearby universe, these quasars are displaced from the centers of their host galaxies in the rest-frame optical, in one case by 0.9 kpc. These first positive detections of quasar hosts at z>6 are a pivotal milestone”
 
 ### 22日 周二
 * [The Molecular-Gas Main Sequence and Schmidt-Kennicutt relation are fundamental, the Star-Forming Main Sequence is a (useful) byproduct](https://arxiv.org/abs/2211.10449) ([pdf](https://arxiv.org/pdf/2211.10449.pdf)): “ We find that for local star-forming galaxies, high-z galaxies, and AGN host galaxies, the Schmidt-Kennicutt relation (SK, between MH2 and SFR), and the Molecular Gas Main Sequence (MGMS, between MH2 and M∗) are intrinsic primary relations, while the relationship between M∗ and SFR, i.e. the Star-Forming Main Sequence (SFMS), is an indirect by-product of the former two.”
