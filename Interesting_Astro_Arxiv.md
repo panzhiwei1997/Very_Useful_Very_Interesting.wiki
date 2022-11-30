@@ -6,8 +6,9 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
 - [2022年](#2022年)
+  - [12月](#12月)
   - [11月](#11月)
-    - [29日 周二](#29日-周二)&emsp;&emsp;  
+    - [30日 周三](#30日-周三)&emsp;&emsp;     [29日 周二](#29日-周二)&emsp;&emsp;  
     - [22日 周二](#22日-周二)&emsp;&emsp;     [21日 周一](#21日-周一)&emsp;&emsp;    [16日 周三](#16日-周三)&emsp;&emsp;     [14日 周一](#14日-周一)
     - [11日 周五](#11日-周五)&emsp;&emsp;     [7日 周一](#7日-周一)&emsp;&emsp;      [4日 周五](#4日-周五)&emsp;&emsp;       [1日 周二](#1日-周二)
   - [10月](#10月)
@@ -48,7 +49,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [11日 周二](#11日-周二-1)&emsp;&emsp;   [10日 周一](#10日-周一)&emsp;&emsp;    [7日 周五](#7日-周五-1)&emsp;&emsp;     [5日 周三](#5日-周三)
 
 - [2021年](#2021年)
-  - [12月](#12月)
+  - [12月](#12月-1)
     - [28日 周二](#28日-周二-1)&emsp;&emsp;   [22日 周三](#22日-周三)
     - [20日 周一](#20日-周一-1)&emsp;&emsp;   [17日 周五](#17日-周五)&emsp;&emsp;    [16日 周四](#16日-周四)&emsp;&emsp;     [15日 周三](#15日-周三)
     - [14日 周二](#14日-周二)&emsp;&emsp;     [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)&emsp;&emsp;     [9日 周四](#9日-周四)
@@ -75,7 +76,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [22日 周四](#22日-周四-1)&emsp;&emsp;   [20日 周二](#20日-周二-1)&emsp;&emsp;  [19日 周一](#19日-周一-1)&emsp;&emsp;   [14日 周三](#14日-周三-1)
     - [12日 周一](#12日-周一-1)&emsp;&emsp;   [9日 周五](#9日-周五-1)&emsp;&emsp;    [8日 周四](#8日-周四)&emsp;&emsp;       [7日 周三](#7日-周三-1)
   - [6月](#6月-1)
-    - [30日 周三](#30日-周三)&emsp;&emsp;     [29日 周二](#29日-周二-2)
+    - [30日 周三](#30日-周三-1)&emsp;&emsp;   [29日 周二](#29日-周二-2)
     - [28日 周一](#28日-周一-1)&emsp;&emsp;   [25日 周五](#25日-周五-1)&emsp;&emsp;  [24日 周四](#24日-周四-1)&emsp;&emsp;   [23日 周三](#23日-周三-2)
     - [22日 周二](#22日-周二-2)&emsp;&emsp;   [21日 周一](#21日-周一-2)&emsp;&emsp;  [18日 周五](#18日-周五)&emsp;&emsp;     [17日 周四](#17日-周四-1)
     - [16日 周三](#16日-周三-2)&emsp;&emsp;   [15日 周二](#15日-周二-2)&emsp;&emsp;  [14日 周一](#14日-周一-3)&emsp;&emsp;   [11日 周五](#11日-周五-2)
@@ -109,10 +110,13 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 
 # 2022年
+## 12月
+### 1日 周四
+* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 ## 11月
 ### 30日 周三
-* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+* [EIGER III. JWST/NIRCam observations of the ultra-luminous high-redshift quasar J0100+2802](https://arxiv.org/abs/2211.16261) ([pdf](https://arxiv.org/pdf/2211.16261.pdf)): “The observed quasar, J0100+2802, is the most luminous quasar known at z>6. We measure the mass of the central supermassive black hole (SMBH) by means of the rest-frame optical Hβ emission line, and find consistent mass measurements of the quasar's SMBH of M∙≈1010...challenging to explain with current black hole formation models.”
 
 ### 29日 周二
 * [First detections of stellar light from quasar host galaxies at z > 6](https://arxiv.org/abs/2211.14329) ([pdf](https://arxiv.org/pdf/2211.14329.pdf)): “the first detections of the stellar component of the host galaxies of two relatively low-luminosity quasars at z>6 observed with JWST using NIRCam. After modeling and subtracting the glare from the quasar itself, we find that the host galaxies are massive (stellar mass of 2.5× and 6.3×1010 M⊙), compact, and disk-like. Unlike most SMBHs in the nearby universe, these quasars are displaced from the centers of their host galaxies in the rest-frame optical, in one case by 0.9 kpc. These first positive detections of quasar hosts at z>6 are a pivotal milestone”
