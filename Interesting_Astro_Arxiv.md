@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [12月](#12月) 
-    - [14日 周三](#14日-周三)&emsp;&emsp;     [7日 周三](#7日-周三)&emsp;&emsp;
+    - [15日 周四](#15日-周四)&emsp;&emsp;     [14日 周三](#14日-周三)&emsp;&emsp;    [7日 周三](#7日-周三)&emsp;&emsp;
   - [11月](#11月)
     - [30日 周三](#30日-周三)&emsp;&emsp;     [29日 周二](#29日-周二)&emsp;&emsp;  
     - [22日 周二](#22日-周二)&emsp;&emsp;     [21日 周一](#21日-周一)&emsp;&emsp;    [16日 周三](#16日-周三)&emsp;&emsp;     [14日 周一](#14日-周一)
@@ -112,8 +112,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 12月
-### 15日 周四
+### 16日 周五
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 15日 周四
+* [Quasars and the Intergalactic Medium at Cosmic Dawn](https://arxiv.org/abs/2212.06907) ([pdf](https://arxiv.org/pdf/2212.06907.pdf)): “Annual Review.”
 
 ### 14日 周三
 * [Evidence of under-developed torus and broad-line region of weak emission line quasars based on their spectral energy distribution](https://arxiv.org/abs/2212.06179) ([pdf](https://arxiv.org/pdf/2212.06179.pdf)): “As dusty torus and BLR covering factors are expected to be of a similar order in AGN, our results suggest that the BLR in the WLQs is underdeveloped and could be a dominant cause of the weakness of their emission line. As a result, our analysis gives support to the models of WLQs based on the evolution scenario being in an early stage of AGNs.”
