@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2022年](#2022年)
   - [12月](#12月) 
-    - [15日 周四](#15日-周四)&emsp;&emsp;     [14日 周三](#14日-周三)&emsp;&emsp;    [7日 周三](#7日-周三)&emsp;&emsp;
+    - [26日 周一](#26日-周一)&emsp;&emsp;     [15日 周四](#15日-周四)&emsp;&emsp;     [14日 周三](#14日-周三)&emsp;&emsp;    [7日 周三](#7日-周三)
   - [11月](#11月)
     - [30日 周三](#30日-周三)&emsp;&emsp;     [29日 周二](#29日-周二)&emsp;&emsp;  
     - [22日 周二](#22日-周二)&emsp;&emsp;     [21日 周一](#21日-周一)&emsp;&emsp;    [16日 周三](#16日-周三)&emsp;&emsp;     [14日 周一](#14日-周一)
@@ -16,7 +16,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [20日 周四](#20日-周四)&emsp;&emsp;     [18日 周二](#18日-周二)&emsp;&emsp;    [17日 周一](#17日-周一)&emsp;&emsp;     [12日 周三](#12日-周三)
     - [11日 周二](#11日-周二)&emsp;&emsp;     [7日 周五](#7日-周五)&emsp;&emsp;      [6日 周四](#6日-周四)&emsp;&emsp;       [4日 周二](#4日-周二)
   - [9月](#9月)
-    - [28日 周三](#28日-周三)&emsp;&emsp;     [26日 周一](#26日-周一)&emsp;&emsp;    [22日 周四](#22日-周四)&emsp;&emsp;
+    - [28日 周三](#28日-周三)&emsp;&emsp;     [26日 周一](#26日-周一-1)&emsp;&emsp;  [22日 周四](#22日-周四)&emsp;&emsp;
     - [21日 周三](#21日-周三)&emsp;&emsp;     [20日 周二](#20日-周二)&emsp;&emsp;    [19日 周一](#19日-周一)&emsp;&emsp;     [14日 周三](#14日-周三-1) 
     - [13日 周二](#13日-周二)&emsp;&emsp;     [12日 周一](#12日-周一)&emsp;&emsp;    [9日 周五](#9日-周五)&emsp;&emsp;       [7日 周三](#7日-周三-1)
   - [8月](#8月)
@@ -90,7 +90,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
     - [11日 周二](#11日-周二-2)&emsp;&emsp;   [10日 周一](#10日-周一-1)&emsp;&emsp;  [7日 周五](#7日-周五-2)&emsp;&emsp;     [3日 周一](#3日-周一)
   - [4月](#4月-1)
     - [30日 周五](#30日-周五)&emsp;&emsp;     [27日 周二](#27日-周二-1)&emsp;&emsp;    
-    - [26日 周一](#26日-周一-1)&emsp;&emsp;   [23日 周五](#23日-周五-1)&emsp;&emsp;  [22日 周四](#22日-周四-2)&emsp;&emsp;   [21日 周三](#21日-周三-1) 
+    - [26日 周一](#26日-周一-2)&emsp;&emsp;   [23日 周五](#23日-周五-1)&emsp;&emsp;  [22日 周四](#22日-周四-2)&emsp;&emsp;   [21日 周三](#21日-周三-1) 
     - [19日 周一](#19日-周一-2)&emsp;&emsp;   [16日 周五](#16日-周五-1)&emsp;&emsp;  [15日 周四](#15日-周四-1)&emsp;&emsp;   [13日 周二](#13日-周二-1)   
     - [7日 周三](#7日-周三-3)&emsp;&emsp;     [6日 周二](#6日-周二-1)&emsp;&emsp;    [2日 周五](#2日-周五-1)&emsp;&emsp;     [1日 周四](#1日-周四-1)
   - [3月](#3月-1)
@@ -112,8 +112,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 12月
-### 16日 周五
+### 27日 周二
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 26日 周一
+* [NIRCam Performance on JWST In Flight](https://arxiv.org/abs/2212.12069) ([pdf](https://arxiv.org/pdf/2212.12069.pdf)): A simple review of NIRCam.
 
 ### 15日 周四
 * [Quasars and the Intergalactic Medium at Cosmic Dawn](https://arxiv.org/abs/2212.06907) ([pdf](https://arxiv.org/pdf/2212.06907.pdf)): “Annual Review.”
