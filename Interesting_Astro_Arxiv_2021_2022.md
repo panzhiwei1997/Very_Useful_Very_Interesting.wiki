@@ -112,9 +112,6 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 12月
-### 27日 周二
-* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
-
 ### 26日 周一
 * [NIRCam Performance on JWST In Flight](https://arxiv.org/abs/2212.12069) ([pdf](https://arxiv.org/pdf/2212.12069.pdf)): A simple review of NIRCam.
 
