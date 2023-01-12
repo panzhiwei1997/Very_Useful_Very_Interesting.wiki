@@ -7,11 +7,17 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [1月](#1月) 
-    - [11日 周三](#11日-周三)&emsp;&emsp;    [10日 周二](#10日-周二)
+    - [12日 周四](#12日-周四)&emsp;&emsp;    [10日 周二](#10日-周二)
 
 
 
 # 2022年
 ## 1月
+### 13日 周五
+* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 12日 周四
+* [The Sloan Digital Sky Survey Reverberation Mapping Project: The Black Hole Mass−Stellar Mass Relations at 0.2≲z≲0.8](https://arxiv.org/abs/2301.04177) ([pdf](https://arxiv.org/pdf/2301.04177.pdf)): “Our sample spans two orders of magnitude in stellar mass (∼109−1011M⊙) and black-hole mass (∼107−109M⊙), and reveals a significant correlation between the two quantities......The MBH−M∗,host relation at zmed=0.5 is similar to that in local quiescent galaxies, with negligible evolution over the redshift range probed by our sample......suggest that the locally-measured black-hole mass−host stellar mass relation is already in place at z∼1.”
+
 ### 10日 周二
 * [Testing AGN outflow and accretion models with CIV and HeII emission line demographics in z=2 quasars](https://arxiv.org/abs/2301.02675) ([pdf](https://arxiv.org/pdf/2301.02675.pdf)): “Above L/L_Edd>0.2, there is a strong mass dependence in both CIV blueshift and HeII EW. Large CIV blueshifts are observed only in regions with both high mass and high accretion rate......We find a dramatic switch in behaviour at L/L_Edd<0.2: the ultraviolet emission properties show much weaker trends, and no longer agree with QSOSED predictions, hinting at changes in the structure of the broad line region.”
