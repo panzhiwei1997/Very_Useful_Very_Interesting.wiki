@@ -7,14 +7,17 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [1月](#1月) 
-    - [12日 周四](#12日-周四)&emsp;&emsp;    [10日 周二](#10日-周二)
+    - [18日 周三](#18日-周三)&emsp;&emsp;    [12日 周四](#12日-周四)&emsp;&emsp;    [10日 周二](#10日-周二)
 
 
 
 # 2022年
 ## 1月
-### 13日 周五
+### 19日 周四
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 18日 周三
+* [JWST/NIRSpec Spectroscopy of z=7−9 Star Forming Galaxies with CEERS: New Insight into Bright Lyα Emitters in Ionized Bubbles](https://arxiv.org/abs/2301.07072) ([pdf](https://arxiv.org/pdf/2301.07072.pdf)): “We identify 21 z≳7 galaxies with robust redshifts in the CEERS dataset, including 10 in the Lyα associations. Their spectra are indicative of very highly ionized and metal poor gas......Each have hard ionizing spectra indicating that their visibility is likely enhanced by efficient ionizing photon production......We find that Lyα in z≳7 galaxies is 6−12× weaker than in lower redshift samples......bubbles around the Lyα emitters are relatively small (≲0.5−1 pMpc), we may expect such significant attenuation of Lyα”
 
 ### 12日 周四
 * [The Sloan Digital Sky Survey Reverberation Mapping Project: The Black Hole Mass−Stellar Mass Relations at 0.2≲z≲0.8](https://arxiv.org/abs/2301.04177) ([pdf](https://arxiv.org/pdf/2301.04177.pdf)): “Our sample spans two orders of magnitude in stellar mass (∼109−1011M⊙) and black-hole mass (∼107−109M⊙), and reveals a significant correlation between the two quantities......The MBH−M∗,host relation at zmed=0.5 is similar to that in local quiescent galaxies, with negligible evolution over the redshift range probed by our sample......suggest that the locally-measured black-hole mass−host stellar mass relation is already in place at z∼1.”
