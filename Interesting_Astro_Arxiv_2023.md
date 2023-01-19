@@ -7,14 +7,17 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [1月](#1月) 
-    - [18日 周三](#18日-周三)&emsp;&emsp;    [12日 周四](#12日-周四)&emsp;&emsp;    [10日 周二](#10日-周二)
+    - [19日 周四](#19日-周四)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;    [12日 周四](#12日-周四)&emsp;&emsp;    [10日 周二](#10日-周二)
 
 
 
 # 2022年
 ## 1月
-### 19日 周四
+### 20日 周五
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 19日 周四
+* [Eddington accreting Black Holes in the Epoch of Reionization](https://arxiv.org/abs/2301.07129) ([pdf](https://arxiv.org/pdf/2301.07129.pdf)): “Our results show that intermediate values (fdc≃0.1) predict the best agreement with the ionizing background and photoionization rate, but do not provide enough ionizing photons to account for the observed evolution of the hydrogen neutral fraction. Smaller values (fdc≲0.05) are required for AGNs to be the dominant population responsible for Hydrogen reionization in the Early Universe. We then show that this low-fdc evolution can be reconciled with the current constraints on Helium reionization, although it implies a relatively large number of inactive SMBHs at z≳5, in tension with SMBH growth models based on heavy seeding.”
 
 ### 18日 周三
 * [JWST/NIRSpec Spectroscopy of z=7−9 Star Forming Galaxies with CEERS: New Insight into Bright Lyα Emitters in Ionized Bubbles](https://arxiv.org/abs/2301.07072) ([pdf](https://arxiv.org/pdf/2301.07072.pdf)): “We identify 21 z≳7 galaxies with robust redshifts in the CEERS dataset, including 10 in the Lyα associations. Their spectra are indicative of very highly ionized and metal poor gas......Each have hard ionizing spectra indicating that their visibility is likely enhanced by efficient ionizing photon production......We find that Lyα in z≳7 galaxies is 6−12× weaker than in lower redshift samples......bubbles around the Lyα emitters are relatively small (≲0.5−1 pMpc), we may expect such significant attenuation of Lyα”
