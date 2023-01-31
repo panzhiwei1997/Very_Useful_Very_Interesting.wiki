@@ -7,14 +7,19 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [1月](#1月) 
+    - [31日 周二](#31日-周二)&emsp;&emsp; 
     - [19日 周四](#19日-周四)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;    [12日 周四](#12日-周四)&emsp;&emsp;    [10日 周二](#10日-周二)
 
 
 
 # 2022年
-## 1月
-### 20日 周五
+## 2月
+### 1日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+## 1月
+### 31日 周二
+* [Big Bang Nucleosynthesis](https://arxiv.org/abs/2301.12299) ([pdf](https://arxiv.org/pdf/2301.12299.pdf)): Short review on Big Bang Nucleosynthesis for the Handbook of Nuclear Physics.
 
 ### 19日 周四
 * [Eddington accreting Black Holes in the Epoch of Reionization](https://arxiv.org/abs/2301.07129) ([pdf](https://arxiv.org/pdf/2301.07129.pdf)): “Our results show that intermediate values (fdc≃0.1) predict the best agreement with the ionizing background and photoionization rate, but do not provide enough ionizing photons to account for the observed evolution of the hydrogen neutral fraction. Smaller values (fdc≲0.05) are required for AGNs to be the dominant population responsible for Hydrogen reionization in the Early Universe. We then show that this low-fdc evolution can be reconciled with the current constraints on Helium reionization, although it implies a relatively large number of inactive SMBHs at z≳5, in tension with SMBH growth models based on heavy seeding.”
