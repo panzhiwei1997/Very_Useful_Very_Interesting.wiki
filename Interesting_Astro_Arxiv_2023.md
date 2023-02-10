@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [2月](#2月) 
-    - [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)&emsp;&emsp; 
+    - [10日 周五](#10日-周五)&emsp;&emsp;    [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)&emsp;&emsp; 
   - [1月](#1月) 
     - [31日 周二](#31日-周二)&emsp;&emsp; 
     - [19日 周四](#19日-周四)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;    [12日 周四](#12日-周四)&emsp;&emsp;    [10日 周二](#10日-周二)
@@ -16,8 +16,13 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 2月
-### 8日 周三
+### 13日 周一
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 10日 周五
+* [Black hole and host galaxy properties of two z≃6.8 quasars from the NIRSpec IFU](https://arxiv.org/abs/2302.04795) ([pdf](https://arxiv.org/abs/2302.04795)): “By observing the Hβ, [OIII], and Hα emission lines in these high-z quasars for the first time, we measure accurate black hole masses, MBH=1.7×109 M⊙ and 2.6×109 M⊙, corresponding to Eddington ratios of λEdd=0.9 and 0.4 for DELS J0411-0907 and VDES J0020-3653 respectively, providing a key comparison for existing estimates from the MgII line which we show can be unreliable. We perform quasar-host decomposition using models of the quasars' broad lines to measure the underlying host galaxies. ”
+* [Deep Machine Learning in Cosmology: Evolution or Revolution?](https://arxiv.org/abs/2302.04324) ([pdf](https://arxiv.org/pdf/2302.04324.pdf)): Interesting lecture.
+* [SpectraPy: a Python library for spectroscopic data reduction](https://arxiv.org/abs/2302.04768) ([pdf](https://arxiv.org/pdf/2302.04768.pdf)): “SpectraPy combines Astropy facilities with SAOImageDS9 features, providing a set of tools for spectra calibration and 2D extraction. It starts from raw frames, and using configuration files which describe the optical setup of the instrument, it automatically locates and extracts 2D spectra that have been wavelength calibrated and corrected by distortions. The library is designed to be spectrograph-independent and can be used on both longslit and multi object spectrograph data. It comes with a set of ready-to-use configuration files for the LBT-LUCI and LBT-MODS spectrographs”
 
 ### 7日 周二
 * [Life beyond 30: probing the -20<M_UV<-17 luminosity function at 8<z<13 with the NIRCam parallel field of the MIRI Deep Survey](https://arxiv.org/abs/2302.02429) ([pdf](https://arxiv.org/pdf/2302.02429.pdf)): “ (1) a slower increase with time in the cosmic star formation rate density compared to a steeper rise predicted by models; (2) nearly a factor of 10 higher star formation activity concentrated in scales around 2kpc in galaxies with stellar masses ∼108M⊙ during the first 350Myr of the Universe (z∼12), with models matching better the observations ∼150 Myr later, by z∼9.”
