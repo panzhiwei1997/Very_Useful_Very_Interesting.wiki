@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [2月](#2月) 
-    - [10日 周五](#10日-周五)&emsp;&emsp;    [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)&emsp;&emsp; 
+    - [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)&emsp;&emsp;    [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)
   - [1月](#1月) 
     - [31日 周二](#31日-周二)&emsp;&emsp; 
     - [19日 周四](#19日-周四)&emsp;&emsp;    [18日 周三](#18日-周三)&emsp;&emsp;    [12日 周四](#12日-周四)&emsp;&emsp;    [10日 周二](#10日-周二)
@@ -16,8 +16,13 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 2月
-### 13日 周一
+### 14日 周二
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 13日 周一
+* [Estimating AGN Black Hole Masses via Continuum Reverberation Mapping in the Era of LSST](https://arxiv.org/abs/2302.05261) ([pdf](https://arxiv.org/pdf/2302.05261.pdf)): “Here we present a new method to estimate BH masses via optical CRM assuming continuum lags dominated by the diffuse continuum emission......Using a sample of 21 AGNs with both CER and BLR size, we find a tight RBLR–RCER relation (scatter ∼0.28 dex), with RBLR
+on average 8.1 times of RCER at 5100\r{A}.”
+* [A candidate runaway supermassive black hole identified by shocks and star formation in its wake](https://arxiv.org/abs/2302.04888) ([pdf](https://arxiv.org/pdf/2302.04888.pdf)): "The interaction of a runaway supermassive black hole (SMBH) with the circumgalactic medium (CGM) can lead to the formation of a wake of shocked gas and young stars behind it. Here we report the serendipitous discovery of an extremely narrow linear feature in HST/ACS images that may be an example of such a wake."
 
 ### 10日 周五
 * [Black hole and host galaxy properties of two z≃6.8 quasars from the NIRSpec IFU](https://arxiv.org/abs/2302.04795) ([pdf](https://arxiv.org/abs/2302.04795)): “By observing the Hβ, [OIII], and Hα emission lines in these high-z quasars for the first time, we measure accurate black hole masses, MBH=1.7×109 M⊙ and 2.6×109 M⊙, corresponding to Eddington ratios of λEdd=0.9 and 0.4 for DELS J0411-0907 and VDES J0020-3653 respectively, providing a key comparison for existing estimates from the MgII line which we show can be unreliable. We perform quasar-host decomposition using models of the quasars' broad lines to measure the underlying host galaxies. ”
