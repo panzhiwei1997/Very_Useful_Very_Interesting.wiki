@@ -7,6 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [2月](#2月) 
+    - [15日 周三](#15日-周三)&emsp;&emsp; 
     - [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)&emsp;&emsp;    [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)
   - [1月](#1月) 
     - [31日 周二](#31日-周二)&emsp;&emsp; 
@@ -16,8 +17,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 2月
-### 14日 周二
+### 16日 周四
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 15日 周三
+* [JADES NIRSpec Spectroscopy of GN-z11: Lyman-α emission and possible enhanced nitrogen abundance in a z=10.60 luminous galaxy](https://arxiv.org/abs/2302.07256) ([pdf](https://arxiv.org/pdf/2302.07256.pdf)): “Based on the observed rest-UV line ratios, we cannot conclusively rule out photoionization from AGN. The high C III]/He II ratios, however, suggest a likely star-formation explanation.”
 
 ### 13日 周一
 * [Estimating AGN Black Hole Masses via Continuum Reverberation Mapping in the Era of LSST](https://arxiv.org/abs/2302.05261) ([pdf](https://arxiv.org/pdf/2302.05261.pdf)): “Here we present a new method to estimate BH masses via optical CRM assuming continuum lags dominated by the diffuse continuum emission......Using a sample of 21 AGNs with both CER and BLR size, we find a tight RBLR–RCER relation (scatter ∼0.28 dex), with RBLR
