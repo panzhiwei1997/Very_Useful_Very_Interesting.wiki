@@ -17,8 +17,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 2月
-### 20日 周一
+### 24日 周五 
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 23日 周四
+* [The coevolution of supermassive black holes and galaxies in luminous AGN over a wide range of redshift](https://arxiv.org/abs/2302.10937) ([pdf](https://arxiv.org/pdf/2302.10937.pdf)): “Our results show that MBH and M∗ are correlated (r=0.47±0.21, averaged over different redshift intervals). Our analysis also shows that the mean ratio of the MBH and M∗ does not evolve with redshift......the majority of the AGN (75%) are in a SMBH mass growth dominant phase. In these systems, the MBH−M∗ correlation is weaker and their M∗ tends to be lower (for the same MBH) compared to systems that are in a galaxy mass growth phase. Our findings suggest that the growth of black hole mass occurs first, while the early stellar mass assembly may not be so efficient.”
 
 ### 17日 周五
 * [AGN Accretion Discs](https://arxiv.org/abs/2302.07925) ([pdf](https://arxiv.org/pdf/2302.07925.pdf)): A graduate-student level lecture on accretion discs in active galactic nuclei.
