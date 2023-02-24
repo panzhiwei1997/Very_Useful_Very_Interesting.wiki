@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [2月](#2月) 
-    - [23日 周四](#23日-周四)&emsp;&emsp;    [17日 周五](#17日-周五)&emsp;&emsp;    [15日 周三](#15日-周三)
+    - [24日 周五](#24日-周五)&emsp;&emsp;    [23日 周四](#23日-周四)&emsp;&emsp;    [17日 周五](#17日-周五)&emsp;&emsp;    [15日 周三](#15日-周三)
     - [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)&emsp;&emsp;    [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)
   - [1月](#1月) 
     - [31日 周二](#31日-周二)&emsp;&emsp; 
@@ -17,8 +17,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 2月
-### 24日 周五 
+### 27日 周一
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 24日 周五 
+* [HEROES: The Hawaii eROSITA Ecliptic Pole Survey Catalog](https://arxiv.org/abs/2302.11581) ([pdf](https://arxiv.org/pdf/2302.11581.pdf)): “
+The survey, known as HEROES, consists of 44 sq. deg of contiguous imaging reaching median 5-sigma depths of g: 26.5, r: 26.2, i: 25.7, z: 25.1, y: 23.9, NB816: 24.4, NB921: 24.4 mag. We reduced these data with the HSC pipeline software hscPipe, and produced a resulting multiband catalog containing over 25 million objects.”
 
 ### 23日 周四
 * [The coevolution of supermassive black holes and galaxies in luminous AGN over a wide range of redshift](https://arxiv.org/abs/2302.10937) ([pdf](https://arxiv.org/pdf/2302.10937.pdf)): “Our results show that MBH and M∗ are correlated (r=0.47±0.21, averaged over different redshift intervals). Our analysis also shows that the mean ratio of the MBH and M∗ does not evolve with redshift......the majority of the AGN (75%) are in a SMBH mass growth dominant phase. In these systems, the MBH−M∗ correlation is weaker and their M∗ tends to be lower (for the same MBH) compared to systems that are in a galaxy mass growth phase. Our findings suggest that the growth of black hole mass occurs first, while the early stellar mass assembly may not be so efficient.”
