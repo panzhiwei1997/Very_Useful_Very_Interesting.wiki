@@ -7,6 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [2月](#2月) 
+    - [27日 周一](#27日-周一)&emsp;&emsp; 
     - [24日 周五](#24日-周五)&emsp;&emsp;    [23日 周四](#23日-周四)&emsp;&emsp;    [17日 周五](#17日-周五)&emsp;&emsp;    [15日 周三](#15日-周三)
     - [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)&emsp;&emsp;    [7日 周二](#7日-周二)&emsp;&emsp;      [6日 周一](#6日-周一)
   - [1月](#1月) 
@@ -17,8 +18,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 2月
-### 27日 周一
+### 28日 周二
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 27日 周一
+* [Constraining AGN Torus Sizes with Optical and Mid-Infrared Ensemble Structure Functions](https://arxiv.org/abs/2302.12437) ([pdf](https://arxiv.org/pdf/2302.12437.pdf)): “Because of the geometric dilution of the torus, the mid-infrared response to optical continuum variations has suppressed variability with respect to the optical that depends on the geometry (e.g., size, orientation and opening angle) of the torus. More extended tori have steeper MIR SFs with respect to the optical SF. We demonstrate the feasibility of this SF approach using simulated AGN light curves and a geometric torus model......Applying this method to the ensemble SFs measured for 587 SDSS quasars with both optical and MIR light curves, we measure a best-fit torus R−L relation of logReff(pc)=0.49+0.04−0.03×log(Lbol/1046ergs−1)−0.40+0.01−0.01, which is in good agreement with dust reverberation mapping measurements in AGNs.”
 
 ### 24日 周五 
 * [HEROES: The Hawaii eROSITA Ecliptic Pole Survey Catalog](https://arxiv.org/abs/2302.11581) ([pdf](https://arxiv.org/pdf/2302.11581.pdf)): “
