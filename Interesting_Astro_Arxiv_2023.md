@@ -6,6 +6,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
 - [2023年](#2023年)
+  - [3月](#3月) 
+    - [9日 周四](#9日-周四)&emsp;&emsp; 
   - [2月](#2月) 
     - [28日 周二](#28日-周二)&emsp;&emsp;    [27日 周一](#27日-周一)
     - [24日 周五](#24日-周五)&emsp;&emsp;    [23日 周四](#23日-周四)&emsp;&emsp;    [17日 周五](#17日-周五)&emsp;&emsp;    [15日 周三](#15日-周三)
@@ -17,10 +19,15 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 
 # 2022年
-## 2月
-### 29日 周三
+
+## 3月
+### 10日 周五
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
+### 9日 周四
+* [PACMan2: Next Steps in Proposal Review Management](https://arxiv.org/abs/2303.04220) ([pdf](https://arxiv.org/pdf/2303.04220.pdf)): “an updated tool for proposal review management that utilizes machine learning models and techniques to topically categorize proposals and reviewers, to match proposals to reviewers, and to facilitate proposal assignments, mitigating some conflicts of interest. We find that the classifier has cross-validation accuracy of 80.0±2.2% on proposals for time on the Hubble Space Telescope and the James Webb Space Telescope.”
+
+## 2月
 ### 28日 周二
 * [DESI survey validation data in the COSMOS/HSC field: Cool gas trace main sequence star-forming galaxies at the cosmic noon](https://arxiv.org/abs/2302.13357) ([pdf](https://arxiv.org/pdf/2302.13357.pdf)): “We find that within the impact parameter of 250 kpc, a tight correlation is seen between strong MgII equivalent width and the host galaxy star formation rate. The covering fraction fc of strong MgII selected galaxies, which is the ratio of absorbing galaxy in a certain galaxy population, shows significant evolution in the main-sequence galaxies and marginal evolution in all the galaxy populations within 250 kpc at 0.9 < z < 2.2. The fc increase in the main-sequence galaxies likely suggests the co-evolution of strong MgII absorbing gas and the main-sequence galaxies at the cosmic noon.”
 
