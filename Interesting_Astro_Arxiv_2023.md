@@ -6,6 +6,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
 - [2023年](#2023年)
+  - [4月](#4月) 
+    - [6日 周四](#6日-周四)&emsp;&emsp; 
   - [3月](#3月) 
     - [9日 周四](#9日-周四)&emsp;&emsp; 
   - [2月](#2月) 
@@ -20,10 +22,16 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 
-## 3月
-### 10日 周五
+## 4月
+### 7日 周五
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
+### 6日 周四
+* [The JWST FRESCO Survey: Legacy NIRCam/Grism Spectroscopy and Imaging in the two GOODS Fields](https://arxiv.org/abs/2304.02142) ([pdf](https://arxiv.org/pdf/2304.02026.pdf)): “First Reionization Epoch Spectroscopically Complete Observations. FRESCO covers 62 arcmin2 in each of the two GOODS/CANDELS fields for a total area of 124 arcmin2 exploiting JWST's powerful new grism spectroscopic capabilities at near-infrared wavelengths. By obtaining ~2 hr deep NIRCam/grism observations with the F444W filter, FRESCO yields unprecedented spectra at R~1600 covering 3.8 to 5.0 μm for most galaxies in the NIRCam field-of-view......We also highlight several, early science results, including: spectroscopic redshifts of Lyman break galaxies that were identified almost 20 years ago, the discovery of broad-line active galactic nuclei at z>4, and resolved Paα maps of galaxies at z~1.4.”
+* [Gemini Near Infrared Spectrograph - Distant Quasar Survey: Prescriptions for Calibrating UV-Based Estimates of Supermassive Black Hole Masses in High-Redshift Quasars](https://arxiv.org/abs/2304.02142) ([pdf](https://arxiv.org/pdf/2304.02142.pdf)): “we aim at correcting
+MBH estimates derived from the C iv and Mg ii emission lines based on estimates derived from the Hβ emission line. We find that employing the equivalent width of C iv in deriving MBH estimates based on Mg ii and C iv provides values that are closest to those obtained from Hβ.”
+
+## 3月
 ### 9日 周四
 * [PACMan2: Next Steps in Proposal Review Management](https://arxiv.org/abs/2303.04220) ([pdf](https://arxiv.org/pdf/2303.04220.pdf)): “an updated tool for proposal review management that utilizes machine learning models and techniques to topically categorize proposals and reviewers, to match proposals to reviewers, and to facilitate proposal assignments, mitigating some conflicts of interest. We find that the classifier has cross-validation accuracy of 80.0±2.2% on proposals for time on the Hubble Space Telescope and the James Webb Space Telescope.”
 
