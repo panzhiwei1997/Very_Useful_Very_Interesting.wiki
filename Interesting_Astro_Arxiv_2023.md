@@ -23,8 +23,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 2022年
 
 ## 4月
-### 7日 周五
+### 11日 周二
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 10日 周一
+* [Active Massive Black Hole Found in the Young Star-Forming Dwarf Galaxy SBS 0335-052E](https://arxiv.org/abs/2304.03726) ([pdf](https://arxiv.org/pdf/2304.03726.pdf)): “the temporal flux variability of SBS 0335-052E in 3−4 μm bands on timescale of months to years with dimming and brightening up to 50\% over 12 years. This is a clear signature of dust torus emission of an active massive black hole in SBS 0335-052E. The deep optical spectrum reveals a very broad component with 1.24 (±0.01)×104 km s−1 in Hα emission, suggesting emission originated from broad line regions around the massive black hole. The black hole mass is estimated to be ∼100 thousand solar masses from the spectral energy distribution”
 
 ### 6日 周四
 * [The JWST FRESCO Survey: Legacy NIRCam/Grism Spectroscopy and Imaging in the two GOODS Fields](https://arxiv.org/abs/2304.02142) ([pdf](https://arxiv.org/pdf/2304.02026.pdf)): “First Reionization Epoch Spectroscopically Complete Observations. FRESCO covers 62 arcmin2 in each of the two GOODS/CANDELS fields for a total area of 124 arcmin2 exploiting JWST's powerful new grism spectroscopic capabilities at near-infrared wavelengths. By obtaining ~ 2 hr deep NIRCam/grism observations with the F444W filter, FRESCO yields unprecedented spectra at R~1600 covering 3.8 to 5.0 μm for most galaxies in the NIRCam field-of-view......We also highlight several, early science results, including: spectroscopic redshifts of Lyman break galaxies that were identified almost 20 years ago, the discovery of broad-line active galactic nuclei at z>4, and resolved Paα maps of galaxies at z ~1.4.”
