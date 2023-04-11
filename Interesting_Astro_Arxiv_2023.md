@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [4月](#4月) 
-    - [10日 周一](#10日-周一)&emsp;&emsp;    [6日 周四](#6日-周四)
+    - [11日 周二](#11日-周二)&emsp;&emsp;    [10日 周一](#10日-周一)&emsp;&emsp;    [6日 周四](#6日-周四)
   - [3月](#3月) 
     - [9日 周四](#9日-周四)&emsp;&emsp; 
   - [2月](#2月) 
@@ -23,8 +23,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 2022年
 
 ## 4月
-### 11日 周二
+### 12日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 11日 周二
+* [(SHERRY) JCMT-SCUBA2 High Redshift Bright Quasar Survey -- II: the environment of z~6 quasars in sub-millimeter band](https://arxiv.org/abs/2304.04719) ([pdf](https://arxiv.org/pdf/2304.04719.pdf)): “We have conducted a sub-mm wavelength continuum survey of 54 z∼6 quasars using the Submillimeter Common-User Bolometre Array-2 (SCUBA2) on the James Clerk Maxwell Telescope (JCMT) to study the environments around z∼6 quasars. We identified 170 submillimeter galaxies (SMGs) with above 3.5σ detections at 450 or 850 \um\, maps......SMGs overdensity is 0.68+0.21−0.19(±0.19), exceeding the blank field source counts by a factor of 1.68.”
 
 ### 10日 周一
 * [Active Massive Black Hole Found in the Young Star-Forming Dwarf Galaxy SBS 0335-052E](https://arxiv.org/abs/2304.03726) ([pdf](https://arxiv.org/pdf/2304.03726.pdf)): “the temporal flux variability of SBS 0335-052E in 3−4 μm bands on timescale of months to years with dimming and brightening up to 50\% over 12 years. This is a clear signature of dust torus emission of an active massive black hole in SBS 0335-052E. The deep optical spectrum reveals a very broad component with 1.24 (±0.01)×104 km s−1 in Hα emission, suggesting emission originated from broad line regions around the massive black hole. The black hole mass is estimated to be ∼100 thousand solar masses from the spectral energy distribution”
