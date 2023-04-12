@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [4月](#4月) 
-    - [11日 周二](#11日-周二)&emsp;&emsp;    [10日 周一](#10日-周一)&emsp;&emsp;    [6日 周四](#6日-周四)
+    - [12日 周三](#12日-周三)&emsp;&emsp;    [11日 周二](#11日-周二)&emsp;&emsp;    [10日 周一](#10日-周一)&emsp;&emsp;    [6日 周四](#6日-周四)
   - [3月](#3月) 
     - [9日 周四](#9日-周四)&emsp;&emsp; 
   - [2月](#2月) 
@@ -23,8 +23,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 2022年
 
 ## 4月
-### 12日 周三
+### 13日 周四
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 12日 周三
+* [Shedding New Light on Weak Emission-Line Quasars in the CIV-Hβ Parameter Space](https://arxiv.org/abs/2304.04783) ([pdf](https://arxiv.org/pdf/2304.04783.pdf)): “230 `ordinary' Type 1 quasars and 18 WLQs at z<0.5 and 1.5<z<3.5 that have rest-frame ultraviolet and optical spectral measurements. We apply a correction to the Hβ-based black-hole mass (MBH) estimates of these quasars using the strength of the optical Fe II emission. We confirm previous findings that WLQs' MBH values are overestimated by up to an order of magnitude using the traditional broad emission-line region size-luminosity relation. With this MBH correction, we find a significant correlation between Hβ-based Eddington luminosity ratios and a combination of the rest-frame C IV equivalent width and C IV blueshift with respect to the systemic redshift.”
+* [The James Webb Space Telescope Mission](https://arxiv.org/abs/2304.04869) ([pdf](https://arxiv.org/pdf/2304.04869.pdf)): JWST review.
 
 ### 11日 周二
 * [(SHERRY) JCMT-SCUBA2 High Redshift Bright Quasar Survey -- II: the environment of z~6 quasars in sub-millimeter band](https://arxiv.org/abs/2304.04719) ([pdf](https://arxiv.org/pdf/2304.04719.pdf)): “We have conducted a sub-mm wavelength continuum survey of 54 z∼6 quasars using the Submillimeter Common-User Bolometre Array-2 (SCUBA2) on the James Clerk Maxwell Telescope (JCMT) to study the environments around z∼6 quasars. We identified 170 submillimeter galaxies (SMGs) with above 3.5σ detections at 450 or 850 \um\, maps......SMGs overdensity is 0.68+0.21−0.19(±0.19), exceeding the blank field source counts by a factor of 1.68.”
