@@ -7,6 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [4月](#4月) 
+    - [17日 周一](#17日-周一)
     - [12日 周三](#12日-周三)&emsp;&emsp;    [11日 周二](#11日-周二)&emsp;&emsp;    [10日 周一](#10日-周一)&emsp;&emsp;    [6日 周四](#6日-周四)
   - [3月](#3月) 
     - [9日 周四](#9日-周四)&emsp;&emsp; 
@@ -23,8 +24,15 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 2022年
 
 ## 4月
-### 13日 周四
+### 19日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 18日 周二
+* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 17日 周一
+* [Lightning: An X-ray to Submillimeter Galaxy SED Fitting Code With Physically-Motivated Stellar, Dust, and AGN Models](https://arxiv.org/abs/2304.06753) ([pdf](https://arxiv.org/pdf/2304.06753.pdf)): Tool. "a galaxy spectral energy distribution (SED) fitting code that can model X-ray to submillimeter observations. The models in Lightning include the options to contain contributions from stellar populations, dust attenuation and emission, and active galactic nuclei (AGN)......Lightning is an open-source application developed in the Interactive Data Language (IDL) and is available at https://github.com/rafaeleufrasio/lightning."
+* [What Does the Virial Coefficient of the \Hb Broad-Line Region Depend On?](https://arxiv.org/abs/2304.06764) ([pdf](https://arxiv.org/pdf/2304.06764.pdf)): “We find evidence for a correlation between the virial coefficient log10(fmean,{\sigma}) and black hole mass”    I don't believe this result for two reasons. Firstly, they build some BLR models to fit RM data to estimate so-called f-factor free BH mass then they could estimate f-factor by using virial equation. But the systematic error of different models and paramters is roughly identical to the f-factor. No essential difference. The second reason is the large scatter of correlation results.
 
 ### 12日 周三
 * [Shedding New Light on Weak Emission-Line Quasars in the CIV-Hβ Parameter Space](https://arxiv.org/abs/2304.04783) ([pdf](https://arxiv.org/pdf/2304.04783.pdf)): “230 `ordinary' Type 1 quasars and 18 WLQs at z<0.5 and 1.5<z<3.5 that have rest-frame ultraviolet and optical spectral measurements. We apply a correction to the Hβ-based black-hole mass (MBH) estimates of these quasars using the strength of the optical Fe II emission. We confirm previous findings that WLQs' MBH values are overestimated by up to an order of magnitude using the traditional broad emission-line region size-luminosity relation. With this MBH correction, we find a significant correlation between Hβ-based Eddington luminosity ratios and a combination of the rest-frame C IV equivalent width and C IV blueshift with respect to the systemic redshift.”
