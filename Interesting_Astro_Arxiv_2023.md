@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [4月](#4月) 
-    - [17日 周一](#17日-周一)
+    - [20日 周四](#20日-周四)&emsp;&emsp;    [17日 周一](#17日-周一)
     - [12日 周三](#12日-周三)&emsp;&emsp;    [11日 周二](#11日-周二)&emsp;&emsp;    [10日 周一](#10日-周一)&emsp;&emsp;    [6日 周四](#6日-周四)
   - [3月](#3月) 
     - [9日 周四](#9日-周四)&emsp;&emsp; 
@@ -24,11 +24,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 2022年
 
 ## 4月
-### 19日 周三
+### 21日 周五
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
-### 18日 周二
-* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+### 20日 周四
+* [The formation of the first black holes](https://arxiv.org/abs/2304.09311) ([pdf](https://arxiv.org/pdf/2304.09311.pdf)): A textbook.
 
 ### 17日 周一
 * [Lightning: An X-ray to Submillimeter Galaxy SED Fitting Code With Physically-Motivated Stellar, Dust, and AGN Models](https://arxiv.org/abs/2304.06753) ([pdf](https://arxiv.org/pdf/2304.06753.pdf)): Tool. "a galaxy spectral energy distribution (SED) fitting code that can model X-ray to submillimeter observations. The models in Lightning include the options to contain contributions from stellar populations, dust attenuation and emission, and active galactic nuclei (AGN)......Lightning is an open-source application developed in the Interactive Data Language (IDL) and is available at https://github.com/rafaeleufrasio/lightning."
