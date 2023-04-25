@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [4月](#4月) 
-    - [21日 周五](#21日-周五)&emsp;&emsp;    [20日 周四](#20日-周四)&emsp;&emsp;    [17日 周一](#17日-周一)
+    - [25日 周二](#25日-周二)&emsp;&emsp;    [21日 周五](#21日-周五)&emsp;&emsp;    [20日 周四](#20日-周四)&emsp;&emsp;    [17日 周一](#17日-周一)
     - [12日 周三](#12日-周三)&emsp;&emsp;    [11日 周二](#11日-周二)&emsp;&emsp;    [10日 周一](#10日-周一)&emsp;&emsp;    [6日 周四](#6日-周四)
   - [3月](#3月) 
     - [9日 周四](#9日-周四)&emsp;&emsp; 
@@ -24,8 +24,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 2022年
 
 ## 4月
-### 24日 周一
+### 26日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 25日 周二
+* [Massive black holes in galactic nuclei: Theory and Simulations](https://arxiv.org/abs/2304.11541) ([pdf](https://arxiv.org/pdf/2304.11541.pdf)):  A text book.
 
 ### 21日 周五
 * [A SPectroscopic survey of biased halos In the Reionization Era (ASPIRE): A First Look at the Rest-frame Optical Spectra of z>6.5 Quasars Using JWST](https://arxiv.org/abs/2304.09888) ([pdf](https://arxiv.org/pdf/2304.09888.pdf)): “We report the observations of eight quasars at z>6.5 using the JWST/NIRCam Wide Field Slitless Spectroscopy......All eight quasars show strong optical FeII emission, and follow the Eigenvector 1 relations defined by low-redshift quasars.”
