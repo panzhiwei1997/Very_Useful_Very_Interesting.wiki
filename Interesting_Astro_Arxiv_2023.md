@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [5月](#5月) 
-    - [3日 周三](#3日-周三)&emsp;&emsp; 
+    - [16日 周二](#16日-周二)&emsp;&emsp;    [3日 周三](#3日-周三)&emsp;&emsp; 
   - [4月](#4月) 
     - [25日 周二](#25日-周二)&emsp;&emsp;    [21日 周五](#21日-周五)&emsp;&emsp;    [20日 周四](#20日-周四)&emsp;&emsp;    [17日 周一](#17日-周一)
     - [12日 周三](#12日-周三)&emsp;&emsp;    [11日 周二](#11日-周二)&emsp;&emsp;    [10日 周一](#10日-周一)&emsp;&emsp;    [6日 周四](#6日-周四)
@@ -25,8 +25,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 5月
-### 5日 周五
+### 18日 周四
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 16日 周二
+* [The most luminous blue quasars at 3.0<z<3.3 -- III. LBT spectra and accretion parameters](https://arxiv.org/abs/2305.07699) ([pdf](https://arxiv.org/pdf/2305.07699.pdf)): “We estimated black hole masses (MBH) and Eddington ratios (λEdd) from the from the Hβ and MgII emission lines, finding that our z∼3 quasars are on average highly accreting (⟨λEdd⟩≃1.2 and ⟨MBH⟩≃109.7M⊙), with no difference in λEdd or MBH between X-ray weak and X-ray normal quasars. From the zJ spectra, we derive flux and equivalent width of MgII and FeII, finding that X-ray weak quasars display higher FeII/MgII ratios with respect to typical quasars......From the KS spectra, we find that all the X-ray weak quasars present generally weaker [OIII] emission (EW<10 A˚) than the normal ones.”
 
 ### 3日 周三
 * [The Sloan Digital Sky Survey Reverberation Mapping Project: Key Results](https://arxiv.org/abs/2305.01014) ([pdf](https://arxiv.org/pdf/2305.01014.pdf)): “Using 30 low-redshift RM AGNs with dynamical-modeling black hole masses, we derive a new estimate of the average virial factor of <log f>=0.62+-0.07 for the line dispersion measured from the RMS spectrum......we derive improved single-epoch (SE) mass recipes for Hbeta, MgII and CIV, which are consistent with their respective RM masses......The new Hbeta and MgII recipes are approximately unbiased estimators at given RM masses, but there are systematic biases in the CIV recipe”
