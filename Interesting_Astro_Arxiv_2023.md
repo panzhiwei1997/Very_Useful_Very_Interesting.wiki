@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [5月](#5月) 
-    - [16日 周二](#16日-周二)&emsp;&emsp;    [3日 周三](#3日-周三)&emsp;&emsp; 
+    - [22日 周一](#22日-周一)&emsp;&emsp;    [16日 周二](#16日-周二)&emsp;&emsp;    [3日 周三](#3日-周三)&emsp;&emsp; 
   - [4月](#4月) 
     - [25日 周二](#25日-周二)&emsp;&emsp;    [21日 周五](#21日-周五)&emsp;&emsp;    [20日 周四](#20日-周四)&emsp;&emsp;    [17日 周一](#17日-周一)
     - [12日 周三](#12日-周三)&emsp;&emsp;    [11日 周二](#11日-周二)&emsp;&emsp;    [10日 周一](#10日-周一)&emsp;&emsp;    [6日 周四](#6日-周四)
@@ -25,8 +25,13 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 5月
-### 18日 周四
+### 23日 周二
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 22日 周一
+* [Powerful Radio-Loud Quasars are Triggered by Galaxy Mergers in the Cosmic Bright Ages](https://arxiv.org/abs/2305.11804) ([pdf](https://arxiv.org/pdf/2305.11804.pdf)): “We find strong evidence for major-merger activity in nearly all radio-loud AGN, in contrast to the much lower merger fraction in the radio-quiet AGN. These results suggest major galaxy mergers are key ingredients to launching powerful radio jets. Given many of our radio-loud quasars are blue, our results present a possible challenge to the "blow-out" paradigm of galaxy evolution models in which blue quasars are the quiescent end result following a period of red quasar feedback initiated by a galaxy merger......However,
+this tension can be resolved if galaxy merger signatures outlive typical quasar lifetimes"
+* [Quasar Luminosity Function at z = 7](https://arxiv.org/abs/2305.11225) ([pdf](https://arxiv.org/pdf/2305.11225.pdf)): "The overall LF shape remains remarkably similar from z=4 to 7, while the amplitude decreases substantially toward higher redshifts, with a clear indication of an accelerating decline at z≥6......indicates that quasars are not a major contributor to cosmic reionization."
 
 ### 16日 周二
 * [The most luminous blue quasars at 3.0<z<3.3 -- III. LBT spectra and accretion parameters](https://arxiv.org/abs/2305.07699) ([pdf](https://arxiv.org/pdf/2305.07699.pdf)): “We estimated black hole masses (MBH) and Eddington ratios (λEdd) from the from the Hβ and MgII emission lines, finding that our z∼3 quasars are on average highly accreting (⟨λEdd⟩≃1.2 and ⟨MBH⟩≃109.7M⊙), with no difference in λEdd or MBH between X-ray weak and X-ray normal quasars. From the zJ spectra, we derive flux and equivalent width of MgII and FeII, finding that X-ray weak quasars display higher FeII/MgII ratios with respect to typical quasars......From the KS spectra, we find that all the X-ray weak quasars present generally weaker [OIII] emission (EW<10 A˚) than the normal ones.”
