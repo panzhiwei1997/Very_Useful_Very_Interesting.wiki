@@ -25,8 +25,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 5月
-### 23日 周二
+### 24日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 23日 周二
+* [A small and vigorous black hole in the early Universe](https://arxiv.org/abs/2305.12492) ([pdf](https://arxiv.org/pdf/2305.12492.pdf)): “Here we present an extensive analysis of the JWST-NIRSpec spectrum (from the JADES survey) of GN-z11, an exceptionally luminous galaxy at z=10.6, revealing the detection of the high ionization [NeIV]λ2423 transition and semi-forbidden nebular lines tracing gas densities higher than 1010 cm−3, typical of the Broad Line Region of Active Galactic Nuclei (AGN). These spectral features indicate that, in addition to star formation, GN-z11 also hosts an accreting black hole......we derive a black hole mass of log(MBH/M⊙)=6.2±0.3, accreting at about 5 times the Eddington rate.”
 
 ### 22日 周一
 * [Powerful Radio-Loud Quasars are Triggered by Galaxy Mergers in the Cosmic Bright Ages](https://arxiv.org/abs/2305.11804) ([pdf](https://arxiv.org/pdf/2305.11804.pdf)): “We find strong evidence for major-merger activity in nearly all radio-loud AGN, in contrast to the much lower merger fraction in the radio-quiet AGN. These results suggest major galaxy mergers are key ingredients to launching powerful radio jets. Given many of our radio-loud quasars are blue, our results present a possible challenge to the "blow-out" paradigm of galaxy evolution models in which blue quasars are the quiescent end result following a period of red quasar feedback initiated by a galaxy merger......However,
