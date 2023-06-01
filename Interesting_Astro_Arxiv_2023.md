@@ -6,6 +6,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
 - [2023年](#2023年)
+  - [6月](#6月) 
+    - [1日 周四](#1日-周四)&emsp;&emsp;
   - [5月](#5月) 
     - [23日 周二](#23日-周二)&emsp;&emsp;    [22日 周一](#22日-周一)&emsp;&emsp;    [16日 周二](#16日-周二)&emsp;&emsp;    [3日 周三](#3日-周三)
   - [4月](#4月) 
@@ -24,10 +26,15 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 
 # 2022年
-## 5月
-### 24日 周三
+## 6月
+### 2日 周五
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
+### 1日 周四
+* [TRINITY III: Quasar Luminosity Functions Decomposed by Halo, Galaxy, and Black Hole Masses and Eddington Ratios from z=0-10](https://arxiv.org/abs/2305.19315) ([pdf](https://arxiv.org/ftp/arxiv/papers/2305/2305.19315.pdf)): “2) From z~4 to z~1, less massive galaxies and SMBHs make up bigger and bigger fractions of QLFs, due to the AGN downsizing effect; 3) At z~0, massive haloes/galaxies/SMBHs are responsible for most bright quasars due to low Eddington ratios among all SMBHs...... QLFs at z~6-7 are dominated by SMBHs accreting at Eddington ratios 0.1 < ηrad < 1, but super-Eddington AGNs dominate QLFs towards z~9-10.”
+
+
+## 5月
 ### 23日 周二
 * [A small and vigorous black hole in the early Universe](https://arxiv.org/abs/2305.12492) ([pdf](https://arxiv.org/pdf/2305.12492.pdf)): “Here we present an extensive analysis of the JWST-NIRSpec spectrum (from the JADES survey) of GN-z11, an exceptionally luminous galaxy at z=10.6, revealing the detection of the high ionization [NeIV]λ2423 transition and semi-forbidden nebular lines tracing gas densities higher than 1010 cm−3, typical of the Broad Line Region of Active Galactic Nuclei (AGN). These spectral features indicate that, in addition to star formation, GN-z11 also hosts an accreting black hole......we derive a black hole mass of log(MBH/M⊙)=6.2±0.3, accreting at about 5 times the Eddington rate.”
 
