@@ -31,7 +31,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 ### 1日 周四
-* [TRINITY III: Quasar Luminosity Functions Decomposed by Halo, Galaxy, and Black Hole Masses and Eddington Ratios from z=0-10](https://arxiv.org/abs/2305.19315) ([pdf](https://arxiv.org/ftp/arxiv/papers/2305/2305.19315.pdf)): “2) From z~4 to z~1, less massive galaxies and SMBHs make up bigger and bigger fractions of QLFs, due to the AGN downsizing effect; 3) At z~0, massive haloes/galaxies/SMBHs are responsible for most bright quasars due to low Eddington ratios among all SMBHs...... QLFs at z~6-7 are dominated by SMBHs accreting at Eddington ratios 0.1 < ηrad < 1, but super-Eddington AGNs dominate QLFs towards z~9-10.”
+* [TRINITY III: Quasar Luminosity Functions Decomposed by Halo, Galaxy, and Black Hole Masses and Eddington Ratios from z=0-10](https://arxiv.org/abs/2305.19315) ([pdf](https://arxiv.org/ftp/arxiv/papers/2305/2305.19315.pdf)): “2) From z ~ 4 to z ~ 1, less massive galaxies and SMBHs make up bigger and bigger fractions of QLFs, due to the AGN downsizing effect; 3) At z ~ 0, massive haloes/galaxies/SMBHs are responsible for most bright quasars due to low Eddington ratios among all SMBHs...... QLFs at z ~ 6-7 are dominated by SMBHs accreting at Eddington ratios 0.1 < ηrad < 1, but super-Eddington AGNs dominate QLFs towards z ~ 9-10.”
 
 
 ## 5月
