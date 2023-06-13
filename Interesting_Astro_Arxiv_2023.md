@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [6月](#6月) 
-    - [1日 周四](#1日-周四)&emsp;&emsp;
+    - [12日 周一](#12日-周一)&emsp;&emsp;    [1日 周四](#1日-周四)
   - [5月](#5月) 
     - [23日 周二](#23日-周二)&emsp;&emsp;    [22日 周一](#22日-周一)&emsp;&emsp;    [16日 周二](#16日-周二)&emsp;&emsp;    [3日 周三](#3日-周三)
   - [4月](#4月) 
@@ -27,8 +27,16 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 6月
-### 2日 周五
+### 14日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 13日 周二
+* [The Early Data Release of the Dark Energy Spectroscopic Instrument](https://arxiv.org/abs/2306.06308) ([pdf](https://arxiv.org/pdf/2306.06308.pdf)): “In total, the public release includes good-quality spectral information from 466,447 objects targeted as part of the Milky Way Survey, 428,758 as part of the Bright Galaxy Survey, 227,318 as part of the Luminous Red Galaxy sample, 437,664 as part of the Emission Line Galaxy sample, and 76,079 as part of the Quasar sample. In addition, the release includes spectral information from 137,148 objects that expand the scope beyond the primary samples as part of a series of secondary programs.”
+* [Validation of the Scientific Program for the Dark Energy Spectroscopic Instrument](https://arxiv.org/abs/2306.06307) ([pdf](https://arxiv.org/pdf/2306.06307.pdf)): “The Survey Validation indicates that DESI will be able to complete the full 14,000 deg2 program with spectroscopically-confirmed targets from the MWS, BGS, LRG, ELG, and quasar programs with total sample sizes of 7.2, 13.8, 7.46, 15.7, and 2.87 million, respectively. These samples will allow exploration of the Milky Way halo, clustering on all scales, and BAO measurements with a statistical precision of 0.28% over the redshift interval z<1.1, 0.39% over the redshift interval 1.1<z<1.9, and 0.46% over the redshift interval 1.9<z<3.5.”
+* [Reconstruction of Cosmic Black Hole Growth and Mass Distribution from Quasar Luminosity Functions at z>4](https://arxiv.org/abs/2306.06172) ([pdf](https://arxiv.org/pdf/2306.06172.pdf)): "We present a theoretical model describing BH growth from initial seeding at z>20 to z∼4,incorporating the duration of accretion episodes, the distribution of Eddington ratios, and the mass dependency of BH accretion rates. By constraining the model parameters with the observed QLFs at 4≤z≤6 across a wide UV luminosity range (−29<M1450<−24), we find that the high-redshift BH population grows rapidly at z≳6, and decelerates the pace in subsequent epochs."
+
+### 12日 周一
+* [Little Red Dots: an abundant population of faint AGN at z∼5 revealed by the EIGER and FRESCO JWST surveys](https://arxiv.org/abs/2306.05448) ([pdf](https://arxiv.org/pdf/2306.05448.pdf)): “We identify 20 Hα lines at z=4.2−5.5 that have broad components with line widths from ∼1200−3700 km s−1......We interpret these broad components as being powered by accretion onto SMBHs with implied masses ∼107−8 M⊙. In the UV luminosity range MUV = -21 to -18, we measure number densities of ≈10−5 cMpc−3. This is an order of magnitude higher than expected from extrapolating quasar UV luminosity functions......We uncover a strong correlation between reddening and the fraction of total galaxy luminosity arising from faint AGN. This implies that early SMBH growth is highly obscured and that faint AGN are only minor contributors to cosmic reionization.”
 
 ### 1日 周四
 * [TRINITY III: Quasar Luminosity Functions Decomposed by Halo, Galaxy, and Black Hole Masses and Eddington Ratios from z=0-10](https://arxiv.org/abs/2305.19315) ([pdf](https://arxiv.org/ftp/arxiv/papers/2305/2305.19315.pdf)): “2) From z ~ 4 to z ~ 1, less massive galaxies and SMBHs make up bigger and bigger fractions of QLFs, due to the AGN downsizing effect; 3) At z ~ 0, massive haloes/galaxies/SMBHs are responsible for most bright quasars due to low Eddington ratios among all SMBHs...... QLFs at z ~ 6-7 are dominated by SMBHs accreting at Eddington ratios 0.1 < ηrad < 1, but super-Eddington AGNs dominate QLFs towards z ~ 9-10.”
