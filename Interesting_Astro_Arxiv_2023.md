@@ -27,8 +27,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 6月
-### 14日 周三
+### 15日 周四
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 14日 周三
+* [UNCOVER: Candidate Red Active Galactic Nuclei at 3<z<7 with JWST and ALMA](https://arxiv.org/abs/2306.07320) ([pdf](https://arxiv.org/pdf/2306.07320.pdf)): “While compact dusty star formation can not be ruled out, the combination of extremely small sizes (⟨re⟩≈50 pc after correction for magnification), red rest-frame optical slopes, and hot dust can by explained by reddened broad-line active galactic nuclei (AGNs)......If the candidates are confirmed as AGNs with upcoming UNCOVER spectroscopy, then we have found an abundant population of reddened luminous AGN that are at least ten times more numerous than UV-luminous AGN at the same intrinsic bolometric luminosity.”
 
 ### 13日 周二
 * [The Early Data Release of the Dark Energy Spectroscopic Instrument](https://arxiv.org/abs/2306.06308) ([pdf](https://arxiv.org/pdf/2306.06308.pdf)): “In total, the public release includes good-quality spectral information from 466,447 objects targeted as part of the Milky Way Survey, 428,758 as part of the Bright Galaxy Survey, 227,318 as part of the Luminous Red Galaxy sample, 437,664 as part of the Emission Line Galaxy sample, and 76,079 as part of the Quasar sample. In addition, the release includes spectral information from 137,148 objects that expand the scope beyond the primary samples as part of a series of secondary programs.”
