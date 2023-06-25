@@ -7,7 +7,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [6月](#6月) 
-    - [12日 周一](#12日-周一)&emsp;&emsp;    [1日 周四](#1日-周四)
+    - [23日 周五](#23日-周五)&emsp;&emsp;
+    - [14日 周三](#14日-周三)&emsp;&emsp;    [13日 周二](#13日-周二)&emsp;&emsp;    [12日 周一](#12日-周一)&emsp;&emsp;    [1日 周四](#1日-周四)
   - [5月](#5月) 
     - [23日 周二](#23日-周二)&emsp;&emsp;    [22日 周一](#22日-周一)&emsp;&emsp;    [16日 周二](#16日-周二)&emsp;&emsp;    [3日 周三](#3日-周三)
   - [4月](#4月) 
@@ -27,8 +28,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2022年
 ## 6月
-### 15日 周四
+### 26日 周一
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 23日 周五
+* [Fantastic Fits with fantasy of Active Galactic Nuclei Spectra -- Exploring the Fe II emission near the Hα line](https://arxiv.org/abs/2306.12782) ([pdf](https://arxiv.org/pdf/2306.12782.pdf)): “AGN spectra are modeled by simultaneously considering the underlying broken power-law continuum, predefined emission line lists, and an Fe II model, which is here extended to cover the wavelength range 3700 - 11000 A......The results indicate that when Fe II emission is present near Hβ, it is also detected redward from Hα, potentially contaminating the broad Hα line wings and thus affecting the measurements of its flux and width. The production of Fe II emission is found to be strongly correlated with Eddington luminosity.”
 
 ### 14日 周三
 * [UNCOVER: Candidate Red Active Galactic Nuclei at 3<z<7 with JWST and ALMA](https://arxiv.org/abs/2306.07320) ([pdf](https://arxiv.org/pdf/2306.07320.pdf)): “While compact dusty star formation can not be ruled out, the combination of extremely small sizes (⟨re⟩≈50 pc after correction for magnification), red rest-frame optical slopes, and hot dust can by explained by reddened broad-line active galactic nuclei (AGNs)......If the candidates are confirmed as AGNs with upcoming UNCOVER spectroscopy, then we have found an abundant population of reddened luminous AGN that are at least ten times more numerous than UV-luminous AGN at the same intrinsic bolometric luminosity.”
