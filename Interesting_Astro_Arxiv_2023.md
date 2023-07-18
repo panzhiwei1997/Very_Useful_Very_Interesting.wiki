@@ -6,6 +6,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
 - [2023年](#2023年)
+  - [7月](#7月) 
+    - [18日 周二](#18日-周二)&emsp;&emsp;
   - [6月](#6月) 
     - [23日 周五](#23日-周五)&emsp;&emsp;
     - [14日 周三](#14日-周三)&emsp;&emsp;    [13日 周二](#13日-周二)&emsp;&emsp;    [12日 周一](#12日-周一)&emsp;&emsp;    [1日 周四](#1日-周四)
@@ -27,10 +29,15 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 
 # 2022年
-## 6月
-### 26日 周一
+## 7月
+### 19日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
+### 18日 周二
+* [Changing-look Active Galactic Nuclei from the Dark Energy Spectroscopic Instrument. I.Sample from the Early Data](https://arxiv.org/abs/2307.08289) ([pdf](https://arxiv.org/pdf/2307.08289.pdf)): “we find 1) a 95:35 ratio of a turn-on to turn-off CL AGN; 2) the highest redshift CL AGN (z=3.56) ever discovered; 3) an upper limit transition timescale ranging from 244 to 5762 days in the rest-frame; 4) the majority of CL AGN follow the bluer-when-brighter trend.”
+* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+## 6月
 ### 23日 周五
 * [Fantastic Fits with fantasy of Active Galactic Nuclei Spectra -- Exploring the Fe II emission near the Hα line](https://arxiv.org/abs/2306.12782) ([pdf](https://arxiv.org/pdf/2306.12782.pdf)): “AGN spectra are modeled by simultaneously considering the underlying broken power-law continuum, predefined emission line lists, and an Fe II model, which is here extended to cover the wavelength range 3700 - 11000 A......The results indicate that when Fe II emission is present near Hβ, it is also detected redward from Hα, potentially contaminating the broad Hα line wings and thus affecting the measurements of its flux and width. The production of Fe II emission is found to be strongly correlated with Eddington luminosity.”
 
