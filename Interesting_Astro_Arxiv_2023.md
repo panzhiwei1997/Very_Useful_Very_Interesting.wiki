@@ -34,7 +34,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 ### 26日 周三
-* [Crossing the Rubicon of Reionization with z~5 QSOs](https://arxiv.org/abs/2307.12421) ([pdf](https://arxiv.org/pdf/2307.12421.pdf)): “A relatively large space density of QSOs (Phi~1.4x10^-8 cMpc^-3) is thus confirmed at z~5 and M1450~-27, consistent with a pure density evolution of the AGN luminosity function from z=4 to z=5, with a mild density evolution rate of 0.25 dex. This indicates that AGN could play a non-negligible role in the cosmic Reionization.”
+* [Crossing the Rubicon of Reionization with z~5 QSOs](https://arxiv.org/abs/2307.12421) ([pdf](https://arxiv.org/pdf/2307.12421.pdf)): “A relatively large space density of QSOs (Phi ~1.4x10^-8 cMpc^-3) is thus confirmed at z ~5 and M1450 ~-27, consistent with a pure density evolution of the AGN luminosity function from z=4 to z=5, with a mild density evolution rate of 0.25 dex. This indicates that AGN could play a non-negligible role in the cosmic Reionization.”
 
 ### 18日 周二
 * [Changing-look Active Galactic Nuclei from the Dark Energy Spectroscopic Instrument. I.Sample from the Early Data](https://arxiv.org/abs/2307.08289) ([pdf](https://arxiv.org/pdf/2307.08289.pdf)): “we find 1) a 95:35 ratio of a turn-on to turn-off CL AGN; 2) the highest redshift CL AGN (z=3.56) ever discovered; 3) an upper limit transition timescale ranging from 244 to 5762 days in the rest-frame; 4) the majority of CL AGN follow the bluer-when-brighter trend.”
