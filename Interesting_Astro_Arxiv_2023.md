@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [7月](#7月) 
-    - [26日 周三](#26日-周三)&emsp;&emsp;    [18日 周二](#18日-周二)&emsp;&emsp;
+    - [28日 周五](#28日-周五)&emsp;&emsp;    [26日 周三](#26日-周三)&emsp;&emsp;    [18日 周二](#18日-周二)&emsp;&emsp;
   - [6月](#6月) 
     - [23日 周五](#23日-周五)&emsp;&emsp;
     - [14日 周三](#14日-周三)&emsp;&emsp;    [13日 周二](#13日-周二)&emsp;&emsp;    [12日 周一](#12日-周一)&emsp;&emsp;    [1日 周四](#1日-周四)
@@ -29,9 +29,13 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 
 # 2023年
-## 7月
-### 27日 周四
+## 8月
+### 1日 周二
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+## 7月
+### 28日 周五
+* [First rest-frame infrared spectrum of a z>7 quasar: JWST/MRS observations of J1120+0641](https://arxiv.org/abs/2307.14414) ([pdf](P[dfLink](https://arxiv.org/pdf/2307.14414.pdf))): “We measure the black hole mass of J1120+0641 based on the Hα Balmer line, MBH=1.52±0.17⋅109M⊙, which is in good agreement with the previous rest-UV MgII black hole mass measurement. The black hole mass based on the Paschen-series lines is also consistent, indicating no significant extinction in the rest-frame UV measurement......Overall, we find that both J1120+0641's hot dust torus and hydrogen BLR properties show no significant peculiarity when compared to luminous quasars down to z=0. The quasar accretion structures must have therefore assembled very quickly, as they appear fully "mature" less than 760 million years after the Big Bang.”
 
 ### 26日 周三
 * [Crossing the Rubicon of Reionization with z~5 QSOs](https://arxiv.org/abs/2307.12421) ([pdf](https://arxiv.org/pdf/2307.12421.pdf)): “A relatively large space density of QSOs (Phi ~1.4x10^-8 cMpc^-3) is thus confirmed at z ~5 and M1450 ~-27, consistent with a pure density evolution of the AGN luminosity function from z=4 to z=5, with a mild density evolution rate of 0.25 dex. This indicates that AGN could play a non-negligible role in the cosmic Reionization.”
