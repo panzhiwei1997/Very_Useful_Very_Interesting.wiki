@@ -6,6 +6,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
 - [2023年](#2023年)
+  - [8月](#8月) 
+    - [4日 周五](#4日-周五)&emsp;&emsp;  
   - [7月](#7月) 
     - [28日 周五](#28日-周五)&emsp;&emsp;    [26日 周三](#26日-周三)&emsp;&emsp;    [18日 周二](#18日-周二)&emsp;&emsp;
   - [6月](#6月) 
@@ -30,8 +32,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2023年
 ## 8月
-### 1日 周二
+### 8日 周一
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 4日 周五
+* [BASS XXXV. The MBH-σ⋆ Relation of 105-Month Swift-BAT Type 1 AGNs](https://arxiv.org/abs/2308.01800) ([pdf](https://arxiv.org/pdf/2308.01800.pdf)): “ Comparing MBH estimates based on broad emission lines and stellar velocity dispersion measurements, we find that the former is systematically lower by ≈
+0.12 dex......We also find an anti-correlation between the offset from the MBH-σ⋆ relation and the Eddington ratio. Our sample of Type 1 AGNs shows a shallower MBH- σ⋆ relation (with a power law exponent of ≈3.5) compared with that of inactive galaxies (with a power-law exponent of ≈4.5), confirming earlier results obtained from smaller samples.”
 
 ## 7月
 ### 28日 周五
