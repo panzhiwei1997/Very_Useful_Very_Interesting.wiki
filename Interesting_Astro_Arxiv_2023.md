@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [8月](#8月) 
-    - [4日 周五](#4日-周五)&emsp;&emsp;  
+    - [7日 周一](#7日-周一)&emsp;&emsp;      [4日 周五](#4日-周五)&emsp;&emsp;  
   - [7月](#7月) 
     - [28日 周五](#28日-周五)&emsp;&emsp;    [26日 周三](#26日-周三)&emsp;&emsp;    [18日 周二](#18日-周二)&emsp;&emsp;
   - [6月](#6月) 
@@ -32,8 +32,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2023年
 ## 8月
-### 8日 周一
+### 8日 周二
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 7日 周一
+* [AutoPhot: Fitting Everything Everywhere All at Once in Astronomical Images](https://arxiv.org/abs/2308.01957) ([pdf (https://arxiv.org/pdf/2308.01957.pdf)): “Everything: AutoPhot can fit models for sky, stars, galaxies, PSFs, and more in a principled Chi^2 forward optimization, recovering Bayesian posterior information and covariance of all parameters. Everywhere: AutoPhot can optimize forward models on CPU or GPU; across images that are large, multi-band, multi-epoch, rotated, dithered, and more. All at once: The models are optimized together, thus handling overlapping objects and including the covariance between parameters (including PSF and galaxy parameters).”
 
 ### 4日 周五
 * [BASS XXXV. The MBH-σ⋆ Relation of 105-Month Swift-BAT Type 1 AGNs](https://arxiv.org/abs/2308.01800) ([pdf](https://arxiv.org/pdf/2308.01800.pdf)): “ Comparing MBH estimates based on broad emission lines and stellar velocity dispersion measurements, we find that the former is systematically lower by ≈
