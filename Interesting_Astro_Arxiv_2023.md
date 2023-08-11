@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [8月](#8月) 
-    - [7日 周一](#7日-周一)&emsp;&emsp;      [4日 周五](#4日-周五)&emsp;&emsp;  
+    - [11日 周五](#11日-周五)&emsp;&emsp;    [7日 周一](#7日-周一)&emsp;&emsp;      [4日 周五](#4日-周五)&emsp;&emsp;  
   - [7月](#7月) 
     - [28日 周五](#28日-周五)&emsp;&emsp;    [26日 周三](#26日-周三)&emsp;&emsp;    [18日 周二](#18日-周二)&emsp;&emsp;
   - [6月](#6月) 
@@ -32,8 +32,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2023年
 ## 8月
-### 8日 周二
+### 14日 周一
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 11日 周五
+* [A supermassive black hole in the early universe growing in the shadows](https://arxiv.org/abs/2308.05735) ([pdf](https://arxiv.org/pdf/2308.05735.pdf)): “The spectroscopy confirms that the three images are of the same object, and that it is a highly reddened (AV∼3) broad emission-line Active Galactic Nucleus (AGN) at a redshift of zspec=7.0451±0.0005. From the width of Hβ (FWHM=2800±250kms) we derive a black hole mass of MBH=3+2−1×107M⊙. We infer a very high ratio of black hole to galaxy mass of at least 3% and possibly as high as 100%, an order of magnitude or more than is seen in local galaxies.”
 
 ### 7日 周一
 * [AutoPhot: Fitting Everything Everywhere All at Once in Astronomical Images](https://arxiv.org/abs/2308.01957) ([pdf (https://arxiv.org/pdf/2308.01957.pdf)): “Everything: AutoPhot can fit models for sky, stars, galaxies, PSFs, and more in a principled Chi^2 forward optimization, recovering Bayesian posterior information and covariance of all parameters. Everywhere: AutoPhot can optimize forward models on CPU or GPU; across images that are large, multi-band, multi-epoch, rotated, dithered, and more. All at once: The models are optimized together, thus handling overlapping objects and including the covariance between parameters (including PSF and galaxy parameters).”
