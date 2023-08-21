@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [8月](#8月) 
-    - [11日 周五](#11日-周五)&emsp;&emsp;    [7日 周一](#7日-周一)&emsp;&emsp;      [4日 周五](#4日-周五)&emsp;&emsp;  
+    - [21日 周一](#21日-周一)&emsp;&emsp;    [11日 周五](#11日-周五)&emsp;&emsp;    [7日 周一](#7日-周一)&emsp;&emsp;      [4日 周五](#4日-周五)&emsp;&emsp;  
   - [7月](#7月) 
     - [28日 周五](#28日-周五)&emsp;&emsp;    [26日 周三](#26日-周三)&emsp;&emsp;    [18日 周二](#18日-周二)&emsp;&emsp;
   - [6月](#6月) 
@@ -32,8 +32,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2023年
 ## 8月
-### 14日 周一
+### 22日 周二
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 21日 周一
+* [Evolutionary Paths of Active Galactic Nuclei and Their Host Galaxies](https://arxiv.org/abs/2308.08603) ([pdf](https://arxiv.org/pdf/2308.08603.pdf)): “ We measure stellar masses (M∗), colors, and structural properties for ∼11,500 z≤0.35 broad-line AGNs, nearly 40 times larger than that in any previous work. We find that early-type and late-type AGNs follow a similar MBH−M∗ relation...... radiative-mode feedback cannot quench the growth of BHs and their host galaxies for AGNs that lie below the relation, while kinetic-mode feedback hardly suppress long-term star formation for AGNs situated above the relation.”
+* [The Structure and Morphology of Galaxies during the Epoch of Reionization Revealed by JWST](https://arxiv.org/abs/2308.09076) ([pdf](https://arxiv.org/pdf/2308.09076.pdf)): "Galaxies follow a relation between rest-frame optical luminosity and effective radius in the redshift range 4<z<9.5, as well as separately over the intervals 4<z<5 and 5≤z<9.5, with a very similar slope but a marginally lower zero point in the higher redshift bin (Re=0.49±0.07 kpc) compared to the lower redshift bin (Re=0.65±0.12 kpc). Within the limitations of the current sample size, we find no significant redshift evolution of n or Re at these early epochs."
 
 ### 11日 周五
 * [A supermassive black hole in the early universe growing in the shadows](https://arxiv.org/abs/2308.05735) ([pdf](https://arxiv.org/pdf/2308.05735.pdf)): “The spectroscopy confirms that the three images are of the same object, and that it is a highly reddened (AV∼3) broad emission-line Active Galactic Nucleus (AGN) at a redshift of zspec=7.0451±0.0005. From the width of Hβ (FWHM=2800±250kms) we derive a black hole mass of MBH=3+2−1×107M⊙. We infer a very high ratio of black hole to galaxy mass of at least 3% and possibly as high as 100%, an order of magnitude or more than is seen in local galaxies.”
