@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [8月](#8月) 
-    - [23日 周三](#23日-周三)&emsp;&emsp;  
+    - [30日 周三](#30日-周三)&emsp;&emsp;    [23日 周三](#23日-周三)&emsp;&emsp;  
     - [21日 周一](#21日-周一)&emsp;&emsp;    [11日 周五](#11日-周五)&emsp;&emsp;    [7日 周一](#7日-周一)&emsp;&emsp;      [4日 周五](#4日-周五)&emsp;&emsp;  
   - [7月](#7月) 
     - [28日 周五](#28日-周五)&emsp;&emsp;    [26日 周三](#26日-周三)&emsp;&emsp;    [18日 周二](#18日-周二)&emsp;&emsp;
@@ -33,8 +33,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2023年
 ## 8月
-### 24日 周四
+### 31日 周四
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 30日 周三
+* [A striking relationship between dust extinction and radio detection in DESI QSOs: evidence for a dusty blow-out phase in red QSOs](https://arxiv.org/abs/2308.14790) ([pdf](https://arxiv.org/pdf/2308.14790.pdf)): “we identify a striking positive relationship between the amount of line-of-sight dust extinction towards a QSO and the radio detection fraction, that is not driven by radio-loud systems, redshift and/or luminosity effects. On the basis of this evidence we suggest that red QSOs may represent a transitional "blow-out" phase in the evolution of QSOs, where winds and outflows evacuate the dust and gas to reveal an unobscured blue QSO.”
 
 ### 23日 周三
 * [UNCOVER: A NIRSpec Identification of a Broad Line AGN at z = 8.50](https://arxiv.org/abs/2308.11610) ([pdf](https://arxiv.org/pdf/2308.11610.pdf)): “ An unprecedented ratio of black hole to host mass of at least ∼30%. This is orders of magnitude higher compared to the local QSOs, but is consistent with recent AGN studies at high redshift with JWST. This finding suggests that a non-negligible fraction of supermassive black holes either started out from massive seeds and/or grew at a super-Eddington rate at high redshift. ”
