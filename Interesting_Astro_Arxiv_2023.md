@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [8月](#8月) 
-    - [30日 周三](#30日-周三)&emsp;&emsp;    [23日 周三](#23日-周三)&emsp;&emsp;  
+    - [31日 周四](#31日-周四)&emsp;&emsp;    [30日 周三](#30日-周三)&emsp;&emsp;    [23日 周三](#23日-周三)&emsp;&emsp;  
     - [21日 周一](#21日-周一)&emsp;&emsp;    [11日 周五](#11日-周五)&emsp;&emsp;    [7日 周一](#7日-周一)&emsp;&emsp;      [4日 周五](#4日-周五)&emsp;&emsp;  
   - [7月](#7月) 
     - [28日 周五](#28日-周五)&emsp;&emsp;    [26日 周三](#26日-周三)&emsp;&emsp;    [18日 周二](#18日-周二)&emsp;&emsp;
@@ -32,9 +32,14 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 
 # 2023年
+## 9月
+### 1日 周五
+* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
 ## 8月
 ### 31日 周四
-* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+* [Metal Enrichment due to Embedded Stars in AGN Discs](rxiv.org/abs/2308.15761) ([pdf](https://arxiv.org/pdf/2308.15761.pdf)): “ We find 1) He/H enhancements in some AGN, exceeding what can be explained by normal chemical evolution and confirm 2) super-solar {\alpha} abundance, though to a lesser degree than previously reported. We also reaffirm 3) a N/O ratio consistent with secondary production; 4) solar or slightly sub-solar Fe abundance; and 5) red-shift independent metallicity, in contrast with galactic chemical evolution. We interpret 6) the larger metallicity in the BLR than NRL in terms of an in situ stellar evolution and pollution in AGN discs (SEPAD) model.”
+* [On the dominant role of wind in the quasar feedback mode in the late stage evolution of massive elliptical galaxies](https://arxiv.org/abs/2308.15970) ([pdf](https://arxiv.org/pdf/2308.15970.pdf)): "Our results indicate that first, although AGN spends most of its time in hot (radio) mode, the cumulative energy output is dominated by the outburst of the cold mode. Second, only the impact area of the cold-mode wind is large enough to heat the gas in the halo, while the hot-mode wind is not. Additionally, the cold-mode wind is capable of sweeping up the material from stellar mass loss. These results indicate the dominant role of cold-mode wind. "
 
 ### 30日 周三
 * [A striking relationship between dust extinction and radio detection in DESI QSOs: evidence for a dusty blow-out phase in red QSOs](https://arxiv.org/abs/2308.14790) ([pdf](https://arxiv.org/pdf/2308.14790.pdf)): “we identify a striking positive relationship between the amount of line-of-sight dust extinction towards a QSO and the radio detection fraction, that is not driven by radio-loud systems, redshift and/or luminosity effects. On the basis of this evidence we suggest that red QSOs may represent a transitional "blow-out" phase in the evolution of QSOs, where winds and outflows evacuate the dust and gas to reveal an unobscured blue QSO.”
