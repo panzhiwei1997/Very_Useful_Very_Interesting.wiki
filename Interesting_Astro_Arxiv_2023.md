@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [9月](#9月) 
-    - [7日 周四](#7日-周四)&emsp;&emsp;
+    - [19日 周二](#19日-周二)&emsp;&emsp;    [7日 周四](#7日-周四)&emsp;&emsp;
   - [8月](#8月) 
     - [31日 周四](#31日-周四)&emsp;&emsp;    [30日 周三](#30日-周三)&emsp;&emsp;    [23日 周三](#23日-周三)&emsp;&emsp;  
     - [21日 周一](#21日-周一)&emsp;&emsp;    [11日 周五](#11日-周五)&emsp;&emsp;    [7日 周一](#7日-周一)&emsp;&emsp;      [4日 周五](#4日-周五)&emsp;&emsp;  
@@ -35,8 +35,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2023年
 ## 9月
-### 8日 周五
+### 20日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 19日 周二
+* [Astronomaly at Scale: Searching for Anomalies Amongst 4 Million Galaxies](https://arxiv.org/abs/2309.08660) ([pdf](https://arxiv.org/pdf/2309.08660.pdf)): “Using Astronomaly, we find 1635 anomalies among the top 2000 sources in the dataset after applying active learning, including 8 strong gravitational lens candidates, 1609 galaxy merger candidates, and 18 previously unidentified sources exhibiting highly unusual morphology. Our results show that by leveraging the human-machine interface, Astronomaly is able to rapidly identify sources of scientific interest even in large datasets.”
 
 ### 7日 周四
 * [The Sloan Digital Sky Survey Reverberation Mapping Project: Investigation of Continuum Lag Dependence on Broad-Line Contamination and Quasar Properties](https://arxiv.org/abs/2309.02499) ([pdf](https://arxiv.org/pdf/2309.02499.pdf)): “Contrary to previous work, we do not detect a significant correlation between measured continuum and BLR lags in our luminous quasar sample, similarly suggesting that our continuum lags are not dominated by diffuse nebular emission. Similar to other studies, we find that quasars with larger-than-expected continuum lags have lower 3000~\AA\ luminosity, and we additionally find longer continuum lags with lower X-ray luminosity and black hole mass. Our lack of evidence for diffuse BLR contribution to the lags indicates that the anti-correlation between continuum lag and luminosity is not likely to be due to the Baldwin effect. Instead, these anti-correlations favor models in which the continuum lag increases in lower-luminosity AGN, including scenarios featuring magnetic coupling between the accretion disk and X-ray corona, and/or ripples or rims in the disk.”
