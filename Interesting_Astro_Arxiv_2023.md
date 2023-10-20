@@ -6,6 +6,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
 - [2023年](#2023年)
+  - [10月](#10月) 
+    - [20日 周五](#20日-周五)&emsp;&emsp; 
   - [9月](#9月) 
     - [19日 周二](#19日-周二)&emsp;&emsp;    [7日 周四](#7日-周四)&emsp;&emsp;
   - [8月](#8月) 
@@ -35,9 +37,18 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2023年
 ## 9月
-### 20日 周三
+### 23日 周一
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
+### 20日 周五
+* [AGN Selection and Demographics: A New Age with JWST/MIRI](https://arxiv.org/abs/2310.12330) ([pdf](https://arxiv.org/pdf/2310.12330.pdf)): “Based on comprehensive SED analysis of 3273 MIRI-detected sources, we identify 217 AGN candidates over a survey area of ∼
+34 arcmin2, including a primary sample of 111 AGNs in normal massive galaxies (M∗>109.5 M⊙) at z∼0--4, an extended sample of 86 AGN {\it candidates} in low-mass galaxies (M∗<109.5 M⊙) and a high-z sample of 20 AGN {\it candidates} at z∼4--8.4......We find the obscured AGN fraction increases from LAGN,bol∼1010 L⊙ to 1011 L⊙ and then drops towards higher luminosity. Additionally, the obscured AGN fraction gradually increases from z∼0 to z∼4 with most high-z AGNs obscured.”
+* [Subaru High-z Exploration of Low-luminosity Quasars (SHELLQs). XVII. Black Hole Mass Distribution at z∼6 Estimated via Spectral Comparison with Low-z Quasars](https://arxiv.org/abs/2310.12222) ([pdf](https://arxiv.org/pdf/2310.12222.pdf)): "The discovery spectra of these quasars are limited to the rest-frame wavelengths of ∼ 1200 – 1400 Å, which contains no emission lines that can be used as BH mass estimators. In order to overcome this problem, we made use of low-z counterpart spectra from the Sloan Digital Sky Survey, which are spectrally matched to the high-z spectra in overlapping wavelengths. We then combined the C iv emission line widths of the counterparts with the continuum
+luminosity from the SHELLQs data to estimate BH masses. The resulting BH mass distribution has a range of ∼ 107−10M⊙, with most of the quasars having BH masses ∼ 108M⊙ with sub-Eddington accretion."
+* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+
+## 9月
 ### 19日 周二
 * [Astronomaly at Scale: Searching for Anomalies Amongst 4 Million Galaxies](https://arxiv.org/abs/2309.08660) ([pdf](https://arxiv.org/pdf/2309.08660.pdf)): “Using Astronomaly, we find 1635 anomalies among the top 2000 sources in the dataset after applying active learning, including 8 strong gravitational lens candidates, 1609 galaxy merger candidates, and 18 previously unidentified sources exhibiting highly unusual morphology. Our results show that by leveraging the human-machine interface, Astronomaly is able to rapidly identify sources of scientific interest even in large datasets.”
 
