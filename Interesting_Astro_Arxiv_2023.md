@@ -6,6 +6,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
 - [2023年](#2023年)
+  - [11月](#11月) 
+    - [10日 周五](#10日-周五)&emsp;&emsp; 
   - [10月](#10月) 
     - [20日 周五](#20日-周五)&emsp;&emsp; 
   - [9月](#9月) 
@@ -36,10 +38,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 
 # 2023年
-## 9月
-### 23日 周一
-* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+## 11月
+### 10日 周五
+* [XQz5: A New Ultraluminous z∼5 Quasar Legacy Sample](https://arxiv.org/abs/2311.05098) ([pdf](https://arxiv.org/pdf/2311.05098.pdf)): “we describe XQz5, a sample of 83 ultraluminous quasars in the redshift range 4.5<z<5.3 with optical and near-infrared spectroscopic observations, with unprecendented completeness at the bright end of the quasar luminosity function.”
+* [An evolutionary continuum from nucleated dwarf galaxies to star clusters](https://arxiv.org/abs/2311.05448) ([pdf](https://arxiv.org/pdf/2311.05448.pdf)): “Here we show that 106 galaxies in the Virgo cluster have morphologies that are intermediate between normal, nucleated dwarf galaxies and single-component UCDs, revealing a continuum that fully maps this morphological transition, and fills the “size gap” between star clusters and galaxies. These UCDs represent substantial visible fossil remnants of ancient dwarf galaxies in galaxy clusters, and more low-mass remnants probably remain to be found.”
 
+## 10月
 ### 20日 周五
 * [AGN Selection and Demographics: A New Age with JWST/MIRI](https://arxiv.org/abs/2310.12330) ([pdf](https://arxiv.org/pdf/2310.12330.pdf)): “Based on comprehensive SED analysis of 3273 MIRI-detected sources, we identify 217 AGN candidates over a survey area of ∼
 34 arcmin2, including a primary sample of 111 AGNs in normal massive galaxies (M∗>109.5 M⊙) at z∼0--4, an extended sample of 86 AGN {\it candidates} in low-mass galaxies (M∗<109.5 M⊙) and a high-z sample of 20 AGN {\it candidates} at z∼4--8.4......We find the obscured AGN fraction increases from LAGN,bol∼1010 L⊙ to 1011 L⊙ and then drops towards higher luminosity. Additionally, the obscured AGN fraction gradually increases from z∼0 to z∼4 with most high-z AGNs obscured.”
