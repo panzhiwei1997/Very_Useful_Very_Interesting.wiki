@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [11月](#11月) 
-    - [10日 周五](#10日-周五)&emsp;&emsp; 
+    - [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)&emsp;&emsp; 
   - [10月](#10月) 
     - [20日 周五](#20日-周五)&emsp;&emsp; 
   - [9月](#9月) 
@@ -39,6 +39,11 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2023年
 ## 11月
+### 14日 周二
+* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+### 13日 周一
+* [Little Red Dots or Brown Dwarfs? NIRSpec Discovery of Three Distant Brown Dwarfs Masquerading as NIRCam-Selected Highly-Reddened AGNs](https://arxiv.org/abs/2308.10900) ([pdf](https://arxiv.org/pdf/2308.10900.pdf)): “we derive a brown dwarf contamination fraction of 25% in this NIRCam-selection of little red dots. We find that in the near-infrared filters, brown dwarfs appear much bluer than the highly-reddened AGN, providing an avenue for distinguishing the two and compiling cleaner samples of photometrically selected highly-reddened AGN.”
+
 ### 10日 周五
 * [XQz5: A New Ultraluminous z∼5 Quasar Legacy Sample](https://arxiv.org/abs/2311.05098) ([pdf](https://arxiv.org/pdf/2311.05098.pdf)): “we describe XQz5, a sample of 83 ultraluminous quasars in the redshift range 4.5<z<5.3 with optical and near-infrared spectroscopic observations, with unprecendented completeness at the bright end of the quasar luminosity function.”
 * [An evolutionary continuum from nucleated dwarf galaxies to star clusters](https://arxiv.org/abs/2311.05448) ([pdf](https://arxiv.org/pdf/2311.05448.pdf)): “Here we show that 106 galaxies in the Virgo cluster have morphologies that are intermediate between normal, nucleated dwarf galaxies and single-component UCDs, revealing a continuum that fully maps this morphological transition, and fills the “size gap” between star clusters and galaxies. These UCDs represent substantial visible fossil remnants of ancient dwarf galaxies in galaxy clusters, and more low-mass remnants probably remain to be found.”
