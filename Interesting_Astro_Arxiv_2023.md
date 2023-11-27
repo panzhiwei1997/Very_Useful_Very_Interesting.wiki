@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [11月](#11月) 
-    - [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)&emsp;&emsp; 
+    - [27日 周一](#27日-周一)&emsp;&emsp;    [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)&emsp;&emsp; 
   - [10月](#10月) 
     - [20日 周五](#20日-周五)&emsp;&emsp; 
   - [9月](#9月) 
@@ -39,8 +39,12 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2023年
 ## 11月
-### 14日 周二
+### 28日 周二
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 27日 周一
+* [Narrow-line Seyfert 1 galaxies in Sloan Digital Sky Survey: a new optical spectroscopic catalogue](https://arxiv.org/abs/2311.13818) ([pdf](https://arxiv.org/pdf/2311.13818.pdf)): “The catalogue contains 22656 NLSy1 galaxies which is more than twice the size of the previously identified NLSy1s based on SDSS-DR12. As a corollary, we also release a new catalogue of 52273 broad-line Seyfert 1 (BLSy1) galaxies. The estimated optical spectral parameters and derived quantities confirm the previously known finding of NLSy1 galaxies being AGN powered by highly accreting, low-mass black holes.”
+
 ### 13日 周一
 * [Little Red Dots or Brown Dwarfs? NIRSpec Discovery of Three Distant Brown Dwarfs Masquerading as NIRCam-Selected Highly-Reddened AGNs](https://arxiv.org/abs/2308.10900) ([pdf](https://arxiv.org/pdf/2308.10900.pdf)): “we derive a brown dwarf contamination fraction of 25% in this NIRCam-selection of little red dots. We find that in the near-infrared filters, brown dwarfs appear much bluer than the highly-reddened AGN, providing an avenue for distinguishing the two and compiling cleaner samples of photometrically selected highly-reddened AGN.”
 
