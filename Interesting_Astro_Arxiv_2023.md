@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [11月](#11月) 
-    - [27日 周一](#27日-周一)&emsp;&emsp;    [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)&emsp;&emsp; 
+    - [28日 周二](#28日-周二)&emsp;&emsp;    [27日 周一](#27日-周一)&emsp;&emsp;    [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)
   - [10月](#10月) 
     - [20日 周五](#20日-周五)&emsp;&emsp; 
   - [9月](#9月) 
@@ -39,8 +39,15 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2023年
 ## 11月
-### 28日 周二
+### 29日 周三
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+
+### 28日 周二
+* [The Seoul National University AGN Monitoring Project III: Hβ
+ lag measurements of 32 luminous AGNs and the high-luminosity end of the size--luminosity relation](https://arxiv.org/abs/2311.15518) ([pdf](https://arxiv.org/pdf/2311.15518.pdf)): “Our study significantly increases the current sample of reverberation-mapped AGNs, particularly at the moderate to high luminosity end. Combining our results with literature measurements, we derive a Hβ
+ broad line region size--luminosity relation with a shallower slope than reported in the literature. For a given luminosity, most of our measured lags are shorter than the expectation.”
+* [Candidate Galaxies at z ~ 11.3--21.8 and beyond: results from JWST's public data taken in its first year](https://arxiv.org/abs/2311.15121) ([pdf](https://arxiv.org/pdf/2311.15121.pdf)): "The candidates are selected as F150W, F200W and F277W dropouts, which correspond to z ~ 12.7 (11.3 < z < 15.4), 17.3 (15.4 < z < 21.8) and 24.7 (21.8 < z < 28.3), respectively. Our sample consists of 123 F150W dropouts, 52 F200W dropouts and 32 F277W dropouts, which is the largest candidate galaxy sample probing the highest redshift range to date."
+* [Active galaxy nuclei: current state of the problem](https://arxiv.org/abs/2311.14830) ([pdf](https://arxiv.org/pdf/2311.14830.pdf)): Review.
 
 ### 27日 周一
 * [Narrow-line Seyfert 1 galaxies in Sloan Digital Sky Survey: a new optical spectroscopic catalogue](https://arxiv.org/abs/2311.13818) ([pdf](https://arxiv.org/pdf/2311.13818.pdf)): “The catalogue contains 22656 NLSy1 galaxies which is more than twice the size of the previously identified NLSy1s based on SDSS-DR12. As a corollary, we also release a new catalogue of 52273 broad-line Seyfert 1 (BLSy1) galaxies. The estimated optical spectral parameters and derived quantities confirm the previously known finding of NLSy1 galaxies being AGN powered by highly accreting, low-mass black holes.”
