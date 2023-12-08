@@ -6,6 +6,8 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
 - [2023年](#2023年)
+  - [12月](#12月) 
+    - [8日 周五](#8日-周五)&emsp;&emsp; 
   - [11月](#11月) 
     - [28日 周二](#28日-周二)&emsp;&emsp;    [27日 周一](#27日-周一)&emsp;&emsp;    [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)
   - [10月](#10月) 
@@ -38,10 +40,14 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 
 # 2023年
-## 11月
-### 29日 周三
+## 12月
+### 11日 周一
 * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
+### 8日 周五
+* [Astronomy as a Field: A Guide for Aspiring Astrophysicists](https://arxiv.org/abs/2312.04041) ([pdf](https://arxiv.org/pdf/2312.04041.pdf)): "the material covered in this guide is useful for anyone interested in pursuing astrophysics professionally."
+
+## 11月
 ### 28日 周二
 * [The Seoul National University AGN Monitoring Project III: Hβ
  lag measurements of 32 luminous AGNs and the high-luminosity end of the size--luminosity relation](https://arxiv.org/abs/2311.15518) ([pdf](https://arxiv.org/pdf/2311.15518.pdf)): “Our study significantly increases the current sample of reverberation-mapped AGNs, particularly at the moderate to high luminosity end. Combining our results with literature measurements, we derive a Hβ
