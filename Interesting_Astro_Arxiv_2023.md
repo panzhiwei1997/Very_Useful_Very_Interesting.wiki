@@ -7,7 +7,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 # 目录
 - [2023年](#2023年)
   - [12月](#12月) 
-    - [8日 周五](#8日-周五)&emsp;&emsp; 
+    - [22日 周五](#22日-周五)&emsp;&emsp;    [8日 周五](#8日-周五)&emsp;&emsp; 
   - [11月](#11月) 
     - [28日 周二](#28日-周二)&emsp;&emsp;    [27日 周一](#27日-周一)&emsp;&emsp;    [13日 周一](#13日-周一)&emsp;&emsp;    [10日 周五](#10日-周五)
   - [10月](#10月) 
@@ -41,8 +41,10 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 2023年
 ## 12月
-### 11日 周一
-* [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
+### 22日 周五
+* [The spectral energy distributions and the bolometric luminosities of local AGN: study of the complete 12 micron AGN sample](https://arxiv.org/abs/2312.13661) ([pdf](https://arxiv.org/pdf/2312.13661.pdf)): “We find that a combination of continuum plus line emission accurately predicts the bolometric luminosity up to quasar luminosities (1046 erg s−1). This is the case of the 12µm continuum plus the [OIV]26µm or the [NeV]14.3µm mid-IR lines, and the 2.2µm continuum plus the [OIII]5007A optical line. This result reflects the fact that the IR continuum includes a large fraction of (and is proportional to) the bolometric luminosity of the AGN, through both the nuclear continuum emission from hot dust/torus and the gas emission from the narrow-line region.”
+* [Comparing indirect methods for black hole masses in AGN: the good, the bad, and the ugly](https://arxiv.org/abs/2312.14098) ([pdf](https://arxiv.org/pdf/2312.14098.pdf)): "BH values obtained with the 𝑀–𝜎★ correlation proposed by Kormendy & Ho (2013)appear to be systematically overestimated when compared to dynamical measurements (and hence to X-ray based ones). Scaling down these estimates by a factor of 10 substantially improves the agreement with the corresponding dynamical values (and X-ray based estimates) and represents the fastest way to obtain reasonable 𝑀BH for hundreds of AGN."
+
 
 ### 8日 周五
 * [Astronomy as a Field: A Guide for Aspiring Astrophysicists](https://arxiv.org/abs/2312.04041) ([pdf](https://arxiv.org/pdf/2312.04041.pdf)): "the material covered in this guide is useful for anyone interested in pursuing astrophysics professionally."
