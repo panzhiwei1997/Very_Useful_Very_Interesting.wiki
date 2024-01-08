@@ -6,11 +6,14 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
 - [1月](#1月) 
-  - [5日 周五](#5日-周五)&emsp;&emsp;
+  - [8日 周一](#8日-周一)&emsp;&emsp;   [5日 周五](#5日-周五)
 
 
 
 ## 1月
+### 8日 周一
+* [Measuring the Virial Factor in SDSS DR7 AGNs with Redshifted Hβ and Hα Broad Emission Lines](https://arxiv.org/abs/2401.02612) ([pdf](https://arxiv.org/pdf/2401.02612.pdf)): “The usually used values of f should be corrected for high-accreting AGNs, especially high redshift quasars. The f correction increases their masses by one--two orders of magnitude, which will make it more challenging to explain the formation and growth of supermassive black holes at high redshifts.”
+
 ### 5日 周五
 * [Exploring Changing-look Active Galactic Nuclei with the Sloan Digital Sky Survey V: First Year Results](https://arxiv.org/abs/2401.01933) ([pdf](https://arxiv.org/pdf/2401.02266.pdf)): “we have identified 116 CL-AGNs where (at least) one broad emission line has essentially (dis-)appeared......with 107 newly identified cases, is among the largest reported to date......This preference for low fEdd strengthens previous findings of higher CL-AGN incidence at lower Eddington ratios, found in much smaller samples of spectroscopically confirmed CL-AGNs. Finally, we show that the broad MgII emission line in our CL-AGN sample tends to vary significantly less than the broad Hβ emission line.”
 * [A population of Optically Quiescent Quasars from WISE and SDSS](https://arxiv.org/abs/2401.01937) ([pdf](https://arxiv.org/pdf/2401.01937.pdf)): “Using an SDSS-WISE cross-match, we target infrared luminous AGN (W1−W2 > 0.8, and monochromatic rest-frame luminosity above λLλ(12μm) ≈ 3 × 1044 erg s−1), but with passive galaxy-like optical spectra (Optically Quiescent Quasars; OQQs)...... We consider observed properties in comparison with other galaxy types, and examine them for consistency with theories on their intrinsic nature: chiefly (a) a high covering factor for surrounding obscuring matter, preventing the detection of high-ionisation emission lines, `cocooned AGN'; or (b) ionised gas being absent on the kpc scales of the Narrow Line Region (NLR), perhaps due to a `switching on' or `young' AGN.”
