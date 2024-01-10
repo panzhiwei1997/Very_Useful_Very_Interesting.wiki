@@ -6,11 +6,14 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
 - [1月](#1月) 
-  - [8日 周一](#8日-周一)&emsp;&emsp;   [5日 周五](#5日-周五)
+  - [10日 周三](#10日-周三)&emsp;&emsp;   [8日 周一](#8日-周一)&emsp;&emsp;   [5日 周五](#5日-周五)
 
 
 
 ## 1月
+### 10日 周三
+* [CSST Large-scale Structure Analysis Pipeline: II. the CSST Emulator for Slitless Spectroscopy (CESS)](https://arxiv.org/abs/2401.04171) ([pdf](https://arxiv.org/pdf/2401.04171.pdf)): “we develop a software tool, namely the CSST Emulator for Slitless Spectroscopy (\texttt{CESS}), to quickly generate simulated 1-D slitless spectra with limited computing resources....... Applying \texttt{CESS} to the high-resolution model spectra of a sample of ∼140 million galaxies with mz<21\,mag selected from the DESI LS DR9 catalogue, we obtain the simulated CSST slitless spectra......out to z∼1. Our results show that the CSST spectroscopy is able to provide secure redshifts for about one-quarter of the sample galaxies.”
+
 ### 8日 周一
 * [Measuring the Virial Factor in SDSS DR7 AGNs with Redshifted Hβ and Hα Broad Emission Lines](https://arxiv.org/abs/2401.02612) ([pdf](https://arxiv.org/pdf/2401.02612.pdf)): “The usually used values of f should be corrected for high-accreting AGNs, especially high redshift quasars. The f correction increases their masses by one--two orders of magnitude, which will make it more challenging to explain the formation and growth of supermassive black holes at high redshifts.”
 
