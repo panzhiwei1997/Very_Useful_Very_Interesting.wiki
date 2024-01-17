@@ -11,6 +11,9 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 
 ## 1月
+### 17日 周三
+* [The size-luminosity relation of local active galactic nuclei from interferometric observations of the broad-line region](https://arxiv.org/abs/2401.07676) ([pdf](https://arxiv.org/pdf/2401.07676.pdf)): "This work reports new NIR VLTI/GRAVITY interferometric spectra for four type 1 AGNs (Mrk 509, PDS 456, Mrk 1239, and IC 4329A) with resolved broad-line emission. Dynamical modelling of interferometric data constrains the BLR radius and central BH mass measurements......We find our R-L relation to be largely consistent with that derived from RM measurements except at high luminosity, where BLR radii seem to be smaller than predicted."
+
 ### 10日 周三
 * [CSST Large-scale Structure Analysis Pipeline: II. the CSST Emulator for Slitless Spectroscopy (CESS)](https://arxiv.org/abs/2401.04171) ([pdf](https://arxiv.org/pdf/2401.04171.pdf)): “we develop a software tool, namely the CSST Emulator for Slitless Spectroscopy (\texttt{CESS}), to quickly generate simulated 1-D slitless spectra with limited computing resources....... Applying \texttt{CESS} to the high-resolution model spectra of a sample of ∼140 million galaxies with mz<21\,mag selected from the DESI LS DR9 catalogue, we obtain the simulated CSST slitless spectra......out to z∼1. Our results show that the CSST spectroscopy is able to provide secure redshifts for about one-quarter of the sample galaxies.”
 
