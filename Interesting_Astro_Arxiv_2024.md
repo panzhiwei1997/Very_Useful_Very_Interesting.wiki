@@ -11,6 +11,9 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 
 ## 1月
+### 18日 周四
+* [What is the nature of Little Red Dots and what is not, MIRI SMILES edition](https://arxiv.org/abs/2401.08782) ([pdf](https://arxiv.org/pdf/2401.08782.pdf)): “The NIRCam−MIRI colors, for ≥10 μm, are bluer than direct pure emission from AGN tori; the spectral slope flattens in the rest-frame near-infrared, consistent with a 1.6 μm stellar bump. Both observations imply that stellar emission makes the dominant contribution at these wavelengths......We conclude that LRDs are extremely intense and compact starburst galaxies with mass-weighted ages 5-10 Myr, very efficient in producing dust, their global energy output dominated by the direct and dust-recycled emission from OB stars, with some contribution from obscured AGN in the mid-infrared.”
+
 ### 17日 周三
 * [The size-luminosity relation of local active galactic nuclei from interferometric observations of the broad-line region](https://arxiv.org/abs/2401.07676) ([pdf](https://arxiv.org/pdf/2401.07676.pdf)): "This work reports new NIR VLTI/GRAVITY interferometric spectra for four type 1 AGNs (Mrk 509, PDS 456, Mrk 1239, and IC 4329A) with resolved broad-line emission. Dynamical modelling of interferometric data constrains the BLR radius and central BH mass measurements......We find our R-L relation to be largely consistent with that derived from RM measurements except at high luminosity, where BLR radii seem to be smaller than predicted."
 
