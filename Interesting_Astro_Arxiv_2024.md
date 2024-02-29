@@ -5,11 +5,15 @@
 format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
+- [2月](#2月) 
+  - [29日 周四](#29日-周四)&emsp;&emsp;
 - [1月](#1月) 
   - [18日 周四](#18日-周四)&emsp;&emsp;
   - [17日 周三](#17日-周三)&emsp;&emsp;   [10日 周三](#10日-周三)&emsp;&emsp;   [8日 周一](#8日-周一)&emsp;&emsp;   [5日 周五](#5日-周五)
 
-
+## 2月
+### 29日 周四
+* [Identifying changing-look AGNs using variability characteristics](https://arxiv.org/abs/2402.18131) ([pdf](https://arxiv.org/pdf/2402.18131.pdf)): “We demonstrate that Type 1 vs. 2 AGN can be neatly separated on the basis of the variability metric σQSO, which quantifies the resemblance of a light curve to a damp random walk model......Our results suggest that the occurrence rate of CL AGNs is ∼0.3% over timescales of 5 to 20 years, and confirm that the CL transition typically occurs at the Eddington ratio of ≤0.01.”
 
 ## 1月
 ### 18日 周四
