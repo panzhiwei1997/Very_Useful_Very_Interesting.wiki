@@ -5,6 +5,8 @@
 format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
+- [3月](#3月) 
+  - [18日 周一](#18日-周一)&emsp;&emsp;   [5日 周二](#5日-周二)&emsp;&emsp;
 - [2月](#2月) 
   - [29日 周四](#29日-周四)&emsp;&emsp;
 - [1月](#1月) 
@@ -12,6 +14,10 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
   - [17日 周三](#17日-周三)&emsp;&emsp;   [10日 周三](#10日-周三)&emsp;&emsp;   [8日 周一](#8日-周一)&emsp;&emsp;   [5日 周五](#5日-周五)
 
 ## 3月
+### 18日 周一
+* [JWST NIRSpec Spectroscopy of the Remarkable Bright Galaxy GHZ2/GLASS-z12 at Redshift 12.34](https://arxiv.org/abs/2403.10238) ([pdf](https://arxiv.org/pdf/2403.10238.pdf)): “We spectroscopically confirm the MUV=−20.5 mag galaxy GHZ2/GLASS-z12 to be at redshift z=12.34......favors a scenario in which the high ionizing output is due to very low metallicity, massive stars forming in a dense environment.
+.”
+
 ### 5日 周二
 * [RUBIES: JWST/NIRSpec Confirmation of an Infrared-luminous, Broad-line Little Red Dot with an Ionized Outflow
 ](https://arxiv.org/abs/2403.02304) ([pdf](https://arxiv.org/pdf/2403.02304.pdf)): “Our fiducial model reveals a M∗∼109M⊙ galaxy alongside a dust-reddened AGN driving the optical emission. Explaining the rest-frame optical color as a reddened AGN requires Av≳4, suggesting that a great majority of the accretion disk energy is re-radiated as dust emission. Yet despite clear AGN signatures, we find a surprising lack of hot torus emission, which implies that either the dust emission in this object must be cold, or the red continuum must instead be driven by a massive, evolved stellar population of the host galaxy -- seemingly inconsistent with the high EW broad lines (Hα EW ∼800Å). The widths and luminosities of Paβ, Paδ, Paγ, and Hα imply a modest black hole mass of MBH∼108M⊙.”
