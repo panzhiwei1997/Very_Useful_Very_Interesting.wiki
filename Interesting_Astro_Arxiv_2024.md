@@ -6,7 +6,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
 - [3月](#3月) 
-  - [18日 周一](#18日-周一)&emsp;&emsp;   [5日 周二](#5日-周二)&emsp;&emsp;
+  - [25日 周一](#25日-周一)&emsp;&emsp;   [18日 周一](#18日-周一)&emsp;&emsp;   [5日 周二](#5日-周二)&emsp;&emsp;
 - [2月](#2月) 
   - [29日 周四](#29日-周四)&emsp;&emsp;
 - [1月](#1月) 
@@ -14,6 +14,9 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
   - [17日 周三](#17日-周三)&emsp;&emsp;   [10日 周三](#10日-周三)&emsp;&emsp;   [8日 周一](#8日-周一)&emsp;&emsp;   [5日 周五](#5日-周五)
 
 ## 3月
+### 25日 周一
+* [ A candidate supermassive black hole in a gravitationally-lensed galaxy at z≈10](https://arxiv.org/abs/2403.14745) ([pdf](https://arxiv.org/pdf/2403.14745.pdf)): “we detect a candidate X-ray AGN, which is spatially coincident with the high-redshift galaxy, GHZ 9. The BH candidate is inferred to have a bolometric luminosity of (1.0+0.5−0.4)×1046 erg s−1, which corresponds to a BH mass of (8.0+3.7−3.2)×107 M⊙ assuming Eddington-limited accretion. This extreme mass at such an early cosmic epoch suggests the heavy seed origin for this BH candidate.”
+
 ### 18日 周一
 * [JWST NIRSpec Spectroscopy of the Remarkable Bright Galaxy GHZ2/GLASS-z12 at Redshift 12.34](https://arxiv.org/abs/2403.10238) ([pdf](https://arxiv.org/pdf/2403.10238.pdf)): “We spectroscopically confirm the MUV=−20.5 mag galaxy GHZ2/GLASS-z12 to be at redshift z=12.34......favors a scenario in which the high ionizing output is due to very low metallicity, massive stars forming in a dense environment.
 .”
