@@ -5,6 +5,8 @@
 format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
+- [4月](#4月) 
+  - [5日 周五](#5日-周五)&emsp;&emsp;
 - [3月](#3月) 
   - [25日 周一](#25日-周一)&emsp;&emsp;   [18日 周一](#18日-周一)&emsp;&emsp;   [5日 周二](#5日-周二)&emsp;&emsp;
 - [2月](#2月) 
@@ -12,6 +14,10 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 - [1月](#1月) 
   - [18日 周四](#18日-周四)&emsp;&emsp;
   - [17日 周三](#17日-周三)&emsp;&emsp;   [10日 周三](#10日-周三)&emsp;&emsp;   [8日 周一](#8日-周一)&emsp;&emsp;   [5日 周五](#5日-周五)
+
+## 4月
+### 5日 周五
+* [The Rise of Faint, Red AGN at z>4: A Sample of Little Red Dots in the JWST Extragalactic Legacy Fields](https://arxiv.org/abs/2404.03576) ([pdf](https://arxiv.org/pdf/2404.03576.pdf)): “We present a sample of 341 "little red dots" (LRDs) spanning the redshift range z∼2−11 using data from the CEERS, PRIMER, JADES, UNCOVER and NGDEEP surveys. These sources are likely heavily-reddened AGN that trace a previously-hidden phase of dust-obscured black hole growth in the early Universe......we have identified the first X-ray detected LRDs at z=3.1 and z=4.66......Our analysis reveals that reddened AGN emission dominates their rest-optical light, while the rest-UV originates from their host galaxies. We also present NIRSpec follow-up spectroscopy of 17 LRDs that show broad emission lines consistent with AGN activity. The confirmed AGN fraction of our sample is 71% for sources with F444W<26.5.”
 
 ## 3月
 ### 25日 周一
