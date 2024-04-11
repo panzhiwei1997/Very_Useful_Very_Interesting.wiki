@@ -6,7 +6,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
 - [4月](#4月) 
-  - [5日 周五](#5日-周五)&emsp;&emsp;
+  - [11日 周四](#11日-周四)&emsp;&emsp;   [5日 周五](#5日-周五)&emsp;&emsp;
 - [3月](#3月) 
   - [25日 周一](#25日-周一)&emsp;&emsp;   [18日 周一](#18日-周一)&emsp;&emsp;   [5日 周二](#5日-周二)&emsp;&emsp;
 - [2月](#2月) 
@@ -16,6 +16,9 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
   - [17日 周三](#17日-周三)&emsp;&emsp;   [10日 周三](#10日-周三)&emsp;&emsp;   [8日 周一](#8日-周一)&emsp;&emsp;   [5日 周五](#5日-周五)
 
 ## 4月
+### 11日 周四
+* [JADES Data Release 3 -- NIRSpec/MSA spectroscopy for 4,000 galaxies in the GOODS fields](https://arxiv.org/abs/2404.06531) ([pdf](https://arxiv.org/pdf/2404.06531.pdf)): “Spectroscopy consists of medium-depth and deep NIRSpec/MSA spectra of 4,000 targets, covering the spectral range 0.6-5.3 μm and observed with both the low-dispersion prism (R=30-300) and all three medium-resolution gratings (R=500-1,500)......We measured 2,375 redshifts (2,053 from multiple emission lines); our targets span the range from z=0.5 up to z=13, including 404 at z>5.”
+
 ### 5日 周五
 * [The Rise of Faint, Red AGN at z>4: A Sample of Little Red Dots in the JWST Extragalactic Legacy Fields](https://arxiv.org/abs/2404.03576) ([pdf](https://arxiv.org/pdf/2404.03576.pdf)): “We present a sample of 341 "little red dots" (LRDs) spanning the redshift range z∼2−11 using data from the CEERS, PRIMER, JADES, UNCOVER and NGDEEP surveys. These sources are likely heavily-reddened AGN that trace a previously-hidden phase of dust-obscured black hole growth in the early Universe......we have identified the first X-ray detected LRDs at z=3.1 and z=4.66......Our analysis reveals that reddened AGN emission dominates their rest-optical light, while the rest-UV originates from their host galaxies. We also present NIRSpec follow-up spectroscopy of 17 LRDs that show broad emission lines consistent with AGN activity. The confirmed AGN fraction of our sample is 71% for sources with F444W<26.5.”
 * [Constraints on the spacetime variation of the fine-structure constant using DESI emission-line galaxies](https://arxiv.org/abs/2404.03123) ([pdf](https://arxiv.org/pdf/2404.03123.pdf)): "In this pilot work, we utilize ∼110,000 galaxies with strong and narrow O III λλ4959,5007 emission lines to measure the relative variation Δα/α in space and time......We find an apparent α variation with redshift at a level of Δα/α=(2∼3)×10−5. This is highly likely to be caused by systematics associated with wavelength calibration......We further probe the spatial variation of α in small redshift ranges, and do not find obvious, large-scale structures in the spatial distribution of Δα/α."
