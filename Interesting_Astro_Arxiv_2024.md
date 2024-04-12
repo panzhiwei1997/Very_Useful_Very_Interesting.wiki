@@ -6,7 +6,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
 - [4月](#4月) 
-  - [11日 周四](#11日-周四)&emsp;&emsp;   [5日 周五](#5日-周五)&emsp;&emsp;
+  - [12日 周五](#12日-周五)&emsp;&emsp;   [11日 周四](#11日-周四)&emsp;&emsp;   [5日 周五](#5日-周五)&emsp;&emsp;
 - [3月](#3月) 
   - [25日 周一](#25日-周一)&emsp;&emsp;   [18日 周一](#18日-周一)&emsp;&emsp;   [5日 周二](#5日-周二)&emsp;&emsp;
 - [2月](#2月) 
@@ -16,6 +16,9 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
   - [17日 周三](#17日-周三)&emsp;&emsp;   [10日 周三](#10日-周三)&emsp;&emsp;   [8日 周一](#8日-周一)&emsp;&emsp;   [5日 周五](#5日-周五)
 
 ## 4月
+### 12日 周五
+* [Stellar black holes can "stretch'' supermassive black hole accretion disks](https://arxiv.org/abs/2404.07407) ([pdf](https://arxiv.org/pdf/2404.07407.pdf)): “Embedded accreting sBHs change the effective temperature distribution of the AGN accretion disk by heating gas in the outer regions......can help explain the observed shallow spectral shape at wavelengths >5000 \AA for the Sloan Digital Sky Survey quasar composite spectrum. Second, the half-light radius of a given relatively long wavelength is significantly larger than for an AGN disk without sBHs, which can be tested by microlensing observations.”
+
 ### 11日 周四
 * [JADES Data Release 3 -- NIRSpec/MSA spectroscopy for 4,000 galaxies in the GOODS fields](https://arxiv.org/abs/2404.06531) ([pdf](https://arxiv.org/pdf/2404.06531.pdf)): “Spectroscopy consists of medium-depth and deep NIRSpec/MSA spectra of 4,000 targets, covering the spectral range 0.6-5.3 μm and observed with both the low-dispersion prism (R=30-300) and all three medium-resolution gratings (R=500-1,500)......We measured 2,375 redshifts (2,053 from multiple emission lines); our targets span the range from z=0.5 up to z=13, including 404 at z>5.”
 
