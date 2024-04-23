@@ -6,6 +6,7 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
 - [4月](#4月) 
+  - [23日 周二](#23日-周二)&emsp;&emsp; 
   - [15日 周一](#15日-周一)&emsp;&emsp;   [12日 周五](#12日-周五)&emsp;&emsp;   [11日 周四](#11日-周四)&emsp;&emsp;   [5日 周五](#5日-周五)
 - [3月](#3月) 
   - [25日 周一](#25日-周一)&emsp;&emsp;   [18日 周一](#18日-周一)&emsp;&emsp;   [5日 周二](#5日-周二)&emsp;&emsp;
@@ -16,6 +17,10 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
   - [17日 周三](#17日-周三)&emsp;&emsp;   [10日 周三](#10日-周三)&emsp;&emsp;   [8日 周一](#8日-周一)&emsp;&emsp;   [5日 周五](#5日-周五)
 
 ## 4月
+### 23日 周二
+* [Stacking X-ray Observations of "Little Red Dots": Implications for their AGN Properties](https://arxiv.org/abs/2404.13290) ([pdf](https://arxiv.org/pdf/2404.13290.pdf)): “We find that the soft band upper limit is ∼1 dex lower than the expected level from the LX−LHα relation, while the hard band upper limit is consistent with this relation. This result suggests that LRDs and typical type-I AGNs have significantly different properties... Our findings indicate that empirical relations (e.g., for black hole mass measurements) established for typical type-I AGNs should be used with caution when analyzing the properties of LRDs.”
+* [Our findings indicate that empirical relations (e.g., for black hole mass measurements) established for typical type-I AGNs should be used with caution when analyzing the properties of LRDs.](https://arxiv.org/abs/2404.13561) ([pdf](https://arxiv.org/pdf/2404.13561.pdf)): “Variable AGNs with massive SMBHs (MBH>109 M⊙) at 1.5<z<3 show considerably higher BH-stellar mass ratios (>∼1%) than the BH-bulge ratios (MBH/Mbulge) observed in the local universe for the same BH range...For the low-mass SMBHs (MBH<108 M⊙) at 0.5<z<3, on the other hand, variable AGNs show the similar BH-stellar mass ratios with the local objects (∼0.1%) but smaller than those observed at z>4. We interpret that host galaxies harboring less massive SMBHs at intermediate redshift have already acquired sufficient stellar mass, although high-z galaxies are still in the early stage of galaxy formation relative to those at the intermediate/local universe.”
+
 ### 15日 周一
 * [Observational Tests of Active Galactic Nuclei Feedback: An Overview of Approaches and Interpretation](https://arxiv.org/abs/2404.08050) ([pdf](https://arxiv.org/pdf/2404.08050.pdf)): A review.
 
