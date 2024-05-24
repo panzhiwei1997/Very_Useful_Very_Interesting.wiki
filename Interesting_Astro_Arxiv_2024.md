@@ -5,6 +5,8 @@
 format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 
 # 目录
+- [5月](#5月) 
+  - [24日 周五](#24日-周五)&emsp;&emsp; 
 - [4月](#4月) 
   - [23日 周二](#23日-周二)&emsp;&emsp; 
   - [15日 周一](#15日-周一)&emsp;&emsp;   [12日 周五](#12日-周五)&emsp;&emsp;   [11日 周四](#11日-周四)&emsp;&emsp;   [5日 周五](#5日-周五)
@@ -15,6 +17,10 @@ format: * [title](ArxivLink) ([pdf](PdfLink)): Intro or comment or discussion
 - [1月](#1月) 
   - [18日 周四](#18日-周四)&emsp;&emsp;
   - [17日 周三](#17日-周三)&emsp;&emsp;   [10日 周三](#10日-周三)&emsp;&emsp;   [8日 周一](#8日-周一)&emsp;&emsp;   [5日 周五](#5日-周五)
+
+## 5月
+### 24日 周五
+* [Euclid. I. Overview of the Euclid mission](https://arxiv.org/abs/2405.13491) ([pdf](https://arxiv.org/pdf/2405.13491)): “This paper provides a high-level overview of the mission, summarising the survey characteristics, the various data-processing steps, and data products. We also highlight the main science objectives and expected performance.”
 
 ## 4月
 ### 23日 周二
