@@ -1,6 +1,6 @@
 # 欢迎来到[VUVI](https://github.com/panzhiwei1997/Very_Useful_Very_Interesting/blob/main/VUVI_Chinese.md)的wiki，大家可以在下方进行评论、建议、推荐：
 
-我推荐：XXXX网站
+我推荐：NEXUS home page: https://nexus-jwst.github.io/
 
 
 
